@@ -33,6 +33,8 @@ const APP_STATE = {
   // Quiz state
   quizSubFilter: 'all',
   quizList: [],
+  quizSingle: localStorage.getItem('n3_pdf_quiz_single') !== 'false',
+  quizIndex: 0,
   quizAnswers: JSON.parse(localStorage.getItem('n3_pdf_quiz_answers') || '{}'),
 
   // PDF viewer state
@@ -1206,6 +1208,28 @@ function buildFilteredQuizList() {
   } else {
     APP_STATE.quizList = raw.filter((q) => (q.sectionVi || '') === APP_STATE.quizSubFilter);
   }
+  resumeQuiz();
+}
+
+function resumeQuiz() {
+  const index = APP_STATE.quizList.findIndex((q) => APP_STATE.quizAnswers[q.id] === undefined);
+  APP_STATE.quizIndex = Math.max(0, index);
+}
+
+function setSingleQuestionMode(enabled) {
+  APP_STATE.quizSingle = enabled;
+  localStorage.setItem('n3_pdf_quiz_single', String(enabled));
+  if (enabled) resumeQuiz();
+  renderQuizView();
+}
+
+function stepQuizQuestion(delta) {
+  const index = APP_STATE.quizIndex + delta;
+  if (index < 0 || index >= APP_STATE.quizList.length) return;
+  if (delta > 0 && APP_STATE.quizAnswers[APP_STATE.quizList[APP_STATE.quizIndex].id] === undefined) return;
+  APP_STATE.quizIndex = index;
+  renderQuizView();
+  document.getElementById('quizQuestionsContainer').scrollIntoView({ block: 'nearest' });
 }
 
 function selectQuizSubFilter(sec) {
@@ -1219,6 +1243,7 @@ function shuffleQuizQuestions() {
     const j = Math.floor(Math.random() * (i + 1));
     [APP_STATE.quizList[i], APP_STATE.quizList[j]] = [APP_STATE.quizList[j], APP_STATE.quizList[i]];
   }
+  resumeQuiz();
   renderQuizView();
 }
 
@@ -1226,6 +1251,7 @@ function resetQuizAnswers() {
   APP_STATE.quizList.forEach((q) => {
     delete APP_STATE.quizAnswers[q.id];
   });
+  APP_STATE.quizIndex = 0;
   saveQuizAnswers();
   renderQuizView();
 }
@@ -1282,7 +1308,26 @@ function renderQuizView() {
   const qContainer = document.getElementById('quizQuestionsContainer');
   if (!qContainer) return;
 
-  qContainer.innerHTML = APP_STATE.quizList.map((q, idx) => {
+  const { quizList, quizIndex, quizSingle } = APP_STATE;
+  const current = quizList[quizIndex];
+  document.getElementById('quizSingleToggle').checked = quizSingle;
+  document.getElementById('quizSingleLabel').textContent = tUI('Luyện từng câu', 'One question at a time');
+  document.getElementById('quizPager').hidden = !quizSingle || !current;
+  if (quizSingle && current) {
+    const last = quizIndex === quizList.length - 1;
+    const complete = answeredCount === quizList.length;
+    const next = document.getElementById('quizNext');
+    const prev = document.getElementById('quizPrev');
+    prev.disabled = quizIndex === 0;
+    prev.textContent = tUI('Câu trước', 'Previous');
+    next.disabled = last || APP_STATE.quizAnswers[current.id] === undefined;
+    next.textContent = tUI('Câu tiếp', 'Next');
+    document.getElementById('quizPosition').textContent = last && complete
+      ? tUI('Đã làm hết bài', 'Practice complete')
+      : tUI(`Câu ${quizIndex + 1} / ${quizList.length}`, `Question ${quizIndex + 1} / ${quizList.length}`);
+  }
+  const visibleQuestions = quizSingle ? quizList.slice(quizIndex, quizIndex + 1) : quizList;
+  qContainer.innerHTML = visibleQuestions.map((q, idx) => {
     const userAns = APP_STATE.quizAnswers[q.id];
     const isAnswered = userAns !== undefined;
     const isCorrectAns = (optIdx) => Array.isArray(q.correct) ? q.correct.includes(optIdx) : optIdx === q.correct;
@@ -1316,7 +1361,7 @@ function renderQuizView() {
     return `
       <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-200/90 space-y-3">
         <div class="flex items-center justify-between gap-2 text-[11px] font-bold text-slate-400">
-          <span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 truncate">${secTitle || `Câu ${idx + 1}`}</span>
+          <span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 truncate">${secTitle || `Câu ${(quizSingle ? quizIndex : idx) + 1}`}</span>
           ${q.page ? `<button onclick="openPdfModalAtPage(${q.page})" class="text-amber-700 hover:underline shrink-0"><i class="fa-regular fa-file-pdf mr-1"></i>Trang ${q.page}</button>` : ''}
         </div>
 
@@ -1377,7 +1422,26 @@ function getPdfImageUrl(book, pageNum) {
   return `./pdf_pages/${book}/page_${padded}.jpg`;
 }
 
+let localBookIds;
+
+async function updateLocalBookLink() {
+  const link = document.getElementById('localBookLink');
+  link.hidden = true;
+  localBookIds ??= fetch('./api/study')
+    .then((res) => res.ok ? res.json() : {})
+    .then((info) => info.localBookIds || [])
+    .catch(() => []);
+  const available = await localBookIds;
+  const book = APP_STATE.book;
+  if (available.includes(book)) {
+    link.href = `./api/books/${book}.pdf`;
+    link.textContent = tUI('Mở sách PDF đầy đủ', 'Open full PDF book');
+    link.hidden = false;
+  }
+}
+
 function renderPdfViewer() {
+  updateLocalBookLink();
   const pages = getPdfPagesForBook(APP_STATE.book);
   if (!pages.includes(APP_STATE.currentPdfPage)) {
     APP_STATE.currentPdfPage = pages[0];

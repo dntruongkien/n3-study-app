@@ -1,7 +1,11 @@
-const CACHE_NAME = 'n3-pdf-study-v5';
+const CACHE_NAME = 'n3-pdf-study-v7';
 const CORE_ASSETS = [
   './',
   './index.html',
+  './practice.html',
+  './study.css',
+  './study.js',
+  './extension.js',
   './app.js',
   './manifest.json',
   './data_goi_u1.js',
@@ -17,7 +21,7 @@ const CORE_ASSETS = [
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(CORE_ASSETS)).catch(() => {})
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(CORE_ASSETS))
   );
   self.skipWaiting();
 });
@@ -25,7 +29,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
-      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
+      Promise.all(keys.filter((k) => k.startsWith('n3-pdf-study-') && k !== CACHE_NAME).map((k) => caches.delete(k)))
     )
   );
   self.clients.claim();
@@ -33,6 +37,7 @@ self.addEventListener('activate', (event) => {
 
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
+  if (new URL(event.request.url).pathname.includes('/api/')) return;
   event.respondWith(
     fetch(event.request)
       .then((res) => {

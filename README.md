@@ -1,32 +1,33 @@
-# JLPT N3 Study Hub
+# Sổ học N3
 
-Ứng dụng hiện giữ nguyên hai trang học hiện có và thêm một backend Node.js nhẹ để phục vụ frontend cùng origin. Chưa có đăng nhập; mọi người dùng chung dữ liệu trên máy chạy server.
+Bản phát triển từ [medect06/n3-study-app](https://github.com/medect06/n3-study-app). Trang chủ gồm 510 từ Goi (Unit 1–5), 50 mẫu Bunpou (Unit 1–5) và 200 chữ Kanji đầu tiên theo thứ tự So-matome. Mỗi mục có flashcard và một bài nhận diện nghĩa hoặc cách đọc tự soạn. Ví dụ mới cho mẫu 29–50 do dự án biên soạn. Mỗi sách nhớ vị trí riêng trong trình duyệt.
 
 ## Chạy local
 
 Yêu cầu Node.js 18 trở lên.
 
 ```powershell
-npm install
-npm start
+$env:HOST = '127.0.0.1'
+node server.js
 ```
 
-Mở [http://localhost:3000](http://localhost:3000). Trang mặc định là `N3_Study_Hub.html`; phần 2 vẫn có tại `/N3_Study_Hub_Part2.html`.
+Mở [trang học](http://localhost:3000), chọn sách và dùng **Đến mục** để nhảy đến số cần học. **Bộ bài cũ** mở giao diện kế thừa với 700 câu luyện Unit/Tuần 1–3 và nội dung song ngữ.
 
-`npm install` không cần tải dependency bên ngoài vì server dùng module HTTP có sẵn của Node.js.
+Trong giao diện bộ bài cũ, ở **Trang gốc**, dùng **Mở sách PDF đầy đủ** để đọc tiếp trong trình xem PDF của trình duyệt. Máy chủ tìm bản scan qua `../books/manifest.json` và các tệp PDF ở cùng thư mục với manifest. Khi chạy trên GitHub Pages, mục Trang gốc dùng các ảnh đã có trong repo.
 
 ## API
 
 - `GET /api/health` - kiểm tra server.
 - `GET /api/study` - metadata các phần học và endpoint dữ liệu chung.
+- `GET /api/books/{goi|bunpou|kanji}.pdf` - đọc sách có trên máy chủ, hỗ trợ HEAD và byte range.
 - `GET /api/shared-state` - đọc trạng thái dùng chung.
-- `PUT /api/shared-state` hoặc `POST /api/shared-state` - ghi một JSON object trạng thái dùng chung (tối đa 100 KB).
+- `PUT /api/shared-state` hoặc `POST /api/shared-state` - ghi một JSON object trạng thái dùng chung (tối đa 250 KiB).
 
-Trạng thái được lưu tại `data/shared-state.json`. File này được tạo tự động; nội dung local không nên commit. Frontend hiện tại vẫn dùng `n3_data.js` và `n3_data_part2.js` tĩnh để tránh rủi ro làm hỏng flashcard, Kanji, nét vẽ và bài tập. API metadata cho phép chuyển từng phần sang tải động sau này mà không cần đổi cách chạy.
+Trình duyệt lưu đáp án và thẻ cần ôn trong localStorage. Khi chạy máy chủ Node.js, ứng dụng còn gửi bản sao tới `data/shared-state.json` dùng chung. Các chat học trong dự án quản lý tiến độ riêng tại `../progress/`.
 
 ## Cho bạn bè truy cập trong cùng mạng
 
-Máy chạy server lắng nghe trên mọi interface (`0.0.0.0`). Lấy địa chỉ IPv4 nội bộ của máy (ví dụ `192.168.1.20`) rồi gửi:
+Để chia sẻ cả ứng dụng và các PDF đã kết nối trong mạng nội bộ, đặt `$env:HOST = '0.0.0.0'` trước khi chạy máy chủ. Mở địa chỉ IPv4 nội bộ của máy, ví dụ
 
 ```text
 http://192.168.1.20:3000
