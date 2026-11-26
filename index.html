@@ -49,6 +49,11 @@
     .safe-bottom {
       padding-bottom: env(safe-area-inset-bottom, 0px);
     }
+    #unitTabsContainer {flex:1 1 0%; min-width:0; overflow-x:auto; scrollbar-width:auto; scrollbar-color:#74968a #e2e8f0; padding-bottom:5px}
+    #unitTabsContainer button {flex:none}
+    #unitTabsContainer::-webkit-scrollbar {height:8px}
+    #unitTabsContainer::-webkit-scrollbar-thumb {background:#74968a;border-radius:8px}
+    .unit-scroll {flex:none;width:32px;height:32px;border:1px solid #cbd5e1;border-radius:8px}
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 
@@ -148,9 +153,11 @@
     <section class="bg-white rounded-2xl p-2.5 shadow-sm border border-slate-200/80 flex flex-col gap-2">
       <!-- Row 1: Unit 1 | Unit 2 | Unit 3 | Tất cả -->
       <div class="flex items-center justify-between gap-2 border-b border-slate-100 pb-2">
-        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar" id="unitTabsContainer">
+        <button class="unit-scroll" onclick="scrollUnits(-1)" aria-label="Cuộn về Unit trước">‹</button>
+        <div class="flex items-center gap-1.5" id="unitTabsContainer" tabindex="0" aria-label="Unit / Tuần">
           <!-- Populated dynamically by app.js -->
         </div>
+        <button class="unit-scroll" onclick="scrollUnits(1)" aria-label="Cuộn đến Unit sau">›</button>
         <button onclick="toggleAudioSpeed()" id="speedBtn" class="text-[11px] font-bold px-2 py-1 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition flex items-center gap-1 shrink-0">
           <i class="fa-solid fa-gauge-high text-emerald-600"></i>
           <span id="speedBtnText">1.0x</span>

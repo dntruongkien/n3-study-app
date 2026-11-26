@@ -346,6 +346,11 @@ function selectUnit(unitId) {
   renderCurrentView();
 }
 
+function scrollUnits(direction) {
+  const strip = document.getElementById('unitTabsContainer');
+  strip.scrollBy({left: direction * Math.max(140, strip.clientWidth * 0.8), behavior:'smooth'});
+}
+
 function renderUnitTabs() {
   const container = document.getElementById('unitTabsContainer');
   if (!container) return;
@@ -354,7 +359,7 @@ function renderUnitTabs() {
     const active = t.id === APP_STATE.unit;
     const label = APP_STATE.lang === 'en' ? t.labelEn : t.labelVi;
     return `
-      <button onclick="selectUnit('${t.id}')" class="px-3 py-1.5 rounded-xl text-xs font-extrabold whitespace-nowrap transition ${
+      <button aria-pressed="${active}" onclick="selectUnit('${t.id}')" class="px-3 py-1.5 rounded-xl text-xs font-extrabold whitespace-nowrap transition ${
         active
           ? 'bg-emerald-600 text-white shadow-sm'
           : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
@@ -363,6 +368,12 @@ function renderUnitTabs() {
       </button>
     `;
   }).join('');
+  const current = container.querySelector('[aria-pressed="true"]');
+  if (current) {
+    const box = container.getBoundingClientRect(), tab = current.getBoundingClientRect();
+    if (tab.left < box.left) container.scrollLeft += tab.left - box.left;
+    else if (tab.right > box.right) container.scrollLeft += tab.right - box.right;
+  }
 }
 
 function switchBookTab(book) {
@@ -716,6 +727,23 @@ function renderFlashcard() {
   } else {
     renderBunpouFlashcard(item, maskClass);
   }
+  const sourceExamples = bookExampleImage(item);
+  if (sourceExamples) {
+    const back = document.getElementById('fcBackExamplesBox');
+    back.classList.remove('hidden');
+    if (APP_STATE.book === 'kanji' && !item.introPhrases?.length) back.innerHTML = '';
+    const sentences = APP_STATE.book === 'kanji' ? (item.examples || []).map(ex =>
+      `<p class="mt-2 font-jp">${ex.jp}</p><p>${renderBilingualInline(ex.vi,ex.en)}</p>`).join('') : '';
+    back.insertAdjacentHTML('beforeend', sentences + sourceExamples);
+    if (!APP_STATE.hideHira) document.getElementById('fcFrontExamples').insertAdjacentHTML('beforeend', sourceExamples);
+  }
+}
+
+function bookExampleImage(item) {
+  if (APP_STATE.book === 'goi' && item.id < 311) return '';
+  const src = './examples/' + APP_STATE.book + '/' + item.id + '.webp';
+  const label = tUI('Ví dụ trong sách', 'Examples from the book');
+  return `<figure class="mt-3 bg-white rounded-lg p-2"><figcaption class="text-xs font-bold mb-1">${label} · ${item.pattern || item.kanji || item.kana}</figcaption><a href="${src}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><img loading="lazy" class="w-full h-auto" src="${src}" alt="${label} · ${item.pattern || item.kanji || item.kana}"></a></figure>`;
 }
 
 function renderGoiFlashcard(item, maskClass) {
@@ -783,7 +811,7 @@ function renderGoiFlashcard(item, maskClass) {
   }
 
   document.getElementById('fcBackExamplesBox').innerHTML = `
-    <div class="text-[11px] font-extrabold uppercase text-slate-500 mb-1">${tUI('Câu ví dụ chuẩn sách', 'Book Example Sentences')}</div>
+    <div class="text-[11px] font-extrabold uppercase text-slate-500 mb-1">${item.originalExample ? tUI('Ví dụ tự soạn','Original example') : tUI('Câu ví dụ chuẩn sách','Book Example Sentences')}</div>
     ${(item.examples || []).map((ex) => `
       <div class="space-y-0.5 border-b last:border-b-0 border-slate-100 pb-1.5 last:pb-0">
         <div class="text-xs sm:text-sm font-bold font-jp text-slate-900">・${ex.jp}</div>
@@ -1114,6 +1142,11 @@ function renderQuickList() {
         </div>
       </div>
     `;
+  }).map((html, index) => {
+    const image = bookExampleImage(items[index]);
+    if (!image) return html;
+    const end = html.lastIndexOf('</div>');
+    return html.slice(0,end) + '<details><summary>'+tUI('Ví dụ trong sách','Examples from the book')+'</summary>'+image+'</details>'+html.slice(end);
   }).join('') + renderExtraQuickListSections(maskMeaningClass, q);
 }
 

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'n3-pdf-study-v8';
+const CACHE_NAME = 'n3-pdf-study-v9';
 const CORE_ASSETS = [
   './',
   './index.html',

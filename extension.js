@@ -9,7 +9,14 @@ const extraUnits = {
           "meaningVi": "chăm sóc",
           "meaningEn": "care or assistance",
           "page": 70,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "留守の間、猫の世話を頼んだ。",
+              "vi": "Tôi nhờ người chăm mèo lúc vắng nhà."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 312,
@@ -18,7 +25,14 @@ const extraUnits = {
           "meaningVi": "gia đình",
           "meaningEn": "household",
           "page": 70,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "家庭によって朝ご飯は違う。",
+              "vi": "Bữa sáng khác nhau tùy gia đình."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 313,
@@ -27,7 +41,14 @@ const extraUnits = {
           "meaningVi": "hợp tác",
           "meaningEn": "cooperation",
           "page": 70,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "準備に協力してくれませんか。",
+              "vi": "Bạn có thể giúp chuẩn bị không?"
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 314,
@@ -36,7 +57,14 @@ const extraUnits = {
           "meaningVi": "biết ơn",
           "meaningEn": "gratitude",
           "page": 70,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "助けてくれた友達に感謝している。",
+              "vi": "Tôi biết ơn người bạn đã giúp mình."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 315,
@@ -45,7 +73,14 @@ const extraUnits = {
           "meaningVi": "lời cảm ơn",
           "meaningEn": "thanks",
           "page": 70,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "先生にお礼の手紙を書いた。",
+              "vi": "Tôi viết thư cảm ơn thầy."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 316,
@@ -54,7 +89,14 @@ const extraUnits = {
           "meaningVi": "lời xin lỗi",
           "meaningEn": "apology",
           "page": 70,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "遅刻したので、おわびのメールを送った。",
+              "vi": "Tôi gửi thư xin lỗi vì đến muộn."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 317,
@@ -63,7 +105,14 @@ const extraUnits = {
           "meaningVi": "cúi chào",
           "meaningEn": "bow",
           "page": 70,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "入口で軽くおじぎをした。",
+              "vi": "Tôi cúi chào nhẹ ở cửa vào."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 318,
@@ -72,7 +121,14 @@ const extraUnits = {
           "meaningVi": "bắt tay",
           "meaningEn": "handshake",
           "page": 70,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "試合の後、二人は握手した。",
+              "vi": "Sau trận đấu hai người bắt tay."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 319,
@@ -81,7 +137,14 @@ const extraUnits = {
           "meaningVi": "xấu tính",
           "meaningEn": "unkindness",
           "page": 71,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "弟にいじわるをしないで。",
+              "vi": "Đừng bắt nạt em trai."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 320,
@@ -90,7 +153,14 @@ const extraUnits = {
           "meaningVi": "trò nghịch",
           "meaningEn": "mischief",
           "page": 71,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "子どものいたずらで時計が止まった。",
+              "vi": "Đồng hồ ngừng chạy vì trò nghịch của trẻ."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 321,
@@ -99,7 +169,14 @@ const extraUnits = {
           "meaningVi": "tiết kiệm",
           "meaningEn": "economizing",
           "page": 71,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "水を節約するため、雨水を使う。",
+              "vi": "Tôi dùng nước mưa để tiết kiệm nước."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 322,
@@ -108,7 +185,14 @@ const extraUnits = {
           "meaningVi": "kinh doanh",
           "meaningEn": "business management",
           "page": 71,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "叔母は小さな店を経営している。",
+              "vi": "Dì tôi điều hành một cửa hàng nhỏ."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 323,
@@ -117,7 +201,14 @@ const extraUnits = {
           "meaningVi": "tự kiểm điểm",
           "meaningEn": "self-reflection",
           "page": 71,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "言い方が悪かったと反省した。",
+              "vi": "Tôi tự kiểm điểm vì đã nói thiếu khéo léo."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 324,
@@ -126,7 +217,14 @@ const extraUnits = {
           "meaningVi": "thực hiện",
           "meaningEn": "putting into practice",
           "page": 71,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "明日から計画を実行する。",
+              "vi": "Ngày mai tôi sẽ bắt đầu thực hiện kế hoạch."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 325,
@@ -135,7 +233,14 @@ const extraUnits = {
           "meaningVi": "tiến bộ",
           "meaningEn": "progress",
           "page": 71,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "毎日練習すると、少しずつ進歩する。",
+              "vi": "Luyện mỗi ngày sẽ dần tiến bộ."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 326,
@@ -144,7 +249,14 @@ const extraUnits = {
           "meaningVi": "biến đổi",
           "meaningEn": "change",
           "page": 71,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "季節の変化を肌で感じる。",
+              "vi": "Tôi cảm nhận sự chuyển mùa qua làn da."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 327,
@@ -153,7 +265,14 @@ const extraUnits = {
           "meaningVi": "phát triển",
           "meaningEn": "development",
           "page": 72,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "この町は鉄道とともに発達した。",
+              "vi": "Thị trấn phát triển cùng với đường sắt."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 328,
@@ -162,7 +281,14 @@ const extraUnits = {
           "meaningVi": "thể lực",
           "meaningEn": "physical strength",
           "page": 72,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "山登りには体力が必要だ。",
+              "vi": "Leo núi cần thể lực."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 329,
@@ -171,7 +297,14 @@ const extraUnits = {
           "meaningVi": "tham dự thi đấu",
           "meaningEn": "participation in a competition",
           "page": 72,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "妹が全国大会に出場する。",
+              "vi": "Em gái tôi sẽ dự giải toàn quốc."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 330,
@@ -180,7 +313,14 @@ const extraUnits = {
           "meaningVi": "hoạt động nổi bật",
           "meaningEn": "distinguished activity",
           "page": 72,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "卒業生が海外で活躍している。",
+              "vi": "Các cựu sinh viên đang thành công ở nước ngoài."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 331,
@@ -189,7 +329,14 @@ const extraUnits = {
           "meaningVi": "cạnh tranh",
           "meaningEn": "competition",
           "page": 72,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "二つの店が値段で競争している。",
+              "vi": "Hai cửa hàng cạnh tranh về giá."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 332,
@@ -198,7 +345,14 @@ const extraUnits = {
           "meaningVi": "cổ vũ",
           "meaningEn": "support or cheering",
           "page": 72,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "遠くからでも君を応援しているよ。",
+              "vi": "Dù ở xa tôi vẫn cổ vũ bạn."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 333,
@@ -207,7 +361,14 @@ const extraUnits = {
           "meaningVi": "vỗ tay",
           "meaningEn": "applause",
           "page": 72,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "演奏が終わると拍手が起きた。",
+              "vi": "Tiếng vỗ tay vang lên khi màn trình diễn kết thúc."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 334,
@@ -216,7 +377,14 @@ const extraUnits = {
           "meaningVi": "sự yêu thích",
           "meaningEn": "popularity",
           "page": 72,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "この歌手は若者に人気がある。",
+              "vi": "Ca sĩ này được giới trẻ yêu thích."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 335,
@@ -225,7 +393,14 @@ const extraUnits = {
           "meaningVi": "tin đồn",
           "meaningEn": "rumor",
           "page": 73,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "そのうわさをどこで聞いたの。",
+              "vi": "Bạn nghe tin đồn đó ở đâu?"
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 336,
@@ -234,7 +409,14 @@ const extraUnits = {
           "meaningVi": "thông tin",
           "meaningEn": "information",
           "page": 73,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "駅で観光情報を集めた。",
+              "vi": "Tôi thu thập thông tin du lịch ở ga."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 337,
@@ -243,7 +425,14 @@ const extraUnits = {
           "meaningVi": "trao đổi",
           "meaningEn": "exchange",
           "page": 73,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "友達と席を交換した。",
+              "vi": "Tôi đổi chỗ ngồi với bạn."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 338,
@@ -252,7 +441,14 @@ const extraUnits = {
           "meaningVi": "thịnh hành",
           "meaningEn": "trend",
           "page": 73,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "今年は短い髪が流行している。",
+              "vi": "Năm nay tóc ngắn đang thịnh hành."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 339,
@@ -261,7 +457,14 @@ const extraUnits = {
           "meaningVi": "quảng bá",
           "meaningEn": "promotion",
           "page": 73,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "店の前で新商品を宣伝した。",
+              "vi": "Chúng tôi quảng bá sản phẩm mới trước cửa hàng."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 340,
@@ -270,7 +473,14 @@ const extraUnits = {
           "meaningVi": "quảng cáo",
           "meaningEn": "advertisement",
           "page": 73,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "新聞で求人広告を見た。",
+              "vi": "Tôi thấy quảng cáo tuyển dụng trên báo."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 341,
@@ -279,7 +489,14 @@ const extraUnits = {
           "meaningVi": "chú ý",
           "meaningEn": "attention",
           "page": 73,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "みんなが若い選手に注目した。",
+              "vi": "Mọi người chú ý tới vận động viên trẻ."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 342,
@@ -288,7 +505,14 @@ const extraUnits = {
           "meaningVi": "phiên dịch",
           "meaningEn": "interpreting",
           "page": 74,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "会議で日本語の通訳をした。",
+              "vi": "Tôi phiên dịch tiếng Nhật trong cuộc họp."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 343,
@@ -297,7 +521,14 @@ const extraUnits = {
           "meaningVi": "biên dịch",
           "meaningEn": "translation",
           "page": 74,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "姉は小説を翻訳している。",
+              "vi": "Chị tôi đang dịch tiểu thuyết."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 344,
@@ -306,7 +537,14 @@ const extraUnits = {
           "meaningVi": "lời nhắn",
           "meaningEn": "message to pass on",
           "page": 74,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "田中さんに伝言をお願いします。",
+              "vi": "Xin nhắn lại cho anh Tanaka giúp tôi."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 345,
@@ -315,7 +553,14 @@ const extraUnits = {
           "meaningVi": "báo cáo",
           "meaningEn": "report",
           "page": 74,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "結果を部長に報告した。",
+              "vi": "Tôi đã báo cáo kết quả với trưởng phòng."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 346,
@@ -324,7 +569,14 @@ const extraUnits = {
           "meaningVi": "ghi hình",
           "meaningEn": "video recording",
           "page": 74,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "見たい番組を録画した。",
+              "vi": "Tôi ghi hình chương trình muốn xem."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 347,
@@ -333,7 +585,14 @@ const extraUnits = {
           "meaningVi": "đông đúc",
           "meaningEn": "crowding",
           "page": 74,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "朝の駅は混雑している。",
+              "vi": "Nhà ga buổi sáng rất đông."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 348,
@@ -342,7 +601,14 @@ const extraUnits = {
           "meaningVi": "tắc đường",
           "meaningEn": "traffic jam",
           "page": 74,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "渋滞でバスが遅れた。",
+              "vi": "Xe buýt đến muộn vì tắc đường."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 349,
@@ -351,7 +617,14 @@ const extraUnits = {
           "meaningVi": "va chạm",
           "meaningEn": "collision",
           "page": 74,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "交差点で車が衝突した。",
+              "vi": "Hai xe va chạm ở ngã tư."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 350,
@@ -360,7 +633,14 @@ const extraUnits = {
           "meaningVi": "thiệt hại",
           "meaningEn": "damage",
           "page": 75,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "大雨で畑に被害が出た。",
+              "vi": "Mưa lớn gây thiệt hại cho ruộng."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 351,
@@ -369,7 +649,14 @@ const extraUnits = {
           "meaningVi": "tai nạn",
           "meaningEn": "accident",
           "page": 75,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "事故を防ぐために速度を落とした。",
+              "vi": "Tôi giảm tốc độ để tránh tai nạn."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 352,
@@ -378,7 +665,14 @@ const extraUnits = {
           "meaningVi": "vụ việc",
           "meaningEn": "incident",
           "page": 75,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "警察が事件を調べている。",
+              "vi": "Cảnh sát đang điều tra vụ việc."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 353,
@@ -387,7 +681,14 @@ const extraUnits = {
           "meaningVi": "hỏng hóc",
           "meaningEn": "breakdown",
           "page": 75,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "故障した洗濯機を運び出した。",
+              "vi": "Tôi mang chiếc máy giặt hỏng ra ngoài."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 354,
@@ -396,7 +697,14 @@ const extraUnits = {
           "meaningVi": "sửa chữa",
           "meaningEn": "repair",
           "page": 75,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "自転車を修理に出した。",
+              "vi": "Tôi đem xe đạp đi sửa."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 355,
@@ -405,7 +713,14 @@ const extraUnits = {
           "meaningVi": "mất điện",
           "meaningEn": "power outage",
           "page": 75,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "停電で部屋が暗くなった。",
+              "vi": "Căn phòng tối om vì mất điện."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 356,
@@ -414,7 +729,14 @@ const extraUnits = {
           "meaningVi": "tình trạng",
           "meaningEn": "condition",
           "page": 75,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "今日は喉の調子がいい。",
+              "vi": "Hôm nay cổ họng tôi khá khỏe."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 357,
@@ -423,7 +745,14 @@ const extraUnits = {
           "meaningVi": "căng thẳng",
           "meaningEn": "tension",
           "page": 76,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "発表の前は緊張する。",
+              "vi": "Tôi hồi hộp trước lúc thuyết trình."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 358,
@@ -432,7 +761,14 @@ const extraUnits = {
           "meaningVi": "tự tin",
           "meaningEn": "self-confidence",
           "page": 76,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "何度も練習して自信がついた。",
+              "vi": "Luyện nhiều lần giúp tôi tự tin hơn."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 359,
@@ -441,7 +777,14 @@ const extraUnits = {
           "meaningVi": "khoe khoang",
           "meaningEn": "boasting",
           "page": 76,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "祖父はよく自分の庭を自慢する。",
+              "vi": "Ông thường khoe khu vườn của mình."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 360,
@@ -450,7 +793,14 @@ const extraUnits = {
           "meaningVi": "thán phục",
           "meaningEn": "admiration",
           "page": 76,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "彼の丁寧な仕事に感心した。",
+              "vi": "Tôi thán phục cách anh ấy làm việc cẩn thận."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 361,
@@ -459,7 +809,14 @@ const extraUnits = {
           "meaningVi": "xúc động",
           "meaningEn": "being deeply moved",
           "page": 76,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "最後の場面に感動した。",
+              "vi": "Tôi xúc động trước cảnh cuối."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 362,
@@ -468,7 +825,14 @@ const extraUnits = {
           "meaningVi": "phấn khích",
           "meaningEn": "excitement",
           "page": 76,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "試合を見て興奮した。",
+              "vi": "Tôi phấn khích khi xem trận đấu."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 363,
@@ -477,7 +841,14 @@ const extraUnits = {
           "meaningVi": "cảm nghĩ",
           "meaningEn": "impressions",
           "page": 76,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "本を読んだ感想を聞かせて。",
+              "vi": "Hãy cho tôi biết cảm nghĩ sau khi đọc sách."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 364,
@@ -486,7 +857,14 @@ const extraUnits = {
           "meaningVi": "dự đoán",
           "meaningEn": "prediction",
           "page": 77,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "予想より早く着いた。",
+              "vi": "Tôi đến sớm hơn dự kiến."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 365,
@@ -495,7 +873,14 @@ const extraUnits = {
           "meaningVi": "chuyên môn",
           "meaningEn": "specialty",
           "page": 77,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "私の専門は日本文学です。",
+              "vi": "Chuyên ngành của tôi là văn học Nhật Bản."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 366,
@@ -504,7 +889,14 @@ const extraUnits = {
           "meaningVi": "nghiên cứu",
           "meaningEn": "research",
           "page": 77,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "大学で植物を研究している。",
+              "vi": "Tôi nghiên cứu thực vật tại đại học."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 367,
@@ -513,7 +905,14 @@ const extraUnits = {
           "meaningVi": "điều tra",
           "meaningEn": "investigation",
           "page": 77,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "利用者の意見を調査した。",
+              "vi": "Chúng tôi khảo sát ý kiến người dùng."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 368,
@@ -522,7 +921,14 @@ const extraUnits = {
           "meaningVi": "nguyên nhân",
           "meaningEn": "cause",
           "page": 77,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "遅れた原因を調べた。",
+              "vi": "Tôi tìm nguyên nhân chậm trễ."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 369,
@@ -531,7 +937,14 @@ const extraUnits = {
           "meaningVi": "kết quả",
           "meaningEn": "result",
           "page": 77,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "試験の結果を待っている。",
+              "vi": "Tôi đang đợi kết quả thi."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 370,
@@ -540,7 +953,14 @@ const extraUnits = {
           "meaningVi": "giải quyết",
           "meaningEn": "solution",
           "page": 77,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "話し合って問題を解決した。",
+              "vi": "Chúng tôi thảo luận và giải quyết vấn đề."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 371,
@@ -549,7 +969,14 @@ const extraUnits = {
           "meaningVi": "xác nhận",
           "meaningEn": "confirmation",
           "page": 80,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "出発時刻を確認してください。",
+              "vi": "Hãy xác nhận giờ khởi hành."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 372,
@@ -558,7 +985,14 @@ const extraUnits = {
           "meaningVi": "sử dụng",
           "meaningEn": "use",
           "page": 80,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "図書館をよく利用します。",
+              "vi": "Tôi thường sử dụng thư viện."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 373,
@@ -567,7 +1001,14 @@ const extraUnits = {
           "meaningVi": "hiểu",
           "meaningEn": "understanding",
           "page": 80,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "説明を聞いて理由を理解した。",
+              "vi": "Nghe giải thích xong tôi đã hiểu lý do."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 374,
@@ -576,7 +1017,14 @@ const extraUnits = {
           "meaningVi": "phát hiện",
           "meaningEn": "discovery",
           "page": 80,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "散歩中に新しい店を発見した。",
+              "vi": "Tôi phát hiện một cửa hàng mới lúc đi dạo."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 375,
@@ -585,7 +1033,14 @@ const extraUnits = {
           "meaningVi": "phát minh",
           "meaningEn": "invention",
           "page": 80,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "彼は便利な道具を発明した。",
+              "vi": "Anh ấy phát minh ra một dụng cụ tiện lợi."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 376,
@@ -594,7 +1049,14 @@ const extraUnits = {
           "meaningVi": "quan hệ",
           "meaningEn": "relationship",
           "page": 80,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "運動と睡眠には深い関係がある。",
+              "vi": "Vận động và giấc ngủ có quan hệ mật thiết."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 377,
@@ -603,7 +1065,14 @@ const extraUnits = {
           "meaningVi": "đoàn thể",
           "meaningEn": "organization or group",
           "page": 81,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "団体で入ると料金が安い。",
+              "vi": "Vào theo đoàn thì giá rẻ hơn."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 378,
@@ -612,7 +1081,14 @@ const extraUnits = {
           "meaningVi": "bầu cử",
           "meaningEn": "election",
           "page": 81,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "日曜日に選挙がある。",
+              "vi": "Chủ nhật có cuộc bầu cử."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 379,
@@ -621,7 +1097,14 @@ const extraUnits = {
           "meaningVi": "tiền thuế",
           "meaningEn": "tax",
           "page": 81,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "税金は道路の整備にも使われる。",
+              "vi": "Tiền thuế cũng được dùng để bảo trì đường."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 380,
@@ -630,7 +1113,14 @@ const extraUnits = {
           "meaningVi": "trách nhiệm",
           "meaningEn": "responsibility",
           "page": 81,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "この仕事は私が責任を持ちます。",
+              "vi": "Tôi chịu trách nhiệm công việc này."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 381,
@@ -639,7 +1129,14 @@ const extraUnits = {
           "meaningVi": "giấy tờ",
           "meaningEn": "documents",
           "page": 81,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "必要な書類を封筒に入れた。",
+              "vi": "Tôi bỏ giấy tờ cần thiết vào phong bì."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 382,
@@ -648,7 +1145,14 @@ const extraUnits = {
           "meaningVi": "nhan đề",
           "meaningEn": "title",
           "page": 81,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "映画の題名を忘れてしまった。",
+              "vi": "Tôi quên mất tên bộ phim."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 383,
@@ -657,7 +1161,14 @@ const extraUnits = {
           "meaningVi": "điều kiện",
           "meaningEn": "condition or requirement",
           "page": 81,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "条件に合う部屋を探している。",
+              "vi": "Tôi đang tìm phòng phù hợp điều kiện."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 384,
@@ -666,7 +1177,14 @@ const extraUnits = {
           "meaningVi": "hạn chót",
           "meaningEn": "deadline",
           "page": 82,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "応募の締め切りは金曜日だ。",
+              "vi": "Hạn chót ứng tuyển là thứ Sáu."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 385,
@@ -675,7 +1193,14 @@ const extraUnits = {
           "meaningVi": "thời hạn",
           "meaningEn": "period",
           "page": 82,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "工事の期間は二週間です。",
+              "vi": "Thời gian thi công là hai tuần."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 386,
@@ -684,7 +1209,14 @@ const extraUnits = {
           "meaningVi": "gấp đôi",
           "meaningEn": "multiple or double",
           "page": 82,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "去年の倍の人が集まった。",
+              "vi": "Số người đến đông gấp đôi năm ngoái."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 387,
@@ -693,7 +1225,14 @@ const extraUnits = {
           "meaningVi": "lá thăm",
           "meaningEn": "lottery ticket",
           "page": 82,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "くじを引いて順番を決めた。",
+              "vi": "Chúng tôi bốc thăm để quyết định thứ tự."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 388,
@@ -702,7 +1241,14 @@ const extraUnits = {
           "meaningVi": "đường tắt",
           "meaningEn": "shortcut",
           "page": 82,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "公園を通る近道を教えてもらった。",
+              "vi": "Tôi được chỉ đường tắt xuyên công viên."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 389,
@@ -711,7 +1257,14 @@ const extraUnits = {
           "meaningVi": "trung tâm",
           "meaningEn": "center",
           "page": 82,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "町の中心に広場がある。",
+              "vi": "Ở trung tâm thị trấn có quảng trường."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 390,
@@ -720,7 +1273,14 @@ const extraUnits = {
           "meaningVi": "vùng lân cận",
           "meaningEn": "vicinity",
           "page": 82,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "駅の辺りで昼ご飯を食べた。",
+              "vi": "Tôi ăn trưa ở khu vực gần ga."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 391,
@@ -729,7 +1289,14 @@ const extraUnits = {
           "meaningVi": "xung quanh",
           "meaningEn": "surroundings",
           "page": 83,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "家の周りに木を植えた。",
+              "vi": "Tôi trồng cây quanh nhà."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 392,
@@ -738,7 +1305,14 @@ const extraUnits = {
           "meaningVi": "lỗ",
           "meaningEn": "hole",
           "page": 83,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "靴下に穴が開いた。",
+              "vi": "Tất bị thủng một lỗ."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 393,
@@ -747,7 +1321,14 @@ const extraUnits = {
           "meaningVi": "hàng",
           "meaningEn": "row",
           "page": 83,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "切符を買う人の列に並んだ。",
+              "vi": "Tôi xếp vào hàng mua vé."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 394,
@@ -756,7 +1337,14 @@ const extraUnits = {
           "meaningVi": "bề rộng",
           "meaningEn": "width",
           "page": 83,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "この道は幅が狭い。",
+              "vi": "Con đường này hẹp."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 395,
@@ -765,7 +1353,14 @@ const extraUnits = {
           "meaningVi": "phạm vi",
           "meaningEn": "range",
           "page": 83,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "試験の範囲を先生に聞いた。",
+              "vi": "Tôi hỏi giáo viên phạm vi thi."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 396,
@@ -774,7 +1369,14 @@ const extraUnits = {
           "meaningVi": "nội dung",
           "meaningEn": "content",
           "page": 83,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "話の内容をメモした。",
+              "vi": "Tôi ghi lại nội dung câu chuyện."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 397,
@@ -783,7 +1385,14 @@ const extraUnits = {
           "meaningVi": "phần bên trong",
           "meaningEn": "contents inside",
           "page": 84,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "袋の中身を机に出した。",
+              "vi": "Tôi lấy đồ trong túi ra đặt lên bàn."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 398,
@@ -792,7 +1401,14 @@ const extraUnits = {
           "meaningVi": "đặc điểm",
           "meaningEn": "distinctive feature",
           "page": 84,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "この鳥の特徴は長いくちばしだ。",
+              "vi": "Đặc điểm của loài chim này là chiếc mỏ dài."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 399,
@@ -801,7 +1417,14 @@ const extraUnits = {
           "meaningVi": "bình thường",
           "meaningEn": "ordinary",
           "page": 84,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "普通の切符を一枚ください。",
+              "vi": "Cho tôi một vé thường."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 400,
@@ -810,7 +1433,14 @@ const extraUnits = {
           "meaningVi": "điều hiển nhiên",
           "meaningEn": "expected or natural",
           "page": 84,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "水がいつでも使えるのは当たり前ではない。",
+              "vi": "Có nước dùng bất cứ lúc nào chẳng phải là điều hiển nhiên."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 401,
@@ -819,7 +1449,14 @@ const extraUnits = {
           "meaningVi": "đồ giả",
           "meaningEn": "imitation",
           "page": 84,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "この時計は偽物だった。",
+              "vi": "Chiếc đồng hồ này hóa ra là hàng giả."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 402,
@@ -828,7 +1465,14 @@ const extraUnits = {
           "meaningVi": "riêng biệt",
           "meaningEn": "separate",
           "page": 84,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "注文は別にしてください。",
+              "vi": "Xin tách riêng đơn gọi món."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 403,
@@ -837,7 +1481,14 @@ const extraUnits = {
           "meaningVi": "quốc tịch",
           "meaningEn": "nationality",
           "page": 84,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "申込書に国籍を書いた。",
+              "vi": "Tôi ghi quốc tịch vào đơn."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 404,
@@ -846,7 +1497,14 @@ const extraUnits = {
           "meaningVi": "phương Đông",
           "meaningEn": "the East",
           "page": 85,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "東洋の美術を学んでいる。",
+              "vi": "Tôi đang học mỹ thuật phương Đông."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 405,
@@ -855,7 +1513,14 @@ const extraUnits = {
           "meaningVi": "phương Tây",
           "meaningEn": "the West",
           "page": 85,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "西洋の音楽をよく聴く。",
+              "vi": "Tôi thường nghe nhạc phương Tây."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 406,
@@ -864,7 +1529,14 @@ const extraUnits = {
           "meaningVi": "quốc tế",
           "meaningEn": "international",
           "page": 85,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "国際会議で発表した。",
+              "vi": "Tôi thuyết trình tại hội nghị quốc tế."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 407,
@@ -873,7 +1545,14 @@ const extraUnits = {
           "meaningVi": "thiên nhiên",
           "meaningEn": "nature",
           "page": 85,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "休日は自然の中で過ごしたい。",
+              "vi": "Ngày nghỉ tôi muốn ở giữa thiên nhiên."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 408,
@@ -882,7 +1561,14 @@ const extraUnits = {
           "meaningVi": "phong cảnh",
           "meaningEn": "scenery",
           "page": 85,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "窓から海の景色が見える。",
+              "vi": "Từ cửa sổ có thể ngắm cảnh biển."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 409,
@@ -891,7 +1577,14 @@ const extraUnits = {
           "meaningVi": "tôn giáo",
           "meaningEn": "religion",
           "page": 85,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "世界の宗教について学んだ。",
+              "vi": "Tôi học về các tôn giáo trên thế giới."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 410,
@@ -900,7 +1593,14 @@ const extraUnits = {
           "meaningVi": "tình yêu",
           "meaningEn": "love",
           "page": 85,
-          "pos": "名詞"
+          "pos": "名詞",
+          "examples": [
+            {
+              "jp": "この手紙から母の愛が伝わる。",
+              "vi": "Tôi cảm nhận tình yêu của mẹ qua lá thư này."
+            }
+          ],
+          "originalExample": true
         }
       ]
     },
@@ -913,7 +1613,14 @@ const extraUnits = {
           "meaningVi": "tới nơi",
           "meaningEn": "reach a destination",
           "page": 90,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "荷物が朝早く届いた。",
+              "vi": "Gói hàng đến từ sáng sớm."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 412,
@@ -922,7 +1629,14 @@ const extraUnits = {
           "meaningVi": "giao đến",
           "meaningEn": "deliver",
           "page": 90,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "忘れ物を交番に届けた。",
+              "vi": "Tôi đem đồ bỏ quên đến đồn cảnh sát."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 413,
@@ -931,7 +1645,14 @@ const extraUnits = {
           "meaningVi": "đổ mồ hôi hoặc ngáy",
           "meaningEn": "sweat or snore",
           "page": 90,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "駅まで走って汗をかいた。",
+              "vi": "Tôi chạy đến ga nên đổ mồ hôi."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 414,
@@ -940,7 +1661,14 @@ const extraUnits = {
           "meaningVi": "nắm lấy",
           "meaningEn": "grasp",
           "page": 90,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "転びそうになり、手すりをつかんだ。",
+              "vi": "Suýt ngã nên tôi nắm lấy tay vịn."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 415,
@@ -949,7 +1677,14 @@ const extraUnits = {
           "meaningVi": "nắm chặt",
           "meaningEn": "grip",
           "page": 90,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "子どもが父の手を強く握った。",
+              "vi": "Đứa trẻ nắm chặt tay bố."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 416,
@@ -958,7 +1693,14 @@ const extraUnits = {
           "meaningVi": "giữ chặt",
           "meaningEn": "hold down",
           "page": 90,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "風で飛ばないように紙を押さえた。",
+              "vi": "Tôi giữ tờ giấy để gió khỏi thổi bay."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 417,
@@ -967,7 +1709,14 @@ const extraUnits = {
           "meaningVi": "tiến lại gần",
           "meaningEn": "approach",
           "page": 91,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "船が岸に近づいてきた。",
+              "vi": "Con thuyền đang tiến lại gần bờ."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 418,
@@ -976,7 +1725,14 @@ const extraUnits = {
           "meaningVi": "đưa lại gần",
           "meaningEn": "bring closer",
           "page": 91,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "椅子を机に近づけた。",
+              "vi": "Tôi kéo ghế lại gần bàn."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 419,
@@ -985,7 +1741,14 @@ const extraUnits = {
           "meaningVi": "phù hợp",
           "meaningEn": "fit or match",
           "page": 91,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "この靴は足に合う。",
+              "vi": "Đôi giày này vừa chân tôi."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 420,
@@ -994,7 +1757,14 @@ const extraUnits = {
           "meaningVi": "điều chỉnh cho khớp",
           "meaningEn": "adjust to match",
           "page": 91,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "時計を駅の時刻に合わせた。",
+              "vi": "Tôi chỉnh đồng hồ theo giờ ở ga."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 421,
@@ -1003,7 +1773,14 @@ const extraUnits = {
           "meaningVi": "trúng",
           "meaningEn": "hit the mark",
           "page": 91,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "ボールが窓に当たった。",
+              "vi": "Quả bóng đập trúng cửa sổ."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 422,
@@ -1012,7 +1789,14 @@ const extraUnits = {
           "meaningVi": "nhắm trúng",
           "meaningEn": "aim at and hit",
           "page": 91,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "額に手を当てて熱を確かめた。",
+              "vi": "Tôi đặt tay lên trán để kiểm tra xem có sốt không."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 423,
@@ -1021,7 +1805,14 @@ const extraUnits = {
           "meaningVi": "so sánh",
           "meaningEn": "compare",
           "page": 92,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "二つの地図を比べてみた。",
+              "vi": "Tôi thử so sánh hai bản đồ."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 424,
@@ -1030,7 +1821,14 @@ const extraUnits = {
           "meaningVi": "hợp với người mặc",
           "meaningEn": "suit the wearer",
           "page": 92,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "その帽子、よく似合いますね。",
+              "vi": "Chiếc mũ đó rất hợp với bạn."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 425,
@@ -1039,7 +1837,14 @@ const extraUnits = {
           "meaningVi": "giống",
           "meaningEn": "resemble",
           "page": 92,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "妹は母に似ている。",
+              "vi": "Em gái tôi giống mẹ."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 426,
@@ -1048,7 +1853,14 @@ const extraUnits = {
           "meaningVi": "làm cho giống",
           "meaningEn": "make similar",
           "page": 92,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "本物に似せて花を作った。",
+              "vi": "Tôi làm bông hoa trông giống hoa thật."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 427,
@@ -1057,7 +1869,14 @@ const extraUnits = {
           "meaningVi": "chia ra",
           "meaningEn": "split apart",
           "page": 92,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "道は橋の先で二つに分かれる。",
+              "vi": "Con đường tách làm hai sau cây cầu."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 428,
@@ -1066,7 +1885,14 @@ const extraUnits = {
           "meaningVi": "chia phần",
           "meaningEn": "divide",
           "page": 92,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "ケーキを四つに分けた。",
+              "vi": "Tôi chia bánh làm bốn phần."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 429,
@@ -1075,7 +1901,14 @@ const extraUnits = {
           "meaningVi": "thêm vào",
           "meaningEn": "add",
           "page": 92,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "スープに少し水を足した。",
+              "vi": "Tôi thêm chút nước vào súp."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 430,
@@ -1084,7 +1917,14 @@ const extraUnits = {
           "meaningVi": "kéo hoặc trừ",
           "meaningEn": "pull or subtract",
           "page": 92,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "ドアを手前に引いてください。",
+              "vi": "Xin kéo cửa về phía mình."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 431,
@@ -1093,7 +1933,14 @@ const extraUnits = {
           "meaningVi": "tăng lên",
           "meaningEn": "increase",
           "page": 93,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "春になると観光客が増える。",
+              "vi": "Vào xuân du khách đông lên."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 432,
@@ -1102,7 +1949,14 @@ const extraUnits = {
           "meaningVi": "làm tăng",
           "meaningEn": "raise the amount",
           "page": 93,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "店は休日の店員を増やした。",
+              "vi": "Cửa hàng tăng số nhân viên làm ngày nghỉ."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 433,
@@ -1111,7 +1965,14 @@ const extraUnits = {
           "meaningVi": "giảm đi",
           "meaningEn": "decrease",
           "page": 93,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "雨の日は客が減る。",
+              "vi": "Ngày mưa lượng khách giảm."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 434,
@@ -1120,7 +1981,14 @@ const extraUnits = {
           "meaningVi": "làm giảm",
           "meaningEn": "reduce",
           "page": 93,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "今月は外食を減らした。",
+              "vi": "Tháng này tôi giảm ăn ngoài."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 435,
@@ -1129,7 +1997,14 @@ const extraUnits = {
           "meaningVi": "thay đổi",
           "meaningEn": "change in state",
           "page": 93,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "午後から風向きが変わった。",
+              "vi": "Từ chiều hướng gió đã thay đổi."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 436,
@@ -1138,7 +2013,14 @@ const extraUnits = {
           "meaningVi": "làm thay đổi",
           "meaningEn": "alter something",
           "page": 93,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "集合場所を駅前に変えた。",
+              "vi": "Chúng tôi đổi chỗ hẹn ra trước ga."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 437,
@@ -1147,7 +2029,14 @@ const extraUnits = {
           "meaningVi": "được thay thế",
           "meaningEn": "be replaced",
           "page": 93,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "四月から担当者が替わる。",
+              "vi": "Từ tháng Tư sẽ đổi người phụ trách."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 438,
@@ -1156,7 +2045,14 @@ const extraUnits = {
           "meaningVi": "thay cái khác",
           "meaningEn": "replace",
           "page": 93,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "切れた電池を新しいものに替えた。",
+              "vi": "Tôi thay pin đã hết bằng pin mới."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 439,
@@ -1165,7 +2061,14 @@ const extraUnits = {
           "meaningVi": "quay về chỗ cũ",
           "meaningEn": "return to its place",
           "page": 94,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "貸した本が手元に返ってきた。",
+              "vi": "Cuốn sách cho mượn đã trở về tay tôi."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 440,
@@ -1174,7 +2077,14 @@ const extraUnits = {
           "meaningVi": "trả lại",
           "meaningEn": "give back",
           "page": 94,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "図書館に本を返した。",
+              "vi": "Tôi trả sách cho thư viện."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 441,
@@ -1183,7 +2093,14 @@ const extraUnits = {
           "meaningVi": "nhường",
           "meaningEn": "yield or give up",
           "page": 94,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "お年寄りに席を譲った。",
+              "vi": "Tôi nhường ghế cho người lớn tuổi."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 442,
@@ -1192,7 +2109,14 @@ const extraUnits = {
           "meaningVi": "được cứu",
           "meaningEn": "be saved",
           "page": 94,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "地図があって助かった。",
+              "vi": "May có bản đồ nên tôi xoay xở được."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 443,
@@ -1201,7 +2125,14 @@ const extraUnits = {
           "meaningVi": "giúp đỡ",
           "meaningEn": "help",
           "page": 94,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "重い箱を運ぶ友達を助けた。",
+              "vi": "Tôi giúp bạn chuyển chiếc hộp nặng."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 444,
@@ -1210,7 +2141,14 @@ const extraUnits = {
           "meaningVi": "bắt nạt",
           "meaningEn": "bully",
           "page": 94,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "弱い者をいじめてはいけない。",
+              "vi": "Không được bắt nạt người yếu."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 445,
@@ -1219,7 +2157,14 @@ const extraUnits = {
           "meaningVi": "lừa gạt",
           "meaningEn": "deceive",
           "page": 94,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "うその話で人をだましてはいけない。",
+              "vi": "Không được dùng chuyện bịa để lừa người khác."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 446,
@@ -1228,7 +2173,14 @@ const extraUnits = {
           "meaningVi": "lấy trộm",
           "meaningEn": "steal",
           "page": 94,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "財布を盗まれて困っている。",
+              "vi": "Tôi đang khốn đốn vì bị trộm ví."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 447,
@@ -1237,7 +2189,14 @@ const extraUnits = {
           "meaningVi": "đâm vào và mắc lại",
           "meaningEn": "stick into",
           "page": 95,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "指に小さなとげが刺さった。",
+              "vi": "Một cái gai nhỏ đâm vào ngón tay tôi."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 448,
@@ -1246,7 +2205,14 @@ const extraUnits = {
           "meaningVi": "đâm chích",
           "meaningEn": "pierce",
           "page": 95,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "蚊に腕を刺された。",
+              "vi": "Tôi bị muỗi đốt ở cánh tay."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 449,
@@ -1255,7 +2221,14 @@ const extraUnits = {
           "meaningVi": "giết",
           "meaningEn": "kill",
           "page": 95,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "庭の虫をむやみに殺さないで。",
+              "vi": "Đừng tùy tiện giết côn trùng trong vườn."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 450,
@@ -1264,7 +2237,14 @@ const extraUnits = {
           "meaningVi": "ẩn mình",
           "meaningEn": "hide oneself",
           "page": 95,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "猫は机の下に隠れた。",
+              "vi": "Con mèo trốn dưới bàn."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 451,
@@ -1273,7 +2253,14 @@ const extraUnits = {
           "meaningVi": "che giấu",
           "meaningEn": "conceal",
           "page": 95,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "プレゼントを棚の奥に隠した。",
+              "vi": "Tôi giấu quà sâu trong kệ."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 452,
@@ -1282,7 +2269,14 @@ const extraUnits = {
           "meaningVi": "bị lấp đầy",
           "meaningEn": "be filled in",
           "page": 95,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "予定で手帳が埋まった。",
+              "vi": "Sổ tay kín lịch."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 453,
@@ -1291,7 +2285,14 @@ const extraUnits = {
           "meaningVi": "lấp vào",
           "meaningEn": "fill in or bury",
           "page": 95,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "庭の穴を土で埋めた。",
+              "vi": "Tôi dùng đất lấp cái hố trong vườn."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 454,
@@ -1300,7 +2301,14 @@ const extraUnits = {
           "meaningVi": "bao quanh",
           "meaningEn": "surround",
           "page": 95,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "家族で食卓を囲んだ。",
+              "vi": "Gia đình quây quần quanh bàn ăn."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 455,
@@ -1309,7 +2317,14 @@ const extraUnits = {
           "meaningVi": "bị nghẽn",
           "meaningEn": "be clogged",
           "page": 96,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "流しの排水口が詰まった。",
+              "vi": "Lỗ thoát nước bồn rửa bị tắc."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 456,
@@ -1318,7 +2333,14 @@ const extraUnits = {
           "meaningVi": "nhồi vào",
           "meaningEn": "pack tightly",
           "page": 96,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "スーツケースに服を詰めた。",
+              "vi": "Tôi xếp quần áo đầy va li."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 457,
@@ -1327,7 +2349,14 @@ const extraUnits = {
           "meaningVi": "mở ra",
           "meaningEn": "open",
           "page": 96,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "会議の資料を開いてください。",
+              "vi": "Xin mở tài liệu họp."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 458,
@@ -1336,7 +2365,14 @@ const extraUnits = {
           "meaningVi": "khép lại",
           "meaningEn": "close",
           "page": 96,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "読み終わって本を閉じた。",
+              "vi": "Đọc xong tôi gấp sách lại."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 459,
@@ -1345,7 +2381,14 @@ const extraUnits = {
           "meaningVi": "bay",
           "meaningEn": "fly",
           "page": 97,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "鳥が川の上を飛んでいる。",
+              "vi": "Chim đang bay trên sông."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 460,
@@ -1354,7 +2397,14 @@ const extraUnits = {
           "meaningVi": "cho bay",
           "meaningEn": "send flying",
           "page": 97,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "公園で紙飛行機を飛ばした。",
+              "vi": "Tôi phóng máy bay giấy trong công viên."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 461,
@@ -1363,7 +2413,14 @@ const extraUnits = {
           "meaningVi": "vẫy hoặc lắc",
           "meaningEn": "wave or shake",
           "page": 100,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "ホームから友達に手を振った。",
+              "vi": "Tôi đứng ở sân ga vẫy tay chào bạn."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 462,
@@ -1372,7 +2429,14 @@ const extraUnits = {
           "meaningVi": "lật trang",
           "meaningEn": "turn a page",
           "page": 100,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "次のページをめくってください。",
+              "vi": "Xin lật sang trang tiếp theo."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 463,
@@ -1381,7 +2445,14 @@ const extraUnits = {
           "meaningVi": "tình cờ thấy",
           "meaningEn": "catch sight of",
           "page": 100,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "駅で先生を見かけた。",
+              "vi": "Tôi tình cờ trông thấy thầy ở ga."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 464,
@@ -1390,7 +2461,14 @@ const extraUnits = {
           "meaningVi": "kiểm tra lại",
           "meaningEn": "verify",
           "page": 100,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "出る前に鍵を確かめた。",
+              "vi": "Trước khi ra ngoài tôi kiểm tra khóa cửa."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 465,
@@ -1399,7 +2477,14 @@ const extraUnits = {
           "meaningVi": "thử nghiệm",
           "meaningEn": "try out",
           "page": 100,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "新しい勉強法を試してみた。",
+              "vi": "Tôi thử một cách học mới."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 466,
@@ -1408,7 +2493,14 @@ const extraUnits = {
           "meaningVi": "lặp lại",
           "meaningEn": "repeat",
           "page": 100,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "同じ言葉を三回繰り返した。",
+              "vi": "Tôi lặp lại cùng một từ ba lần."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 467,
@@ -1417,7 +2509,14 @@ const extraUnits = {
           "meaningVi": "dịch",
           "meaningEn": "translate",
           "page": 100,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "この文を日本語に訳した。",
+              "vi": "Tôi dịch câu này sang tiếng Nhật."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 468,
@@ -1426,7 +2525,14 @@ const extraUnits = {
           "meaningVi": "tiến hành",
           "meaningEn": "carry out",
           "page": 100,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "来週アンケートを行う。",
+              "vi": "Tuần sau chúng tôi tiến hành khảo sát."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 469,
@@ -1435,7 +2541,14 @@ const extraUnits = {
           "meaningVi": "sai nhầm",
           "meaningEn": "be mistaken",
           "page": 101,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "私の考えが間違っていた。",
+              "vi": "Suy nghĩ của tôi đã sai."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 470,
@@ -1444,7 +2557,14 @@ const extraUnits = {
           "meaningVi": "nhầm lẫn",
           "meaningEn": "make a mistake",
           "page": 101,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "降りる駅を間違えた。",
+              "vi": "Tôi xuống nhầm ga."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 471,
@@ -1453,7 +2573,14 @@ const extraUnits = {
           "meaningVi": "tha thứ",
           "meaningEn": "forgive",
           "page": 101,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "友達は私の失敗を許してくれた。",
+              "vi": "Bạn đã tha thứ cho lỗi lầm của tôi."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 472,
@@ -1462,7 +2589,14 @@ const extraUnits = {
           "meaningVi": "quen dần",
           "meaningEn": "get accustomed",
           "page": 101,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "新しい仕事に少し慣れた。",
+              "vi": "Tôi đã hơi quen với công việc mới."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 473,
@@ -1471,7 +2605,14 @@ const extraUnits = {
           "meaningVi": "làm cho quen",
           "meaningEn": "accustom",
           "page": 101,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "短い会話を聞いて耳を慣らす。",
+              "vi": "Tôi nghe hội thoại ngắn để luyện cho tai quen."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 474,
@@ -1480,7 +2621,14 @@ const extraUnits = {
           "meaningVi": "đứng lên",
           "meaningEn": "stand",
           "page": 101,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "入口の前に立って待った。",
+              "vi": "Tôi đứng chờ trước cửa."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 475,
@@ -1489,7 +2637,14 @@ const extraUnits = {
           "meaningVi": "dựng lên",
           "meaningEn": "set upright",
           "page": 101,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "机の上に写真を立てた。",
+              "vi": "Tôi dựng tấm ảnh lên bàn."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 476,
@@ -1498,7 +2653,14 @@ const extraUnits = {
           "meaningVi": "được xây",
           "meaningEn": "be built",
           "page": 102,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "駅前に新しいビルが建った。",
+              "vi": "Một tòa nhà mới mọc lên trước ga."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 477,
@@ -1507,7 +2669,14 @@ const extraUnits = {
           "meaningVi": "xây dựng",
           "meaningEn": "build",
           "page": 102,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "祖父はこの家を建てた。",
+              "vi": "Ông tôi xây căn nhà này."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 478,
@@ -1516,7 +2685,14 @@ const extraUnits = {
           "meaningVi": "lớn lên",
           "meaningEn": "grow up",
           "page": 102,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "この花は日陰でも育つ。",
+              "vi": "Loài hoa này vẫn lớn được trong bóng râm."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 479,
@@ -1525,7 +2701,14 @@ const extraUnits = {
           "meaningVi": "nuôi dưỡng",
           "meaningEn": "raise",
           "page": 102,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "ベランダで野菜を育てている。",
+              "vi": "Tôi trồng rau ngoài ban công."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 480,
@@ -1534,7 +2717,14 @@ const extraUnits = {
           "meaningVi": "mọc lên",
           "meaningEn": "sprout",
           "page": 102,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "春になると草が生える。",
+              "vi": "Cỏ mọc khi xuân về."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 481,
@@ -1543,7 +2733,14 @@ const extraUnits = {
           "meaningVi": "để mọc",
           "meaningEn": "let grow",
           "page": 102,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "兄は最近ひげを生やしている。",
+              "vi": "Gần đây anh tôi để râu."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 482,
@@ -1552,7 +2749,14 @@ const extraUnits = {
           "meaningVi": "bị bẩn",
           "meaningEn": "get dirty",
           "page": 102,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "雨で靴が汚れた。",
+              "vi": "Giày bị bẩn vì mưa."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 483,
@@ -1561,7 +2765,14 @@ const extraUnits = {
           "meaningVi": "làm bẩn",
           "meaningEn": "soil",
           "page": 102,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "インクで机を汚してしまった。",
+              "vi": "Tôi lỡ làm bẩn bàn bằng mực."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 484,
@@ -1570,7 +2781,14 @@ const extraUnits = {
           "meaningVi": "bị hỏng",
           "meaningEn": "break down",
           "page": 102,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "古いラジオが壊れた。",
+              "vi": "Chiếc radio cũ bị hỏng."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 485,
@@ -1579,7 +2797,14 @@ const extraUnits = {
           "meaningVi": "làm hỏng",
           "meaningEn": "break something",
           "page": 102,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "落として時計を壊してしまった。",
+              "vi": "Tôi đánh rơi làm hỏng đồng hồ."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 486,
@@ -1588,7 +2813,14 @@ const extraUnits = {
           "meaningVi": "bị vỡ",
           "meaningEn": "shatter",
           "page": 103,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "床に落ちた皿が割れた。",
+              "vi": "Chiếc đĩa rơi xuống sàn và vỡ."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 487,
@@ -1597,7 +2829,14 @@ const extraUnits = {
           "meaningVi": "đập vỡ",
           "meaningEn": "smash",
           "page": 103,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "卵を割ってボウルに入れる。",
+              "vi": "Đập trứng rồi cho vào tô."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 488,
@@ -1606,7 +2845,14 @@ const extraUnits = {
           "meaningVi": "bị gãy",
           "meaningEn": "snap",
           "page": 103,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "強い風で枝が折れた。",
+              "vi": "Cành cây gãy vì gió mạnh."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 489,
@@ -1615,7 +2861,14 @@ const extraUnits = {
           "meaningVi": "bẻ gãy",
           "meaningEn": "bend or break something",
           "page": 103,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "紙を半分に折った。",
+              "vi": "Tôi gấp đôi tờ giấy."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 490,
@@ -1624,7 +2877,14 @@ const extraUnits = {
           "meaningVi": "bị rách",
           "meaningEn": "tear apart",
           "page": 103,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "袋の底が破れた。",
+              "vi": "Đáy túi bị rách."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 491,
@@ -1633,7 +2893,14 @@ const extraUnits = {
           "meaningVi": "xé rách",
           "meaningEn": "tear something",
           "page": 103,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "古いメモを小さく破った。",
+              "vi": "Tôi xé mảnh giấy ghi chú cũ thành những mẩu nhỏ."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 492,
@@ -1642,7 +2909,14 @@ const extraUnits = {
           "meaningVi": "uốn cong hoặc rẽ",
           "meaningEn": "curve or turn",
           "page": 103,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "次の角を右に曲がってください。",
+              "vi": "Hãy rẽ phải ở góc kế tiếp."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 493,
@@ -1651,7 +2925,14 @@ const extraUnits = {
           "meaningVi": "bẻ cong",
           "meaningEn": "bend something",
           "page": 103,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "針金を丸く曲げた。",
+              "vi": "Tôi uốn dây thép thành vòng tròn."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 494,
@@ -1660,7 +2941,14 @@ const extraUnits = {
           "meaningVi": "tuột ra",
           "meaningEn": "come off",
           "page": 104,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "かばんの金具が外れた。",
+              "vi": "Khóa kim loại của túi bị tuột."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 495,
@@ -1669,7 +2957,14 @@ const extraUnits = {
           "meaningVi": "tháo ra",
           "meaningEn": "remove",
           "page": 104,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "部屋に入って帽子を外した。",
+              "vi": "Tôi bỏ mũ ra khi vào phòng."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 496,
@@ -1678,7 +2973,14 @@ const extraUnits = {
           "meaningVi": "rung lắc",
           "meaningEn": "sway",
           "page": 104,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "地震で棚が大きく揺れた。",
+              "vi": "Cái kệ rung mạnh vì động đất."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 497,
@@ -1687,7 +2989,14 @@ const extraUnits = {
           "meaningVi": "làm rung",
           "meaningEn": "shake something",
           "page": 104,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "母はゆっくりゆりかごを揺らした。",
+              "vi": "Mẹ nhẹ nhàng đung đưa nôi."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 498,
@@ -1696,7 +3005,14 @@ const extraUnits = {
           "meaningVi": "chảy",
           "meaningEn": "flow",
           "page": 104,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "町の真ん中を川が流れている。",
+              "vi": "Con sông chảy qua giữa thị trấn."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 499,
@@ -1705,7 +3021,14 @@ const extraUnits = {
           "meaningVi": "cho chảy",
           "meaningEn": "let flow",
           "page": 104,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "水を流して流しを洗った。",
+              "vi": "Tôi xả nước rửa bồn."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 500,
@@ -1714,7 +3037,14 @@ const extraUnits = {
           "meaningVi": "bị ướt",
           "meaningEn": "get wet",
           "page": 105,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "急な雨で服が濡れた。",
+              "vi": "Áo tôi bị ướt vì cơn mưa bất chợt."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 501,
@@ -1723,7 +3053,14 @@ const extraUnits = {
           "meaningVi": "làm ướt",
           "meaningEn": "wet something",
           "page": 105,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "布を少し濡らして窓を拭いた。",
+              "vi": "Tôi làm ẩm khăn rồi lau cửa sổ."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 502,
@@ -1732,7 +3069,14 @@ const extraUnits = {
           "meaningVi": "lạc đường hoặc phân vân",
           "meaningEn": "lose one's way",
           "page": 105,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "初めての町で道に迷った。",
+              "vi": "Tôi bị lạc ở một thị trấn lạ."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 503,
@@ -1741,7 +3085,14 @@ const extraUnits = {
           "meaningVi": "phiền muộn",
           "meaningEn": "be troubled",
           "page": 105,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "進学するか就職するか悩んでいる。",
+              "vi": "Tôi phân vân giữa học tiếp và đi làm."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 504,
@@ -1750,7 +3101,14 @@ const extraUnits = {
           "meaningVi": "cuống lên",
           "meaningEn": "panic",
           "page": 105,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "寝坊して慌てて家を出た。",
+              "vi": "Tôi ngủ quên nên vội vã ra khỏi nhà."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 505,
@@ -1759,7 +3117,14 @@ const extraUnits = {
           "meaningVi": "tỉnh giấc",
           "meaningEn": "wake up",
           "page": 106,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "雨の音で目が覚めた。",
+              "vi": "Tiếng mưa làm tôi tỉnh giấc."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 506,
@@ -1768,7 +3133,14 @@ const extraUnits = {
           "meaningVi": "đánh thức",
           "meaningEn": "awaken someone",
           "page": 106,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "冷たい水で顔を洗って目を覚ます。",
+              "vi": "Tôi rửa mặt bằng nước lạnh cho tỉnh ngủ."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 507,
@@ -1777,7 +3149,14 @@ const extraUnits = {
           "meaningVi": "ngủ",
           "meaningEn": "sleep",
           "page": 106,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "昨夜はぐっすり眠れた。",
+              "vi": "Tối qua tôi ngủ rất ngon."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 508,
@@ -1786,7 +3165,14 @@ const extraUnits = {
           "meaningVi": "cầu nguyện",
           "meaningEn": "pray",
           "page": 106,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "家族の健康を祈った。",
+              "vi": "Tôi cầu cho gia đình khỏe mạnh."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 509,
@@ -1795,7 +3181,14 @@ const extraUnits = {
           "meaningVi": "chúc mừng",
           "meaningEn": "celebrate",
           "page": 106,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "みんなで友達の合格を祝った。",
+              "vi": "Chúng tôi cùng chúc mừng bạn thi đỗ."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 510,
@@ -1804,7 +3197,14 @@ const extraUnits = {
           "meaningVi": "cảm nhận",
           "meaningEn": "feel",
           "page": 106,
-          "pos": "動詞"
+          "pos": "動詞",
+          "examples": [
+            {
+              "jp": "朝の風に秋を感じた。",
+              "vi": "Qua làn gió buổi sáng tôi cảm nhận được mùa thu."
+            }
+          ],
+          "originalExample": true
         }
       ]
     }
@@ -1824,6 +3224,11 @@ const extraUnits = {
               "jp": "今日は歩けないくらい疲れた。",
               "vi": "Hôm nay tôi mệt đến mức không đi nổi.",
               "en": "I am so tired today that I cannot walk."
+            },
+            {
+              "jp": "声が出ないくらい緊張した。",
+              "vi": "Tôi hồi hộp đến mức không nói nên lời.",
+              "en": "I was so nervous I could hardly speak."
             }
           ],
           "originalExample": true
@@ -1840,6 +3245,11 @@ const extraUnits = {
               "jp": "一時間も待つくらいなら、歩いて帰る。",
               "vi": "Nếu phải đợi cả tiếng thì tôi thà đi bộ về.",
               "en": "I'd rather walk home than wait an hour."
+            },
+            {
+              "jp": "嫌な仕事を続けるくらいなら、新しい道を探したい。",
+              "vi": "Nếu phải tiếp tục công việc mình ghét thì tôi thà tìm hướng đi mới.",
+              "en": "I'd rather find a new path than stay in a job I hate."
             }
           ],
           "originalExample": true
@@ -1856,6 +3266,11 @@ const extraUnits = {
               "jp": "温かいうちにスープを飲んでください。",
               "vi": "Hãy uống súp khi còn nóng.",
               "en": "Please drink the soup while it is warm."
+            },
+            {
+              "jp": "忘れないうちに住所を書いておこう。",
+              "vi": "Hãy ghi địa chỉ lại khi còn nhớ.",
+              "en": "Let's write down the address before we forget."
             }
           ],
           "originalExample": true
@@ -1872,6 +3287,11 @@ const extraUnits = {
               "jp": "駅を中心に店が集まっている。",
               "vi": "Các cửa hàng tập trung quanh nhà ga.",
               "en": "Shops cluster around the station."
+            },
+            {
+              "jp": "この祭りは若者を中心に運営されている。",
+              "vi": "Thanh niên là lực lượng chính tổ chức lễ hội này.",
+              "en": "Young people play the central role in running this festival."
             }
           ],
           "originalExample": true
@@ -1888,6 +3308,11 @@ const extraUnits = {
               "jp": "京都をはじめ、多くの町を訪ねた。",
               "vi": "Tôi đã thăm nhiều thành phố, tiêu biểu là Kyoto.",
               "en": "I visited many cities, including Kyoto."
+            },
+            {
+              "jp": "校長先生をはじめ、多くの先生が応援に来た。",
+              "vi": "Nhiều giáo viên, trong đó có hiệu trưởng, đã đến cổ vũ.",
+              "en": "Many teachers, including the principal, came to cheer us on."
             }
           ],
           "originalExample": true
@@ -1904,6 +3329,11 @@ const extraUnits = {
               "jp": "先生は学生に対して丁寧に説明した。",
               "vi": "Thầy giải thích cặn kẽ cho sinh viên.",
               "en": "The teacher explained carefully to the students."
+            },
+            {
+              "jp": "この意見に対して質問はありますか。",
+              "vi": "Có ai có câu hỏi về ý kiến này không?",
+              "en": "Does anyone have a question about this opinion?"
             }
           ],
           "originalExample": true
@@ -1920,6 +3350,11 @@ const extraUnits = {
               "jp": "会議は本社において行われた。",
               "vi": "Cuộc họp diễn ra tại trụ sở chính.",
               "en": "The meeting took place at headquarters."
+            },
+            {
+              "jp": "大会は市民ホールにおいて開催される。",
+              "vi": "Đại hội sẽ diễn ra tại hội trường thành phố.",
+              "en": "The event will be held at the civic hall."
             }
           ],
           "originalExample": true
@@ -1936,6 +3371,11 @@ const extraUnits = {
               "jp": "調査は三年にわたって続いた。",
               "vi": "Cuộc khảo sát kéo dài suốt ba năm.",
               "en": "The survey continued for three years."
+            },
+            {
+              "jp": "工事は半年にわたって行われた。",
+              "vi": "Công trình được thi công suốt nửa năm.",
+              "en": "Construction lasted six months."
             }
           ],
           "originalExample": true
@@ -1952,6 +3392,11 @@ const extraUnits = {
               "jp": "私にとって家族が一番大切だ。",
               "vi": "Với tôi, gia đình là quan trọng nhất.",
               "en": "My family matters most to me."
+            },
+            {
+              "jp": "初心者にとって、この辞書は使いやすい。",
+              "vi": "Đối với người mới học, cuốn từ điển này dễ dùng.",
+              "en": "This dictionary is easy for beginners to use."
             }
           ],
           "originalExample": true
@@ -1968,6 +3413,11 @@ const extraUnits = {
               "jp": "料金は季節によって変わる。",
               "vi": "Giá thay đổi tùy theo mùa.",
               "en": "The price varies by season."
+            },
+            {
+              "jp": "店によって営業時間が違う。",
+              "vi": "Giờ mở cửa khác nhau tùy cửa hàng.",
+              "en": "Opening hours vary by store."
             }
           ],
           "originalExample": true
@@ -1988,6 +3438,11 @@ const extraUnits = {
               "jp": "この足跡は猫のものに違いない。",
               "vi": "Dấu chân này chắc hẳn là của mèo.",
               "en": "These must be a cat’s tracks."
+            },
+            {
+              "jp": "道がこんでいる。近くで祭りがあるに違いない。",
+              "vi": "Đường đông thế này. Chắc hẳn gần đây có lễ hội.",
+              "en": "The streets are packed. There must be a festival nearby."
             }
           ],
           "originalExample": true
@@ -2004,6 +3459,11 @@ const extraUnits = {
               "jp": "終電とは、その日の最後の電車のことだ。",
               "vi": "Shūden là chuyến tàu cuối trong ngày.",
               "en": "The last train is the final train of the day."
+            },
+            {
+              "jp": "徒歩とは、歩いて行くことです。",
+              "vi": "Toho nghĩa là đi bộ.",
+              "en": "Toho means going on foot."
             }
           ],
           "originalExample": true
@@ -2020,6 +3480,11 @@ const extraUnits = {
               "jp": "窓を開けたとたんに、鳥が飛び込んできた。",
               "vi": "Vừa mở cửa sổ thì một con chim bay vào.",
               "en": "A bird flew in just as I opened the window."
+            },
+            {
+              "jp": "席に座ったとたん、眠くなった。",
+              "vi": "Vừa ngồi xuống tôi đã thấy buồn ngủ.",
+              "en": "I felt sleepy as soon as I sat down."
             }
           ],
           "originalExample": true
@@ -2036,6 +3501,11 @@ const extraUnits = {
               "jp": "日が暮れるにつれて、寒くなった。",
               "vi": "Trời càng tối thì càng lạnh.",
               "en": "It grew colder as evening fell."
+            },
+            {
+              "jp": "練習を重ねるにつれて、発音が自然になった。",
+              "vi": "Càng luyện tập, cách phát âm càng tự nhiên.",
+              "en": "My pronunciation grew more natural as I practised."
             }
           ],
           "originalExample": true
@@ -2052,6 +3522,11 @@ const extraUnits = {
               "jp": "説明書にしたがって組み立てた。",
               "vi": "Tôi lắp theo sách hướng dẫn.",
               "en": "I assembled it according to the instructions."
+            },
+            {
+              "jp": "係員の指示にしたがって並んでください。",
+              "vi": "Hãy xếp hàng theo hướng dẫn của nhân viên.",
+              "en": "Please line up as directed by the staff."
             }
           ],
           "originalExample": true
@@ -2068,6 +3543,11 @@ const extraUnits = {
               "jp": "料理の最中に電話が鳴った。",
               "vi": "Điện thoại reo giữa lúc tôi đang nấu ăn.",
               "en": "The phone rang while I was cooking."
+            },
+            {
+              "jp": "会議の最中に停電した。",
+              "vi": "Đang giữa cuộc họp thì mất điện.",
+              "en": "The power went out in the middle of the meeting."
             }
           ],
           "originalExample": true
@@ -2084,6 +3564,11 @@ const extraUnits = {
               "jp": "予約してからでないと入れない。",
               "vi": "Phải đặt trước mới được vào.",
               "en": "You can only enter after making a reservation."
+            },
+            {
+              "jp": "実物を見てからでないと、買うかどうか決められない。",
+              "vi": "Phải xem tận mắt tôi mới quyết định mua được.",
+              "en": "I can't decide whether to buy it until I've seen it."
             }
           ],
           "originalExample": true
@@ -2100,6 +3585,11 @@ const extraUnits = {
               "jp": "引っ越して以来、自転車で通っている。",
               "vi": "Từ khi chuyển nhà tôi đi lại bằng xe đạp.",
               "en": "I have been commuting by bicycle since I moved."
+            },
+            {
+              "jp": "自転車を買って以来、毎朝公園を走っている。",
+              "vi": "Từ khi mua xe đạp, sáng nào tôi cũng đạp xe trong công viên.",
+              "en": "I've ridden through the park every morning since I bought a bicycle."
             }
           ],
           "originalExample": true
@@ -2116,6 +3606,11 @@ const extraUnits = {
               "jp": "この町では空き家が増える一方だ。",
               "vi": "Ở thị trấn này nhà bỏ trống ngày càng nhiều.",
               "en": "The number of vacant houses in this town keeps growing."
+            },
+            {
+              "jp": "修理の費用は増える一方だ。",
+              "vi": "Chi phí sửa chữa cứ tăng mãi.",
+              "en": "The cost of repairs keeps rising."
             }
           ],
           "originalExample": true
@@ -2132,6 +3627,11 @@ const extraUnits = {
               "jp": "終電が出たので、歩くしかない。",
               "vi": "Tàu cuối đã đi nên chỉ còn cách đi bộ.",
               "en": "The last train has left, so I have no choice but to walk."
+            },
+            {
+              "jp": "鍵がないので、家族が帰るのを待つしかない。",
+              "vi": "Không có chìa khóa nên tôi chỉ còn cách chờ người nhà về.",
+              "en": "Without a key I can only wait for my family to get home."
             }
           ],
           "originalExample": true
@@ -2148,6 +3648,11 @@ const extraUnits = {
               "jp": "彼は漢字はもちろん、文法にも詳しい。",
               "vi": "Anh ấy rành cả kanji lẫn ngữ pháp.",
               "en": "He knows grammar as well as kanji."
+            },
+            {
+              "jp": "この店は味はもちろん、サービスもいい。",
+              "vi": "Quán này đồ ăn ngon và dịch vụ cũng tốt.",
+              "en": "This restaurant has both good food and good service."
             }
           ],
           "originalExample": true
@@ -2164,6 +3669,11 @@ const extraUnits = {
               "jp": "買い物のついでに手紙を出した。",
               "vi": "Nhân tiện đi mua sắm tôi gửi thư.",
               "en": "I mailed a letter while out shopping."
+            },
+            {
+              "jp": "郵便局に行ったついでに、切手も買った。",
+              "vi": "Nhân tiện đến bưu điện tôi mua luôn tem.",
+              "en": "I bought stamps while I was at the post office."
             }
           ],
           "originalExample": true
@@ -2193,7 +3703,14 @@ const extraUnits = {
           "hanviet": "VỊ",
           "onyomi": "ミ",
           "kunyomi": "いま・だ",
-          "strokes": 5
+          "strokes": 5,
+          "examples": [
+            {
+              "jp": "会議の日程はまだ未定です。",
+              "vi": "Lịch họp vẫn chưa chốt."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 1052,
@@ -2214,7 +3731,14 @@ const extraUnits = {
           "hanviet": "MẠT",
           "onyomi": "マツ・バツ",
           "kunyomi": "すえ",
-          "strokes": 5
+          "strokes": 5,
+          "examples": [
+            {
+              "jp": "週末に祖母を訪ねる。",
+              "vi": "Cuối tuần tôi đến thăm bà."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 1053,
@@ -2235,7 +3759,14 @@ const extraUnits = {
           "hanviet": "NHƯỢC",
           "onyomi": "ジャク",
           "kunyomi": "わか・い",
-          "strokes": 8
+          "strokes": 8,
+          "examples": [
+            {
+              "jp": "若い人たちが店を開いた。",
+              "vi": "Những người trẻ đã mở cửa hàng."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 1054,
@@ -2256,7 +3787,14 @@ const extraUnits = {
           "hanviet": "VÃN",
           "onyomi": "バン",
           "kunyomi": "-",
-          "strokes": 12
+          "strokes": 12,
+          "examples": [
+            {
+              "jp": "今晩は家で食べます。",
+              "vi": "Tối nay tôi ăn ở nhà."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 1055,
@@ -2277,7 +3815,14 @@ const extraUnits = {
           "hanviet": "ĐẢO",
           "onyomi": "トウ",
           "kunyomi": "しま",
-          "strokes": 10
+          "strokes": 10,
+          "examples": [
+            {
+              "jp": "船で島に渡った。",
+              "vi": "Tôi đi thuyền sang đảo."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 1056,
@@ -2298,7 +3843,14 @@ const extraUnits = {
           "hanviet": "MÃNH",
           "onyomi": "-",
           "kunyomi": "さら",
-          "strokes": 5
+          "strokes": 5,
+          "examples": [
+            {
+              "jp": "お皿を二枚出してください。",
+              "vi": "Lấy giúp tôi hai cái đĩa."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 1057,
@@ -2319,7 +3871,14 @@ const extraUnits = {
           "hanviet": "HUYẾT",
           "onyomi": "ケツ",
           "kunyomi": "ち",
-          "strokes": 6
+          "strokes": 6,
+          "examples": [
+            {
+              "jp": "病院で血液の検査を受けた。",
+              "vi": "Tôi làm xét nghiệm máu ở bệnh viện."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 1058,
@@ -2340,7 +3899,14 @@ const extraUnits = {
           "hanviet": "TRỢ",
           "onyomi": "ジョ",
           "kunyomi": "たす・ける",
-          "strokes": 7
+          "strokes": 7,
+          "examples": [
+            {
+              "jp": "困っている旅行者を助けた。",
+              "vi": "Tôi giúp một du khách đang gặp khó khăn."
+            }
+          ],
+          "originalExample": true
         }
       ]
     },
@@ -2365,7 +3931,14 @@ const extraUnits = {
           "hanviet": "HOÀNG",
           "onyomi": "コウ・オウ",
           "kunyomi": "き",
-          "strokes": 11
+          "strokes": 11,
+          "examples": [
+            {
+              "jp": "黄色のボタンを押してください。",
+              "vi": "Hãy nhấn nút màu vàng."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 108,
@@ -2386,7 +3959,14 @@ const extraUnits = {
           "hanviet": "HỘI",
           "onyomi": "カイ・エ",
           "kunyomi": "-",
-          "strokes": 12
+          "strokes": 12,
+          "examples": [
+            {
+              "jp": "寝る前に絵本を読む。",
+              "vi": "Tôi đọc sách tranh trước khi ngủ."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 109,
@@ -2407,7 +3987,14 @@ const extraUnits = {
           "hanviet": "TỔ",
           "onyomi": "ソ",
           "kunyomi": "く・む",
-          "strokes": 11
+          "strokes": 11,
+          "examples": [
+            {
+              "jp": "好きな番組を録画した。",
+              "vi": "Tôi ghi hình chương trình yêu thích."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 110,
@@ -2428,7 +4015,14 @@ const extraUnits = {
           "hanviet": "THÚC",
           "onyomi": "ソク",
           "kunyomi": "たば",
-          "strokes": 7
+          "strokes": 7,
+          "examples": [
+            {
+              "jp": "友達との約束を守った。",
+              "vi": "Tôi giữ lời hẹn với bạn."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 111,
@@ -2449,7 +4043,14 @@ const extraUnits = {
           "hanviet": "THỤ",
           "onyomi": "ジュ",
           "kunyomi": "さず・ける",
-          "strokes": 11
+          "strokes": 11,
+          "examples": [
+            {
+              "jp": "授業は九時に始まる。",
+              "vi": "Lớp học bắt đầu lúc chín giờ."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 112,
@@ -2470,7 +4071,14 @@ const extraUnits = {
           "hanviet": "ĐỘ",
           "onyomi": "ト",
           "kunyomi": "わた・る",
-          "strokes": 12
+          "strokes": 12,
+          "examples": [
+            {
+              "jp": "受付で書類を渡した。",
+              "vi": "Tôi đưa hồ sơ ở quầy tiếp tân."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 113,
@@ -2491,7 +4099,14 @@ const extraUnits = {
           "hanviet": "TÍCH",
           "onyomi": "セキ",
           "kunyomi": "むかし",
-          "strokes": 8
+          "strokes": 8,
+          "examples": [
+            {
+              "jp": "昔、ここに学校があった。",
+              "vi": "Ngày trước ở đây có trường học."
+            }
+          ],
+          "originalExample": true
         }
       ]
     },
@@ -2516,7 +4131,14 @@ const extraUnits = {
           "hanviet": "DỤC",
           "onyomi": "イク",
           "kunyomi": "そだ・つ",
-          "strokes": 8
+          "strokes": 8,
+          "examples": [
+            {
+              "jp": "大学で教育を学んでいる。",
+              "vi": "Tôi học ngành giáo dục ở đại học."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 165,
@@ -2537,7 +4159,14 @@ const extraUnits = {
           "hanviet": "CHỦNG",
           "onyomi": "シュ",
           "kunyomi": "たね",
-          "strokes": 14
+          "strokes": 14,
+          "examples": [
+            {
+              "jp": "この店には三種類のお茶がある。",
+              "vi": "Cửa hàng có ba loại trà."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 166,
@@ -2558,7 +4187,14 @@ const extraUnits = {
           "hanviet": "LOẠI",
           "onyomi": "ルイ",
           "kunyomi": "たぐ・い",
-          "strokes": 18
+          "strokes": 18,
+          "examples": [
+            {
+              "jp": "必要な書類をそろえた。",
+              "vi": "Tôi chuẩn bị đủ giấy tờ cần thiết."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 167,
@@ -2579,7 +4215,14 @@ const extraUnits = {
           "hanviet": "SƯ",
           "onyomi": "シ",
           "kunyomi": "-",
-          "strokes": 10
+          "strokes": 10,
+          "examples": [
+            {
+              "jp": "姉は高校の教師です。",
+              "vi": "Chị tôi là giáo viên cấp ba."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 168,
@@ -2600,7 +4243,14 @@ const extraUnits = {
           "hanviet": "THÊ",
           "onyomi": "サイ",
           "kunyomi": "つま",
-          "strokes": 8
+          "strokes": 8,
+          "examples": [
+            {
+              "jp": "妻と一緒に夕食を作った。",
+              "vi": "Tôi cùng vợ nấu bữa tối."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 169,
@@ -2621,7 +4271,14 @@ const extraUnits = {
           "hanviet": "MÃ",
           "onyomi": "バ",
           "kunyomi": "うま",
-          "strokes": 10
+          "strokes": 10,
+          "examples": [
+            {
+              "jp": "牧場で馬に乗った。",
+              "vi": "Tôi cưỡi ngựa ở nông trại."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 170,
@@ -2642,7 +4299,14 @@ const extraUnits = {
           "hanviet": "THẠCH",
           "onyomi": "セキ・シャク",
           "kunyomi": "いし",
-          "strokes": 5
+          "strokes": 5,
+          "examples": [
+            {
+              "jp": "川で丸い石を拾った。",
+              "vi": "Tôi nhặt một hòn đá tròn bên sông."
+            }
+          ],
+          "originalExample": true
         }
       ]
     },
@@ -2667,7 +4331,14 @@ const extraUnits = {
           "hanviet": "SA",
           "onyomi": "サ・シャ",
           "kunyomi": "すな",
-          "strokes": 9
+          "strokes": 9,
+          "examples": [
+            {
+              "jp": "コーヒーに砂糖を入れた。",
+              "vi": "Tôi cho đường vào cà phê."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 172,
@@ -2688,7 +4359,14 @@ const extraUnits = {
           "hanviet": "DIÊM",
           "onyomi": "エン",
           "kunyomi": "しお",
-          "strokes": 13
+          "strokes": 13,
+          "examples": [
+            {
+              "jp": "スープに塩を少し足した。",
+              "vi": "Tôi thêm chút muối vào súp."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 173,
@@ -2709,7 +4387,14 @@ const extraUnits = {
           "hanviet": "DU",
           "onyomi": "ユ",
           "kunyomi": "あぶら",
-          "strokes": 8
+          "strokes": 8,
+          "examples": [
+            {
+              "jp": "フライパンに油をひく。",
+              "vi": "Tráng chảo bằng dầu."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 174,
@@ -2730,7 +4415,14 @@ const extraUnits = {
           "hanviet": "LỤC",
           "onyomi": "リョク",
           "kunyomi": "みどり",
-          "strokes": 14
+          "strokes": 14,
+          "examples": [
+            {
+              "jp": "食後に緑茶を飲んだ。",
+              "vi": "Tôi uống trà xanh sau bữa ăn."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 175,
@@ -2751,7 +4443,14 @@ const extraUnits = {
           "hanviet": "HỒNG",
           "onyomi": "コウ・ク",
           "kunyomi": "べに",
-          "strokes": 9
+          "strokes": 9,
+          "examples": [
+            {
+              "jp": "紅茶にレモンを入れた。",
+              "vi": "Tôi cho chanh vào trà đen."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 176,
@@ -2772,7 +4471,14 @@ const extraUnits = {
           "hanviet": "SÁCH",
           "onyomi": "サツ・サク",
           "kunyomi": "-",
-          "strokes": 5
+          "strokes": 5,
+          "examples": [
+            {
+              "jp": "図書館で本を一冊借りた。",
+              "vi": "Tôi mượn một cuốn sách ở thư viện."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 177,
@@ -2793,7 +4499,14 @@ const extraUnits = {
           "hanviet": "CÁ",
           "onyomi": "コ",
           "kunyomi": "-",
-          "strokes": 10
+          "strokes": 10,
+          "examples": [
+            {
+              "jp": "りんごを一個ください。",
+              "vi": "Cho tôi một quả táo."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 178,
@@ -2814,7 +4527,14 @@ const extraUnits = {
           "hanviet": "MAI",
           "onyomi": "マイ",
           "kunyomi": "-",
-          "strokes": 8
+          "strokes": 8,
+          "examples": [
+            {
+              "jp": "紙を一枚取った。",
+              "vi": "Tôi lấy một tờ giấy."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 179,
@@ -2835,7 +4555,14 @@ const extraUnits = {
           "hanviet": "CÁO",
           "onyomi": "コク",
           "kunyomi": "つ・げる",
-          "strokes": 7
+          "strokes": 7,
+          "examples": [
+            {
+              "jp": "駅で新しい広告を見た。",
+              "vi": "Tôi thấy quảng cáo mới ở ga."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 180,
@@ -2856,7 +4583,14 @@ const extraUnits = {
           "hanviet": "LỢI",
           "onyomi": "リ",
           "kunyomi": "き・く",
-          "strokes": 7
+          "strokes": 7,
+          "examples": [
+            {
+              "jp": "駅が近くて便利です。",
+              "vi": "Gần ga nên rất tiện."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 181,
@@ -2877,7 +4611,14 @@ const extraUnits = {
           "hanviet": "CÁT",
           "onyomi": "カツ",
           "kunyomi": "わ・る",
-          "strokes": 12
+          "strokes": 12,
+          "examples": [
+            {
+              "jp": "学生には割引があります。",
+              "vi": "Có giảm giá cho học sinh, sinh viên."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 182,
@@ -2898,7 +4639,14 @@ const extraUnits = {
           "hanviet": "BỘI",
           "onyomi": "バイ",
           "kunyomi": "-",
-          "strokes": 10
+          "strokes": 10,
+          "examples": [
+            {
+              "jp": "人数が去年の二倍になった。",
+              "vi": "Số người đã tăng gấp đôi năm ngoái."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 183,
@@ -2919,7 +4667,14 @@ const extraUnits = {
           "hanviet": "TRỊ",
           "onyomi": "チ",
           "kunyomi": "ね・あたい",
-          "strokes": 10
+          "strokes": 10,
+          "examples": [
+            {
+              "jp": "この靴の値段を教えてください。",
+              "vi": "Xin cho biết giá đôi giày này."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 184,
@@ -2940,7 +4695,14 @@ const extraUnits = {
           "hanviet": "THƯƠNG",
           "onyomi": "ショウ",
           "kunyomi": "あきな・う",
-          "strokes": 11
+          "strokes": 11,
+          "examples": [
+            {
+              "jp": "新しい商品が棚に並んだ。",
+              "vi": "Sản phẩm mới đã được bày lên kệ."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 185,
@@ -2961,7 +4723,14 @@ const extraUnits = {
           "hanviet": "CHI",
           "onyomi": "シ",
           "kunyomi": "ささ・える",
-          "strokes": 4
+          "strokes": 4,
+          "examples": [
+            {
+              "jp": "来月、大阪支店に移ります。",
+              "vi": "Tháng sau tôi chuyển sang chi nhánh Osaka."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 186,
@@ -2982,7 +4751,14 @@ const extraUnits = {
           "hanviet": "PHẤT",
           "onyomi": "フツ",
           "kunyomi": "はら・う",
-          "strokes": 5
+          "strokes": 5,
+          "examples": [
+            {
+              "jp": "カードで代金を払った。",
+              "vi": "Tôi thanh toán bằng thẻ."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 187,
@@ -3003,7 +4779,14 @@ const extraUnits = {
           "hanviet": "MỄ",
           "onyomi": "ベイ・マイ",
           "kunyomi": "こめ",
-          "strokes": 6
+          "strokes": 6,
+          "examples": [
+            {
+              "jp": "米を洗ってから炊く。",
+              "vi": "Vo gạo rồi nấu cơm."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 188,
@@ -3024,7 +4807,14 @@ const extraUnits = {
           "hanviet": "CẤP",
           "onyomi": "キュウ",
           "kunyomi": "-",
-          "strokes": 9
+          "strokes": 9,
+          "examples": [
+            {
+              "jp": "高級な旅館に泊まった。",
+              "vi": "Tôi nghỉ ở một nhà trọ cao cấp."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 189,
@@ -3045,7 +4835,14 @@ const extraUnits = {
           "hanviet": "TÀN",
           "onyomi": "ザン",
           "kunyomi": "のこ・る",
-          "strokes": 10
+          "strokes": 10,
+          "examples": [
+            {
+              "jp": "教室に二人だけ残った。",
+              "vi": "Chỉ còn hai người ở lại lớp."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 190,
@@ -3066,7 +4863,14 @@ const extraUnits = {
           "hanviet": "HÌNH",
           "onyomi": "ケイ",
           "kunyomi": "かた",
-          "strokes": 9
+          "strokes": 9,
+          "examples": [
+            {
+              "jp": "型に生地を流し込んだ。",
+              "vi": "Tôi đổ bột vào khuôn."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 191,
@@ -3087,7 +4891,14 @@ const extraUnits = {
           "hanviet": "THUẾ",
           "onyomi": "ゼイ",
           "kunyomi": "-",
-          "strokes": 12
+          "strokes": 12,
+          "examples": [
+            {
+              "jp": "税金の使い道を調べた。",
+              "vi": "Tôi tìm hiểu tiền thuế được dùng vào việc gì."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 192,
@@ -3108,7 +4919,14 @@ const extraUnits = {
           "hanviet": "-",
           "onyomi": "-",
           "kunyomi": "こ・む",
-          "strokes": 5
+          "strokes": 5,
+          "examples": [
+            {
+              "jp": "この価格は税込です。",
+              "vi": "Giá này đã bao gồm thuế."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 193,
@@ -3129,7 +4947,14 @@ const extraUnits = {
           "hanviet": "GIÁ",
           "onyomi": "カ",
           "kunyomi": "あたい",
-          "strokes": 8
+          "strokes": 8,
+          "examples": [
+            {
+              "jp": "二つの店の価格を比べた。",
+              "vi": "Tôi so sánh giá ở hai cửa hàng."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 194,
@@ -3150,7 +4975,14 @@ const extraUnits = {
           "hanviet": "CÁCH",
           "onyomi": "カク",
           "kunyomi": "-",
-          "strokes": 10
+          "strokes": 10,
+          "examples": [
+            {
+              "jp": "妹は入学試験に合格した。",
+              "vi": "Em gái tôi đã thi đỗ kỳ thi đầu vào."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 195,
@@ -3171,7 +5003,14 @@ const extraUnits = {
           "hanviet": "THÂN",
           "onyomi": "シン",
           "kunyomi": "もう・す",
-          "strokes": 5
+          "strokes": 5,
+          "examples": [
+            {
+              "jp": "申込書を窓口に出した。",
+              "vi": "Tôi nộp đơn đăng ký tại quầy."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 196,
@@ -3192,7 +5031,14 @@ const extraUnits = {
           "hanviet": "KÝ",
           "onyomi": "キ",
           "kunyomi": "しる・す",
-          "strokes": 10
+          "strokes": 10,
+          "examples": [
+            {
+              "jp": "住所をここに記入してください。",
+              "vi": "Hãy điền địa chỉ vào đây."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 197,
@@ -3213,7 +5059,14 @@ const extraUnits = {
           "hanviet": "LỆ",
           "onyomi": "レイ",
           "kunyomi": "たと・える",
-          "strokes": 8
+          "strokes": 8,
+          "examples": [
+            {
+              "jp": "例えば、バスなら半額です。",
+              "vi": "Ví dụ, nếu đi xe buýt thì chỉ bằng nửa giá."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 198,
@@ -3234,7 +5087,14 @@ const extraUnits = {
           "hanviet": "LINH",
           "onyomi": "レイ",
           "kunyomi": "-",
-          "strokes": 17
+          "strokes": 17,
+          "examples": [
+            {
+              "jp": "参加者の年齢を確認した。",
+              "vi": "Tôi kiểm tra tuổi của người tham gia."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 199,
@@ -3255,7 +5115,14 @@ const extraUnits = {
           "hanviet": "TUẾ",
           "onyomi": "サイ",
           "kunyomi": "-",
-          "strokes": 13
+          "strokes": 13,
+          "examples": [
+            {
+              "jp": "弟は今年二十歳になる。",
+              "vi": "Năm nay em trai tôi tròn hai mươi tuổi."
+            }
+          ],
+          "originalExample": true
         },
         {
           "id": 200,
@@ -3276,7 +5143,14 @@ const extraUnits = {
           "hanviet": "TÍNH",
           "onyomi": "セイ・ショウ",
           "kunyomi": "-",
-          "strokes": 8
+          "strokes": 8,
+          "examples": [
+            {
+              "jp": "この仕事は性別を問いません。",
+              "vi": "Công việc này không phân biệt giới tính."
+            }
+          ],
+          "originalExample": true
         }
       ]
     }
