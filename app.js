@@ -33,7 +33,7 @@ const APP_STATE = {
   // Quiz state
   quizSubFilter: 'all',
   quizList: [],
-  quizSingle: localStorage.getItem('n3_pdf_quiz_single') !== 'false',
+  quizSingle: localStorage.getItem('n3_pdf_quiz_single') === 'true',
   quizIndex: 0,
   quizAnswers: JSON.parse(localStorage.getItem('n3_pdf_quiz_answers') || '{}'),
 
@@ -91,66 +91,43 @@ function renderBilingualInline(viText, enText) {
    2. DATA ACCESSORS & NORMALIZATION FOR 3 BOOKS (UNITS 1 - 3)
    ========================================================================== */
 function getGoiUnitsMap() {
-  return {
-    u1: window.GOI_UNIT1_DATA || { words: [], columns: [], exercises: [], pdfPages: [8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31] },
-    u2: window.GOI_UNIT2_DATA || { words: [], columns: [], exercises: [], pdfPages: [32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57] },
-    u3: window.GOI_UNIT3_DATA || { words: [], columns: [], exercises: [], pdfPages: [58,59,60,61,62,63,64,65,66,67,68,69] }
-  };
+  return {u1: window.GOI_UNIT1_DATA, u2: window.GOI_UNIT2_DATA, u3: window.GOI_UNIT3_DATA, ...extraUnits.goi};
 }
 
 function getBunpouUnitsMap() {
-  return {
-    u1: window.BUNPOU_UNIT1_DATA || { grammarList: [], dictation: [], exercises: [], pdfPages: [7,8,9,10,11,12,13,14] },
-    u2: window.BUNPOU_UNIT2_DATA || { grammarList: [], dictation: [], exercises: [], pdfPages: [15,16,17,18,19,20,21,22] },
-    u3: window.BUNPOU_UNIT3_DATA || { grammarList: [], dictation: [], exercises: [], pdfPages: [23,24,25,26,27,28,29,30] }
-  };
+  return {u1: window.BUNPOU_UNIT1_DATA, u2: window.BUNPOU_UNIT2_DATA, u3: window.BUNPOU_UNIT3_DATA, ...extraUnits.bunpou};
 }
 
 function getKanjiUnitsMap() {
-  return {
-    u1: window.KANJI_WEEK1_DATA || { kanjiList: [], exercises: [], days: [], pdfPages: [11,12,13,14,15,16,17,18,19,20,21,22,23,24,25] },
-    u2: window.KANJI_WEEK2_DATA || { kanjiList: [], exercises: [], days: [], pdfPages: [27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42] },
-    u3: window.KANJI_WEEK3_DATA || { kanjiList: [], exercises: [], days: [], pdfPages: [43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58] }
-  };
+  const units = {u4: extraUnits.kanji.u4};
+  for (let week = 1; week <= 3; week++) {
+    const base = window['KANJI_WEEK'+week+'_DATA'];
+    const extra = extraUnits.kanji['u'+week];
+    units['u'+week] = {...base,
+      kanjiList: [...base.kanjiList, ...extra.kanjiList],
+      pdfPages: [...new Set([...base.pdfPages, ...extra.pdfPages])],
+      exercises: [...base.exercises, ...extra.exercises]
+    };
+  }
+  return {u1:units.u1, u2:units.u2, u3:units.u3, u4:units.u4};
+}
+
+function selectedUnitData(units, fields) {
+  if (APP_STATE.unit !== 'all') return units[APP_STATE.unit] || units.u1;
+  const data = {};
+  for (const field of fields) data[field] = Object.values(units).flatMap(unit => unit[field] || []);
+  data.pdfPages = [...new Set(data.pdfPages)].sort((a,b) => a-b);
+  return data;
 }
 
 function getGoiData() {
-  const map = getGoiUnitsMap();
-  if (APP_STATE.unit === 'all') {
-    return {
-      words: [...(map.u1.words || []), ...(map.u2.words || []), ...(map.u3.words || [])],
-      columns: [...(map.u1.columns || []), ...(map.u2.columns || []), ...(map.u3.columns || [])],
-      exercises: [...(map.u1.exercises || []), ...(map.u2.exercises || []), ...(map.u3.exercises || [])],
-      pdfPages: [...(map.u1.pdfPages || []), ...(map.u2.pdfPages || []), ...(map.u3.pdfPages || [])]
-    };
-  }
-  return map[APP_STATE.unit] || map.u1;
+  return selectedUnitData(getGoiUnitsMap(), ['words','columns','exercises','pdfPages']);
 }
-
 function getBunpouData() {
-  const map = getBunpouUnitsMap();
-  if (APP_STATE.unit === 'all') {
-    return {
-      grammarList: [...(map.u1.grammarList || []), ...(map.u2.grammarList || []), ...(map.u3.grammarList || [])],
-      dictation: [...(map.u1.dictation || []), ...(map.u2.dictation || []), ...(map.u3.dictation || [])],
-      exercises: [...(map.u1.exercises || []), ...(map.u2.exercises || []), ...(map.u3.exercises || [])],
-      pdfPages: [...(map.u1.pdfPages || []), ...(map.u2.pdfPages || []), ...(map.u3.pdfPages || [])]
-    };
-  }
-  return map[APP_STATE.unit] || map.u1;
+  return selectedUnitData(getBunpouUnitsMap(), ['grammarList','dictation','exercises','pdfPages']);
 }
-
 function getKanjiData() {
-  const map = getKanjiUnitsMap();
-  if (APP_STATE.unit === 'all') {
-    return {
-      kanjiList: [...(map.u1.kanjiList || []), ...(map.u2.kanjiList || []), ...(map.u3.kanjiList || [])],
-      exercises: [...(map.u1.exercises || []), ...(map.u2.exercises || []), ...(map.u3.exercises || [])],
-      days: [...(map.u1.days || []), ...(map.u2.days || []), ...(map.u3.days || [])],
-      pdfPages: [...(map.u1.pdfPages || []), ...(map.u2.pdfPages || []), ...(map.u3.pdfPages || [])]
-    };
-  }
-  return map[APP_STATE.unit] || map.u1;
+  return selectedUnitData(getKanjiUnitsMap(), ['kanjiList','days','exercises','pdfPages']);
 }
 
 function getHardKey(book, id) {
@@ -192,7 +169,9 @@ function getUnitTabsForCurrentBook() {
       { id: 'u1', labelVi: 'Unit 1: Danh từ (1–120)', labelEn: 'Unit 1: Nouns (1–120)' },
       { id: 'u2', labelVi: 'Unit 2: Động từ (121–258)', labelEn: 'Unit 2: Verbs (121–258)' },
       { id: 'u3', labelVi: 'Unit 3: Tính từ (259–310)', labelEn: 'Unit 3: Adjectives (259–310)' },
-      { id: 'all', labelVi: 'Tất cả U1–U3 (1–310)', labelEn: 'All U1–U3 (1–310)' }
+      { id: 'u4', labelVi: 'Unit 4: Danh từ (311–410)', labelEn: 'Unit 4: Nouns (311–410)' },
+      { id: 'u5', labelVi: 'Unit 5: Động từ (411–510)', labelEn: 'Unit 5: Verbs (411–510)' },
+      { id: 'all', labelVi: 'Tất cả U1–U5 (1–510)', labelEn: 'All U1–U5 (1–510)' }
     ];
   }
   if (APP_STATE.book === 'kanji') {
@@ -200,18 +179,32 @@ function getUnitTabsForCurrentBook() {
       { id: 'u1', labelVi: 'Tuần 1: でかける①', labelEn: 'Week 1: Going Out ①' },
       { id: 'u2', labelVi: 'Tuần 2: でかける②', labelEn: 'Week 2: Going Out ②' },
       { id: 'u3', labelVi: 'Tuần 3: つかう', labelEn: 'Week 3: Using Things' },
-      { id: 'all', labelVi: 'Tất cả Tuần 1–3', labelEn: 'All Weeks 1–3' }
+      { id: 'u4', labelVi: 'Tuần 4 (171–200)', labelEn: 'Week 4 (171–200)' },
+      { id: 'all', labelVi: 'Tất cả (1–200)', labelEn: 'All (1–200)' }
     ];
   }
   return [
     { id: 'u1', labelVi: 'Unit 1 (Mẫu 1–8)', labelEn: 'Unit 1 (Patterns 1–8)' },
     { id: 'u2', labelVi: 'Unit 2 (Mẫu 9–15)', labelEn: 'Unit 2 (Patterns 9–15)' },
     { id: 'u3', labelVi: 'Unit 3 (Mẫu 16–28)', labelEn: 'Unit 3 (Patterns 16–28)' },
-    { id: 'all', labelVi: 'Tất cả U1–U3 (1–28)', labelEn: 'All U1–U3 (1–28)' }
+    { id: 'u4', labelVi: 'Unit 4 (Mẫu 29–38)', labelEn: 'Unit 4 (Patterns 29–38)' },
+    { id: 'u5', labelVi: 'Unit 5 (Mẫu 39–50)', labelEn: 'Unit 5 (Patterns 39–50)' },
+    { id: 'all', labelVi: 'Tất cả (1–50)', labelEn: 'All (1–50)' }
   ];
 }
 
 function getScopesForCurrentBook() {
+  if (APP_STATE.book !== 'kanji' && ['u4','u5'].includes(APP_STATE.unit)) {
+    const items = getRawItemsForCurrentBook();
+    const first = items[0].id, last = items[items.length-1].id;
+    const scopes = [{id:'all',labelVi:'Tất cả',labelEn:'All',filter:()=>true}];
+    const size = APP_STATE.book === 'goi' ? 25 : 5;
+    for (let from=first; from<=last; from+=size) {
+      const to = Math.min(from+size-1,last);
+      scopes.push({id:'r'+from,labelVi:from+'–'+to,labelEn:from+'–'+to,filter:item=>item.id>=from && item.id<=to});
+    }
+    return scopes;
+  }
   if (APP_STATE.book === 'goi') {
     if (APP_STATE.unit === 'u1') {
       return [
@@ -247,15 +240,17 @@ function getScopesForCurrentBook() {
       ];
     }
     return [
-      { id: 'all', labelVi: 'Tất cả (1–310)', labelEn: 'All (1–310)', filter: () => true },
+      { id: 'all', labelVi: 'Tất cả (1–510)', labelEn: 'All (1–510)', filter: () => true },
       { id: 'u1', labelVi: 'Unit 1 (1–120)', labelEn: 'Unit 1 (1–120)', filter: (w) => w.id >= 1 && w.id <= 120 },
       { id: 'u2', labelVi: 'Unit 2 (121–258)', labelEn: 'Unit 2 (121–258)', filter: (w) => w.id >= 121 && w.id <= 258 },
-      { id: 'u3', labelVi: 'Unit 3 (259–310)', labelEn: 'Unit 3 (259–310)', filter: (w) => w.id >= 259 && w.id <= 310 }
+      { id: 'u3', labelVi: 'Unit 3 (259–310)', labelEn: 'Unit 3 (259–310)', filter: (w) => w.id >= 259 && w.id <= 310 },
+      { id:'u4',labelVi:'Unit 4',labelEn:'Unit 4',filter:w=>w.id>=311 && w.id<=410 },
+      { id:'u5',labelVi:'Unit 5',labelEn:'Unit 5',filter:w=>w.id>=411 && w.id<=510 }
     ];
   }
   if (APP_STATE.book === 'kanji') {
     const kData = getKanjiData();
-    const dayPills = (kData.days || []).filter((d) => d.dayNum <= 6).map((d) => ({
+    const dayPills = (kData.days || []).map((d) => ({
       id: `d${d.dayNum}`,
       labelVi: d.titleJp || `Ngày ${d.dayNum}`,
       labelEn: d.titleEn || `Day ${d.dayNum}`,
@@ -263,11 +258,11 @@ function getScopesForCurrentBook() {
     }));
     if (APP_STATE.unit === 'all') {
       return [
-        { id: 'all', labelVi: 'Tất cả Tuần 1–3', labelEn: 'All Weeks 1–3', filter: () => true }
+        { id: 'all', labelVi: 'Tất cả (1–200)', labelEn: 'All (1–200)', filter: () => true }
       ];
     }
     return [
-      { id: 'all', labelVi: 'Cả Tuần (Ngày 1–6)', labelEn: 'All Week (Days 1–6)', filter: () => true },
+      { id: 'all', labelVi: 'Cả tuần', labelEn: 'All days', filter: () => true },
       ...dayPills
     ];
   }
@@ -294,7 +289,7 @@ function getScopesForCurrentBook() {
     ];
   }
   return [
-    { id: 'all', labelVi: 'Tất cả U1–U3 (Mẫu 1–28)', labelEn: 'All U1–U3 (Patterns 1–28)', filter: () => true }
+    { id: 'all', labelVi: 'Tất cả (1–50)', labelEn: 'All (1–50)', filter: () => true }
   ];
 }
 
@@ -372,6 +367,7 @@ function renderUnitTabs() {
 
 function switchBookTab(book) {
   APP_STATE.book = book;
+  if (book === 'kanji' && APP_STATE.unit === 'u5') { APP_STATE.unit = 'u4'; localStorage.setItem('n3_pdf_unit','u4'); }
   localStorage.setItem('n3_pdf_book', book);
   APP_STATE.scope = 'all';
   APP_STATE.filterHardOnly = false;
@@ -743,7 +739,7 @@ function renderGoiFlashcard(item, maskClass) {
         <div class="font-bold">・${ex.jp}</div>
         ${ex.hira ? `<div class="text-[11px] text-slate-500 mt-0.5 ${maskClass}">${ex.hira}</div>` : ''}
       </div>
-      <button onclick="event.stopPropagation(); speakText(${JSON.stringify(ex.jp.replace(/[｛｝\{\}○×]/g, ''))})" class="w-7 h-7 rounded-full bg-white border border-slate-200 text-emerald-600 shrink-0 flex items-center justify-center hover:bg-emerald-50">
+      <button onclick="event.stopPropagation(); speakText(${speechArgument(ex.jp.replace(/[｛｝\{\}○×]/g, ''))})" class="w-7 h-7 rounded-full bg-white border border-slate-200 text-emerald-600 shrink-0 flex items-center justify-center hover:bg-emerald-50">
         <i class="fa-solid fa-volume-low text-xs"></i>
       </button>
     </div>
@@ -812,7 +808,7 @@ function renderGoiFlashcard(item, maskClass) {
 
 function renderKanjiFlashcard(item, maskClass) {
   // FRONT
-  document.getElementById('fcFrontBadge').innerText = `Kanji #${item.id} (${item.day}日目)`;
+  document.getElementById('fcFrontBadge').innerText = `Kanji #${item.bookNum || item.id} (${item.day}日目)`;
   document.getElementById('fcFrontPos').innerText = `${item.strokes || ''}画`;
   document.getElementById('fcFrontPageBtn').innerHTML = `<i class="fa-regular fa-file-lines mr-1"></i>Trang ${item.page || 12}`;
 
@@ -829,7 +825,7 @@ function renderKanjiFlashcard(item, maskClass) {
         <span class="font-black text-slate-900 text-sm sm:text-base">${c.word}</span>
         <span class="text-emerald-700 font-bold ml-2 ${maskClass}">（${c.reading}）</span>
       </div>
-      <button onclick="event.stopPropagation(); speakText(${JSON.stringify(c.word)})" class="w-7 h-7 rounded-full bg-white border border-slate-200 text-emerald-600 shrink-0 flex items-center justify-center">
+      <button onclick="event.stopPropagation(); speakText(${speechArgument(c.word)})" class="w-7 h-7 rounded-full bg-white border border-slate-200 text-emerald-600 shrink-0 flex items-center justify-center">
         <i class="fa-solid fa-volume-low text-xs"></i>
       </button>
     </div>
@@ -895,7 +891,7 @@ function renderKanjiFlashcard(item, maskClass) {
 function renderBunpouFlashcard(item, maskClass) {
   // FRONT
   document.getElementById('fcFrontBadge').innerText = `Ngữ pháp #${item.num || item.id}`;
-  document.getElementById('fcFrontPos').innerText = 'Unit 01';
+  document.getElementById('fcFrontPos').innerText = 'Unit ' + (item.id <= 8 ? 1 : item.id <= 15 ? 2 : item.id <= 28 ? 3 : item.id <= 38 ? 4 : 5);
   document.getElementById('fcFrontPageBtn').innerHTML = `<i class="fa-regular fa-file-lines mr-1"></i>Trang ${item.page || 7}`;
 
   const readingEl = document.getElementById('fcFrontReading');
@@ -915,7 +911,7 @@ function renderBunpouFlashcard(item, maskClass) {
         <div class="font-bold">${idx + 1}. ${ex.jp}</div>
         ${ex.hira ? `<div class="text-[11px] text-slate-500 mt-0.5 ${maskClass}">${ex.hira}</div>` : ''}
       </div>
-      <button onclick="event.stopPropagation(); speakText(${JSON.stringify(ex.jp)})" class="w-7 h-7 rounded-full bg-white border border-slate-200 text-indigo-600 shrink-0 flex items-center justify-center">
+      <button onclick="event.stopPropagation(); speakText(${speechArgument(ex.jp)})" class="w-7 h-7 rounded-full bg-white border border-slate-200 text-indigo-600 shrink-0 flex items-center justify-center">
         <i class="fa-solid fa-volume-low text-xs"></i>
       </button>
     </div>
@@ -959,7 +955,7 @@ function renderBunpouFlashcard(item, maskClass) {
 
   document.getElementById('fcBackExamplesBox').classList.remove('hidden');
   document.getElementById('fcBackExamplesBox').innerHTML = `
-    <div class="text-[11px] font-extrabold uppercase text-slate-500 mb-1">${tUI('Toàn bộ ví dụ trong sách', 'All Book Examples')}</div>
+    <div class="text-[11px] font-extrabold uppercase text-slate-500 mb-1">${item.originalExample ? tUI('Ví dụ tự soạn','Original example') : tUI('Toàn bộ ví dụ trong sách', 'All Book Examples')}</div>
     <div class="space-y-1.5">
       ${(item.examples || []).map((ex, i) => `
         <div class="text-xs border-b last:border-b-0 border-slate-100 pb-1.5 last:pb-0">
@@ -1035,7 +1031,7 @@ function renderQuickList() {
               ${item.hanviet ? `<span class="text-[10px] font-extrabold px-2 py-0.5 rounded bg-slate-100 text-slate-600">${item.hanviet}</span>` : ''}
             </div>
             <div class="flex items-center gap-1 shrink-0">
-              <button onclick="speakText(${JSON.stringify(item.kanji || item.kana)})" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-emerald-50 text-slate-600 hover:text-emerald-600 flex items-center justify-center">
+              <button onclick="speakText(${speechArgument(item.kanji || item.kana)})" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-emerald-50 text-slate-600 hover:text-emerald-600 flex items-center justify-center">
                 <i class="fa-solid fa-volume-high text-xs"></i>
               </button>
               <button onclick="toggleItemHardById('goi', ${item.id})" class="w-8 h-8 rounded-full ${hard ? 'bg-amber-500 text-white' : 'bg-slate-100 text-slate-400'} flex items-center justify-center">
@@ -1174,7 +1170,7 @@ function renderExtraQuickListSections(maskMeaningClass, q) {
             <div class="py-2 first:pt-0 last:pb-0 space-y-1">
               <div class="flex items-center justify-between gap-2">
                 <span class="text-xs sm:text-sm font-bold font-jp text-slate-900">${d.num}. ${d.jpBlank}</span>
-                <button onclick="speakText(${JSON.stringify(d.jpFull)})" class="w-7 h-7 rounded-full bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0">
+                <button onclick="speakText(${speechArgument(d.jpFull)})" class="w-7 h-7 rounded-full bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0">
                   <i class="fa-solid fa-volume-high text-xs"></i>
                 </button>
               </div>
@@ -1350,7 +1346,7 @@ function renderQuizView() {
 
       return `
         <button onclick="handleQuizOptionSelect('${q.id}', ${oIdx})" class="w-full text-left px-3.5 py-2.5 rounded-xl border-2 text-xs sm:text-sm font-jp transition flex items-center justify-between gap-2 ${btnStyle}">
-          <span>${opt}</span>
+          <span>${q.optionsEn ? renderBilingualInline(opt, q.optionsEn[oIdx]) : opt}</span>
           ${iconHtml}
         </button>
       `;
@@ -1526,6 +1522,10 @@ function toggleAudioSpeed() {
   APP_STATE.audioSpeed = APP_STATE.audioSpeed === 1.0 ? 0.75 : 1.0;
   const txt = document.getElementById('speedBtnText');
   if (txt) txt.innerText = `${APP_STATE.audioSpeed}x`;
+}
+
+function speechArgument(text) {
+  return JSON.stringify(text || '').replaceAll('&', '&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;');
 }
 
 function speakText(text) {

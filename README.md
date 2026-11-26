@@ -1,19 +1,23 @@
-# Sổ học N3
+# JLPT N3 Study Hub
 
-Bản phát triển từ [medect06/n3-study-app](https://github.com/medect06/n3-study-app). Trang chủ gồm 510 từ Goi (Unit 1–5), 50 mẫu Bunpou (Unit 1–5) và 200 chữ Kanji đầu tiên theo thứ tự So-matome. Mỗi mục có flashcard và một bài nhận diện nghĩa hoặc cách đọc tự soạn. Ví dụ mới cho mẫu 29–50 do dự án biên soạn. Mỗi sách nhớ vị trí riêng trong trình duyệt.
+Giao diện và chức năng kế thừa từ [medect06/n3-study-app](https://github.com/medect06/n3-study-app). Trang chính dùng chung thanh chọn sách và Unit/Tuần cho Flashcard, Bảng ôn, Bài tập sách và Trang gốc.
 
-## Chạy local
+- **Goi** gồm Unit 1–5, từ 1–510.
+- **Bunpou** gồm Unit 1–5, mẫu 1–50.
+- **Kanji** gồm các mục 1–200 theo thứ tự sách. Các chữ bổ sung cuối tuần nằm trong tuần tương ứng.
 
-Yêu cầu Node.js 18 trở lên.
+Bộ bài tập giữ 700 câu của repo gốc và thêm 274 câu tự soạn cho các mục bổ sung. Nhãn “Bài luyện tự soạn” nằm trong bộ lọc bài tập. Chọn VI, EN hoặc Song ngữ ở đầu trang. Nút loa dùng giọng đọc của thiết bị.
+
+## Chạy trên máy
+
+Trong thư mục repo, dùng Node.js 18 trở lên.
 
 ```powershell
 $env:HOST = '127.0.0.1'
 node server.js
 ```
 
-Mở [trang học](http://localhost:3000), chọn sách và dùng **Đến mục** để nhảy đến số cần học. **Bộ bài cũ** mở giao diện kế thừa với 700 câu luyện Unit/Tuần 1–3 và nội dung song ngữ.
-
-Trong giao diện bộ bài cũ, ở **Trang gốc**, dùng **Mở sách PDF đầy đủ** để đọc tiếp trong trình xem PDF của trình duyệt. Máy chủ tìm bản scan qua `../books/manifest.json` và các tệp PDF ở cùng thư mục với manifest. Khi chạy trên GitHub Pages, mục Trang gốc dùng các ảnh đã có trong repo.
+Mở [ứng dụng](http://localhost:3000). Ảnh trang bài học nằm trong repo. Khi máy chủ tìm thấy PDF trong thư mục sách của dự án, tab Trang gốc có thêm liên kết mở cả cuốn.
 
 ## API
 
