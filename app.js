@@ -727,23 +727,17 @@ function renderFlashcard() {
   } else {
     renderBunpouFlashcard(item, maskClass);
   }
-  const sourceExamples = bookExampleImage(item);
-  if (sourceExamples) {
-    const back = document.getElementById('fcBackExamplesBox');
-    back.classList.remove('hidden');
-    if (APP_STATE.book === 'kanji' && !item.introPhrases?.length) back.innerHTML = '';
-    const sentences = APP_STATE.book === 'kanji' ? (item.examples || []).map(ex =>
-      `<p class="mt-2 font-jp">${ex.jp}</p><p>${renderBilingualInline(ex.vi,ex.en)}</p>`).join('') : '';
-    back.insertAdjacentHTML('beforeend', sentences + sourceExamples);
-    if (!APP_STATE.hideHira) document.getElementById('fcFrontExamples').insertAdjacentHTML('beforeend', sourceExamples);
-  }
 }
 
-function bookExampleImage(item) {
-  if (APP_STATE.book === 'goi' && item.id < 311) return '';
-  const src = './examples/' + APP_STATE.book + '/' + item.id + '.webp';
-  const label = tUI('Ví dụ trong sách', 'Examples from the book');
-  return `<figure class="mt-3 bg-white rounded-lg p-2"><figcaption class="text-xs font-bold mb-1">${label} · ${item.pattern || item.kanji || item.kana}</figcaption><a href="${src}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><img loading="lazy" class="w-full h-auto" src="${src}" alt="${label} · ${item.pattern || item.kanji || item.kana}"></a></figure>`;
+function originalExampleLabel(ex) {
+  return ex.original ? `<small class="font-sans text-slate-500">${tUI('Tự soạn', 'Original')}</small>` : '';
+}
+
+function kanjiSentences(item) {
+  if (!item.examples?.length) return '';
+  return `<div class="text-xs font-bold text-slate-500">${tUI('Ví dụ tự soạn', 'Original examples')}</div>` +
+    item.examples.map(ex => `<div class="text-sm"><b class="font-jp">${ex.jp}</b>
+      <div>${renderBilingualInline(ex.vi, ex.en)}</div></div>`).join('');
 }
 
 function renderGoiFlashcard(item, maskClass) {
@@ -764,7 +758,7 @@ function renderGoiFlashcard(item, maskClass) {
   const exFrontHtml = (item.examples || []).map((ex) => `
     <div class="flex items-start justify-between gap-2 text-xs sm:text-sm font-jp text-slate-800">
       <div>
-        <div class="font-bold">・${ex.jp}</div>
+        <div class="font-bold">・${ex.jp} ${originalExampleLabel(ex)}</div>
         ${ex.hira ? `<div class="text-[11px] text-slate-500 mt-0.5 ${maskClass}">${ex.hira}</div>` : ''}
       </div>
       <button onclick="event.stopPropagation(); speakText(${speechArgument(ex.jp.replace(/[｛｝\{\}○×]/g, ''))})" class="w-7 h-7 rounded-full bg-white border border-slate-200 text-emerald-600 shrink-0 flex items-center justify-center hover:bg-emerald-50">
@@ -810,11 +804,12 @@ function renderGoiFlashcard(item, maskClass) {
     document.getElementById('fcBackCollocationsBox').classList.add('hidden');
   }
 
+  document.getElementById('fcBackExamplesBox').classList.remove('hidden');
   document.getElementById('fcBackExamplesBox').innerHTML = `
-    <div class="text-[11px] font-extrabold uppercase text-slate-500 mb-1">${item.originalExample ? tUI('Ví dụ tự soạn','Original example') : tUI('Câu ví dụ chuẩn sách','Book Example Sentences')}</div>
+    <div class="text-[11px] font-extrabold uppercase text-slate-500 mb-1">${tUI('Ví dụ','Examples')}</div>
     ${(item.examples || []).map((ex) => `
       <div class="space-y-0.5 border-b last:border-b-0 border-slate-100 pb-1.5 last:pb-0">
-        <div class="text-xs sm:text-sm font-bold font-jp text-slate-900">・${ex.jp}</div>
+        <div class="text-xs sm:text-sm font-bold font-jp text-slate-900">・${ex.jp} ${originalExampleLabel(ex)}</div>
         <div class="text-xs pl-3">${renderBilingualInline(ex.vi, ex.en)}</div>
       </div>
     `).join('')}
@@ -862,6 +857,11 @@ function renderKanjiFlashcard(item, maskClass) {
   document.getElementById('fcFrontExamples').innerHTML = `
     <div class="text-[11px] font-bold text-slate-400 uppercase mb-1">${tUI('Từ ghép chuẩn sách Soumatome', 'Book Vocabulary Words')}</div>
     <div class="divide-y divide-slate-200/60">${compFront}</div>
+    ${item.examples?.length ? `<div class="mt-2 text-xs font-bold text-slate-500">${tUI('Ví dụ tự soạn', 'Original examples')}</div>
+      ${item.examples.map(ex => `<div class="flex items-center justify-between gap-2">
+        <span class="text-sm font-jp font-bold">${ex.jp}</span>
+        <button aria-label="${tUI('Nghe ví dụ', 'Play example')}" onclick="event.stopPropagation(); speakText(${speechArgument(ex.jp)})" class="w-7 h-7 rounded-full bg-white border shrink-0 text-emerald-600"><i class="fa-solid fa-volume-low"></i></button>
+      </div>`).join('')}` : ''}
   `;
 
   // BACK
@@ -887,9 +887,10 @@ function renderKanjiFlashcard(item, maskClass) {
     </div>
   `;
 
-  if (item.introPhrases && item.introPhrases.length) {
-    document.getElementById('fcBackExamplesBox').classList.remove('hidden');
-    document.getElementById('fcBackExamplesBox').innerHTML = `
+  const exampleBox = document.getElementById('fcBackExamplesBox');
+  exampleBox.innerHTML = '';
+  if (item.introPhrases?.length) {
+    exampleBox.innerHTML = `
       <div class="text-[11px] font-extrabold uppercase text-slate-500 mb-1">${tUI('Biển báo / Cụm từ minh họa đầu trang', 'Illustration Signs on Page')}</div>
       ${item.introPhrases.map((p) => `
         <div class="text-xs space-y-0.5">
@@ -898,9 +899,9 @@ function renderKanjiFlashcard(item, maskClass) {
         </div>
       `).join('')}
     `;
-  } else {
-    document.getElementById('fcBackExamplesBox').classList.add('hidden');
   }
+  exampleBox.insertAdjacentHTML('beforeend', kanjiSentences(item));
+  exampleBox.classList.toggle('hidden', !exampleBox.innerHTML);
 
   if (item.noteVi || item.noteEn) {
     document.getElementById('fcBackNoteBox').classList.remove('hidden');
@@ -933,10 +934,10 @@ function renderBunpouFlashcard(item, maskClass) {
     </div>
   `;
 
-  const exFront = (item.examples || []).slice(0, 4).map((ex, idx) => `
+  const exFront = (item.examples || []).map((ex, idx) => `
     <div class="flex items-start justify-between gap-2 text-xs sm:text-sm font-jp text-slate-800">
       <div>
-        <div class="font-bold">${idx + 1}. ${ex.jp}</div>
+        <div class="font-bold">${idx + 1}. ${ex.jp} ${originalExampleLabel(ex)}</div>
         ${ex.hira ? `<div class="text-[11px] text-slate-500 mt-0.5 ${maskClass}">${ex.hira}</div>` : ''}
       </div>
       <button onclick="event.stopPropagation(); speakText(${speechArgument(ex.jp)})" class="w-7 h-7 rounded-full bg-white border border-slate-200 text-indigo-600 shrink-0 flex items-center justify-center">
@@ -983,11 +984,11 @@ function renderBunpouFlashcard(item, maskClass) {
 
   document.getElementById('fcBackExamplesBox').classList.remove('hidden');
   document.getElementById('fcBackExamplesBox').innerHTML = `
-    <div class="text-[11px] font-extrabold uppercase text-slate-500 mb-1">${item.originalExample ? tUI('Ví dụ tự soạn','Original example') : tUI('Toàn bộ ví dụ trong sách', 'All Book Examples')}</div>
+    <div class="text-[11px] font-extrabold uppercase text-slate-500 mb-1">${tUI('Ví dụ', 'Examples')}</div>
     <div class="space-y-1.5">
       ${(item.examples || []).map((ex, i) => `
         <div class="text-xs border-b last:border-b-0 border-slate-100 pb-1.5 last:pb-0">
-          <div class="font-jp font-bold text-slate-900">${i + 1}. ${ex.jp}</div>
+          <div class="font-jp font-bold text-slate-900">${i + 1}. ${ex.jp} ${originalExampleLabel(ex)}</div>
           <div class="pl-3 mt-0.5">${renderBilingualInline(ex.vi, ex.en)}</div>
         </div>
       `).join('')}
@@ -1073,7 +1074,7 @@ function renderQuickList() {
               enClass: 'text-indigo-700 font-semibold text-xs'
             })}
             ${(item.examples || []).map((ex) => `
-              <div class="text-xs text-slate-600 font-jp">・${ex.jp} <span class="font-sans text-slate-500">— ${renderBilingualInline(ex.vi, ex.en)}</span></div>
+              <div class="text-xs text-slate-600 font-jp">・${ex.jp} ${originalExampleLabel(ex)} <span class="font-sans text-slate-500">— ${renderBilingualInline(ex.vi, ex.en)}</span></div>
             `).join('')}
             ${(item.noteVi || item.noteEn) ? `<div class="text-[11px] bg-amber-50 text-amber-900 px-2.5 py-1.5 rounded-xl border border-amber-200"><i class="fa-solid fa-triangle-exclamation text-amber-600 mr-1"></i>${renderBilingualInline(item.noteVi, item.noteEn)}</div>` : ''}
           </div>
@@ -1113,6 +1114,7 @@ function renderQuickList() {
                 </div>
               `).join('')}
             </div>
+            ${kanjiSentences(item)}
           </div>
         </div>
       `;
@@ -1136,17 +1138,12 @@ function renderQuickList() {
             viClass: 'text-slate-900 font-bold text-xs sm:text-sm',
             enClass: 'text-indigo-700 font-semibold text-xs'
           })}
-          ${(item.examples || []).slice(0, 3).map((ex) => `
-            <div class="text-xs text-slate-700 font-jp">・${ex.jp} <span class="font-sans text-slate-500">— ${renderBilingualInline(ex.vi, ex.en)}</span></div>
+          ${(item.examples || []).map((ex) => `
+            <div class="text-xs text-slate-700 font-jp">・${ex.jp} ${originalExampleLabel(ex)} <span class="font-sans text-slate-500">— ${renderBilingualInline(ex.vi, ex.en)}</span></div>
           `).join('')}
         </div>
       </div>
     `;
-  }).map((html, index) => {
-    const image = bookExampleImage(items[index]);
-    if (!image) return html;
-    const end = html.lastIndexOf('</div>');
-    return html.slice(0,end) + '<details><summary>'+tUI('Ví dụ trong sách','Examples from the book')+'</summary>'+image+'</details>'+html.slice(end);
   }).join('') + renderExtraQuickListSections(maskMeaningClass, q);
 }
 
