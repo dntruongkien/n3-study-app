@@ -11,6 +11,8 @@
 
 'use strict';
 
+const isGitHubPages = window.location.hostname.endsWith('.github.io');
+
 const APP_STATE = {
   lang: localStorage.getItem('n3_pdf_lang') || 'vi', // 'vi' | 'en' | 'both'
   book: localStorage.getItem('n3_pdf_book') || 'goi', // 'goi' | 'bunpou' | 'kanji'
@@ -149,6 +151,7 @@ function saveQuizAnswers() {
 }
 
 function syncSharedState() {
+  if (isGitHubPages) return;
   fetch('/api/shared-state', {
     method: 'PUT',
     headers: { 'Content-Type': 'application/json' },
@@ -1453,6 +1456,7 @@ let localBookIds;
 async function updateLocalBookLink() {
   const link = document.getElementById('localBookLink');
   link.hidden = true;
+  if (isGitHubPages) return;
   localBookIds ??= fetch('./api/study')
     .then((res) => res.ok ? res.json() : {})
     .then((info) => info.localBookIds || [])

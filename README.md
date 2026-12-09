@@ -1,5 +1,7 @@
 # JLPT N3 Study Hub
 
+**[Mở ứng dụng](https://dntruongkien.github.io/n3-study-app/)** trên điện thoại, máy tính bảng hoặc máy tính. Tiến độ của bản web được lưu trong từng trình duyệt.
+
 Giao diện và chức năng kế thừa từ [medect06/n3-study-app](https://github.com/medect06/n3-study-app). Trang chính dùng chung thanh chọn sách và Unit/Tuần cho Flashcard, Bảng ôn, Bài tập sách và Trang gốc.
 
 - **Goi** gồm Unit 1–5, từ 1–510.
