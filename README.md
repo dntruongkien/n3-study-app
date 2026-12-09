@@ -17,7 +17,7 @@ $env:HOST = '127.0.0.1'
 node server.js
 ```
 
-Mở [ứng dụng](http://localhost:3000). Ảnh trang bài học nằm trong repo. Khi máy chủ tìm thấy PDF trong thư mục sách của dự án, tab Trang gốc có thêm liên kết mở cả cuốn.
+Sau khi khởi động máy chủ, mở `http://localhost:3000` trên chính máy tính đang chạy server. Trên điện thoại cùng Wi-Fi, dùng địa chỉ mạng nội bộ ở phần bên dưới. Ảnh trang bài học nằm trong repo. Khi máy chủ tìm thấy PDF trong thư mục sách của dự án, tab Trang gốc có thêm liên kết mở cả cuốn.
 
 ## API
 
