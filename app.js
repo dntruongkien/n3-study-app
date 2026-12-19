@@ -557,11 +557,15 @@ function updateHardCountUI() {
     if (APP_STATE.hideHira) {
       hiraBtn.className = 'text-xs font-bold px-2.5 py-1.5 rounded-xl border transition flex items-center gap-1.5 bg-emerald-600 border-emerald-700 text-white shadow-sm';
       hiraIcon.className = 'fa-solid fa-eye-slash text-white';
-      hiraLbl.innerText = APP_STATE.lang === 'en' ? 'Hira Hidden' : 'Đang ẩn Hira';
+      hiraLbl.innerText = APP_STATE.book === 'kanji'
+        ? (APP_STATE.lang === 'en' ? 'Hira + VI Hidden' : 'Đang ẩn Hira + Việt')
+        : (APP_STATE.lang === 'en' ? 'Hira Hidden' : 'Đang ẩn Hira');
     } else {
       hiraBtn.className = 'text-xs font-bold px-2.5 py-1.5 rounded-xl border transition flex items-center gap-1.5 bg-slate-50 border-slate-200 text-slate-700';
       hiraIcon.className = 'fa-solid fa-eye text-emerald-600';
-      hiraLbl.innerText = APP_STATE.lang === 'en' ? 'Hide Hira' : 'Ẩn Hira';
+      hiraLbl.innerText = APP_STATE.book === 'kanji'
+        ? (APP_STATE.lang === 'en' ? 'Hide Hira + VI' : 'Ẩn Hira + Việt')
+        : (APP_STATE.lang === 'en' ? 'Hide Hira' : 'Ẩn Hira');
     }
   }
 }
@@ -622,7 +626,7 @@ function toggleItemHardById(book, id) {
 }
 
 function handleCardTap(event) {
-  // If user tapped a masked hiragana element, reveal it temporarily without flipping
+  // If user tapped a masked hiragana / Hán Việt element, reveal it temporarily without flipping
   const masked = event.target.closest('.hira-masked');
   if (masked && !masked.classList.contains('reveal-temp')) {
     masked.classList.add('reveal-temp');
@@ -843,7 +847,7 @@ function renderKanjiFlashcard(item, maskClass) {
   readingEl.innerText = `音: ${item.onyomi || '-'}　｜　訓: ${item.kunyomi || '-'}`;
 
   document.getElementById('fcFrontMain').innerText = item.kanji;
-  document.getElementById('fcFrontSubJp').innerHTML = `<span class="inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200">${item.hanviet || ''}</span>`;
+  document.getElementById('fcFrontSubJp').innerHTML = `<span class="inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 ${maskClass}">${item.hanviet || ''}</span>`;
 
   const compFront = (item.compounds || []).map((c) => `
     <div class="flex items-center justify-between gap-2 text-xs sm:text-sm font-jp py-0.5">
