@@ -180,7 +180,8 @@ function getUnitTabsForCurrentBook() {
       { id: 'u9', labelVi: 'Unit 9: Danh từ (636–715)', labelEn: 'Unit 9: Nouns (636–715)' },
       { id: 'u10', labelVi: 'Unit 10: Động từ (716–795)', labelEn: 'Unit 10: Verbs (716–795)' },
       { id: 'u11', labelVi: 'Unit 11: Katakana (796–835)', labelEn: 'Unit 11: Katakana (796–835)' },
-      { id: 'all', labelVi: 'Tất cả U1–U11 (1–835)', labelEn: 'All U1–U11 (1–835)' }
+      { id: 'u12', labelVi: 'Unit 12: Nấu ăn, Phó từ, Liên từ (836–880)', labelEn: 'Unit 12: Cooking, Adverbs, Conjunctions (836–880)' },
+      { id: 'all', labelVi: 'Tất cả U1–U12 (1–880)', labelEn: 'All U1–U12 (1–880)' }
     ];
   }
   if (APP_STATE.book === 'kanji') {
@@ -210,7 +211,7 @@ function getUnitTabsForCurrentBook() {
 }
 
 function getScopesForCurrentBook() {
-  if (APP_STATE.book !== 'kanji' && /^u([4-9]|1[01])$/.test(APP_STATE.unit)) {
+  if (APP_STATE.book !== 'kanji' && /^u([4-9]|1[0-2])$/.test(APP_STATE.unit)) {
     const items = getRawItemsForCurrentBook();
     const first = items[0].id, last = items[items.length-1].id;
     const scopes = [{id:'all',labelVi:'Tất cả',labelEn:'All',filter:()=>true}];
@@ -256,7 +257,7 @@ function getScopesForCurrentBook() {
       ];
     }
     return [
-      { id: 'all', labelVi: 'Tất cả (1–835)', labelEn: 'All (1–835)', filter: () => true },
+      { id: 'all', labelVi: 'Tất cả (1–880)', labelEn: 'All (1–880)', filter: () => true },
       { id: 'u1', labelVi: 'Unit 1 (1–120)', labelEn: 'Unit 1 (1–120)', filter: (w) => w.id >= 1 && w.id <= 120 },
       { id: 'u2', labelVi: 'Unit 2 (121–258)', labelEn: 'Unit 2 (121–258)', filter: (w) => w.id >= 121 && w.id <= 258 },
       { id: 'u3', labelVi: 'Unit 3 (259–310)', labelEn: 'Unit 3 (259–310)', filter: (w) => w.id >= 259 && w.id <= 310 },
@@ -267,7 +268,8 @@ function getScopesForCurrentBook() {
       { id:'u8',labelVi:'Unit 8',labelEn:'Unit 8',filter:w=>w.id>=591 && w.id<=635 },
       { id:'u9',labelVi:'Unit 9',labelEn:'Unit 9',filter:w=>w.id>=636 && w.id<=715 },
       { id:'u10',labelVi:'Unit 10',labelEn:'Unit 10',filter:w=>w.id>=716 && w.id<=795 },
-      { id:'u11',labelVi:'Unit 11',labelEn:'Unit 11',filter:w=>w.id>=796 && w.id<=835 }
+      { id:'u11',labelVi:'Unit 11',labelEn:'Unit 11',filter:w=>w.id>=796 && w.id<=835 },
+      { id:'u12',labelVi:'Unit 12',labelEn:'Unit 12',filter:w=>w.id>=836 && w.id<=880 }
     ];
   }
   if (APP_STATE.book === 'kanji') {

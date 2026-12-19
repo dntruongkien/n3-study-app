@@ -66,9 +66,9 @@
 
 ---
 
-## 4. Cập nhật 2026-12-19: Goi U6–U11, Bunpou U6–U10, Kanji Tuần 4–6
+## 4. Cập nhật 2026-12-19: Goi U6–U12, Bunpou U6–U10, Kanji Tuần 4–6
 - `data_extra_more.js` (`window.EXTRA_UNITS_MORE`), được `extension.js` gộp vào `extraUnits`:
-  - **Từ vựng**: Unit 06 カタカナA (511–550), 07 形容詞B (551–590), 08 副詞A (591–635), 09 名詞C (636–715), 10 動詞C (716–795), 11 カタカナB (796–835). Trang PDF 112–190.
+  - **Từ vựng**: Unit 06 カタカナA (511–550), 07 形容詞B (551–590), 08 副詞A (591–635), 09 名詞C (636–715), 10 動詞C (716–795), 11 カタカナB (796–835), まとめ 料理の動詞 + 12 副詞B・連体詞・接続詞 (836–880). Trang PDF 112–205. Đây là hết phần từ vựng của sách.
   - **Ngữ pháp**: Unit 06 (51–63), 07 (64–75), 08 (76–85), 09 (86–98), 10 (99–110). Trang PDF 52–105 (ở phần này số trang PDF trùng số trang in).
   - **Kanji**: Tuần 4 Ngày 4–7 (201–225), Tuần 5 かく (226–280), Tuần 6 よむ (281–336). Trang PDF 60–109.
 - Ví dụ lấy từ sách. Ví dụ tự soạn được đánh dấu `original: true`. Bài luyện của các unit mới là bài trắc nghiệm tự sinh (`makePractice`), chưa có bài tập gốc của sách.

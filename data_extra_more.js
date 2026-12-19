@@ -5827,6 +5827,929 @@ window.EXTRA_UNITS_MORE = {
      ]
     }
    ]
+  },
+  "u12": {
+   "words": [
+    {
+     "id": 836,
+     "kanji": "炊ける",
+     "kana": "たける",
+     "meaningVi": "(cơm) chín, được nấu",
+     "meaningEn": "(rice) is cooked",
+     "page": 193,
+     "pos": "動詞（自）",
+     "examples": [
+      {
+       "jp": "ごはんがたけた。",
+       "vi": "Cơm đã chín."
+      }
+     ]
+    },
+    {
+     "id": 837,
+     "kanji": "炊く",
+     "kana": "たく",
+     "meaningVi": "nấu (cơm)",
+     "meaningEn": "cook (rice)",
+     "page": 193,
+     "pos": "動詞（他）",
+     "examples": [
+      {
+       "jp": "ごはんをたく。",
+       "vi": "Nấu cơm."
+      }
+     ]
+    },
+    {
+     "id": 838,
+     "kanji": "煮える",
+     "kana": "にえる",
+     "meaningVi": "được ninh, được nấu chín",
+     "meaningEn": "boil, cook, simmer",
+     "page": 193,
+     "pos": "動詞（自）",
+     "examples": [
+      {
+       "jp": "「この野菜をスープで煮て、煮えたら塩で味をつけてください」",
+       "vi": "\"Hãy ninh rau này trong súp, chín rồi thì nêm muối.\""
+      }
+     ]
+    },
+    {
+     "id": 839,
+     "kanji": "煮る",
+     "kana": "にる",
+     "meaningVi": "ninh, hầm, nấu",
+     "meaningEn": "boil, stew",
+     "page": 193,
+     "pos": "動詞（他）",
+     "examples": [
+      {
+       "jp": "「この野菜をスープで煮て、煮えたら塩で味をつけてください」",
+       "vi": "\"Hãy ninh rau này trong súp, chín rồi thì nêm muối.\""
+      },
+      {
+       "jp": "母は煮ものを作るのが上手だ。",
+       "vi": "Mẹ tôi nấu món ninh rất ngon."
+      }
+     ]
+    },
+    {
+     "id": 840,
+     "kanji": "炒める",
+     "kana": "いためる",
+     "meaningVi": "xào, rang",
+     "meaningEn": "fry, stir-fry",
+     "page": 193,
+     "pos": "動詞（他）",
+     "examples": [
+      {
+       "jp": "フライパンに油をひいて、肉と野菜をいためる。",
+       "vi": "Cho dầu vào chảo rồi xào thịt và rau."
+      },
+      {
+       "jp": "晩ごはんは野菜いためにしよう。",
+       "vi": "Bữa tối làm món rau xào đi."
+      }
+     ]
+    },
+    {
+     "id": 841,
+     "kanji": "焼ける",
+     "kana": "やける",
+     "meaningVi": "được nướng, chín (nướng)",
+     "meaningEn": "be cooked, be baked, be roasted",
+     "page": 193,
+     "pos": "動詞（自）",
+     "examples": [
+      {
+       "jp": "よく焼けていないぶた肉は食べないほうがいい。",
+       "vi": "Không nên ăn thịt lợn chưa nướng chín kỹ."
+      }
+     ]
+    },
+    {
+     "id": 842,
+     "kanji": "焼く",
+     "kana": "やく",
+     "meaningVi": "nướng, rán",
+     "meaningEn": "cook, bake, roast",
+     "page": 193,
+     "pos": "動詞（他）",
+     "examples": [
+      {
+       "jp": "フライパンでオムレツを焼く。",
+       "vi": "Rán trứng ốp-lết bằng chảo."
+      },
+      {
+       "jp": "トースターでパンを焼く。",
+       "vi": "Nướng bánh mì bằng lò nướng."
+      },
+      {
+       "jp": "炭火で肉を焼く。",
+       "vi": "Nướng thịt bằng than."
+      }
+     ]
+    },
+    {
+     "id": 843,
+     "kanji": "ゆでる",
+     "kana": "ゆでる",
+     "meaningVi": "luộc",
+     "meaningEn": "boil",
+     "page": 193,
+     "pos": "動詞（他）",
+     "examples": [
+      {
+       "jp": "熱い湯で卵をゆでる。",
+       "vi": "Luộc trứng trong nước sôi."
+      },
+      {
+       "jp": "朝ごはんにゆで卵を食べた。",
+       "vi": "Bữa sáng tôi ăn trứng luộc."
+      }
+     ]
+    },
+    {
+     "id": 844,
+     "kanji": "揚げる",
+     "kana": "あげる",
+     "meaningVi": "chiên ngập dầu, rán",
+     "meaningEn": "deep-fry",
+     "page": 193,
+     "pos": "動詞（他）",
+     "examples": [
+      {
+       "jp": "油で天ぷらをあげる。",
+       "vi": "Chiên tempura bằng dầu."
+      }
+     ]
+    },
+    {
+     "id": 845,
+     "kanji": "蒸す",
+     "kana": "むす",
+     "meaningVi": "hấp",
+     "meaningEn": "steam",
+     "page": 193,
+     "pos": "動詞（他）",
+     "examples": [
+      {
+       "jp": "湯をわかして、その湯気でギョーザをむす。",
+       "vi": "Đun sôi nước rồi hấp sủi cảo bằng hơi nước đó."
+      }
+     ]
+    },
+    {
+     "id": 846,
+     "kanji": "ぐっすり",
+     "kana": "ぐっすり",
+     "meaningVi": "(ngủ) say, ngon giấc",
+     "meaningEn": "soundly",
+     "page": 195,
+     "pos": "副詞",
+     "examples": [
+      {
+       "jp": "子どもはぐっすり眠っていて、起こしてもなかなか起きなかった。",
+       "vi": "Đứa bé ngủ say, gọi mãi không dậy."
+      },
+      {
+       "jp": "ぐっすり寝たので疲れが取れた。",
+       "vi": "Ngủ ngon nên hết mệt."
+      }
+     ]
+    },
+    {
+     "id": 847,
+     "kanji": "きちんと",
+     "kana": "きちんと",
+     "meaningVi": "ngay ngắn, cẩn thận, đúng đắn",
+     "meaningEn": "properly; exactly; neat",
+     "page": 195,
+     "pos": "副詞・する",
+     "examples": [
+      {
+       "jp": "「背中をまっすぐにして、きちんと座りなさい」",
+       "vi": "\"Thẳng lưng lên, ngồi cho ngay ngắn.\""
+      },
+      {
+       "jp": "鈴木さんはいつも言われたことをきちんとやる人だ。",
+       "vi": "Suzuki là người luôn làm cẩn thận những việc được giao."
+      },
+      {
+       "jp": "あしたはきちんとした服で来てください。",
+       "vi": "Ngày mai hãy mặc quần áo chỉnh tề đến nhé."
+      }
+     ]
+    },
+    {
+     "id": 848,
+     "kanji": "しっかり",
+     "kana": "しっかり",
+     "meaningVi": "chắc chắn, vững vàng; đáng tin cậy, cứng cáp",
+     "meaningEn": "firmly, hard; reliable",
+     "page": 195,
+     "pos": "副詞・する",
+     "examples": [
+      {
+       "jp": "まず基礎をしっかり身につけることが大切だ。",
+       "vi": "Trước hết cần nắm chắc kiến thức nền tảng."
+      },
+      {
+       "jp": "二人はしっかり握手した。",
+       "vi": "Hai người bắt tay thật chặt."
+      },
+      {
+       "jp": "長女はしっかりしているとよく言われるが、本当だろうか。",
+       "vi": "Con gái lớn hay được khen là chín chắn, không biết có đúng không."
+      },
+      {
+       "jp": "（倒れている人に）「だいじょうぶか。しっかりしろ！」",
+       "vi": "(Với người bị ngã) \"Có sao không? Tỉnh lại đi!\""
+      }
+     ]
+    },
+    {
+     "id": 849,
+     "kanji": "はっきり",
+     "kana": "はっきり",
+     "meaningVi": "rõ ràng, rõ rệt",
+     "meaningEn": "clearly, definitely",
+     "page": 195,
+     "pos": "副詞・する",
+     "examples": [
+      {
+       "jp": "富士山がはっきり見える。",
+       "vi": "Nhìn thấy núi Phú Sĩ rõ ràng."
+      },
+      {
+       "jp": "山田さんはイエスかノーかはっきり言わないから困る。",
+       "vi": "Yamada không nói rõ có hay không nên rất khó xử."
+      },
+      {
+       "jp": "かぜ薬を飲んだせいか、頭がはっきりしない。",
+       "vi": "Chắc do uống thuốc cảm nên đầu óc không tỉnh táo."
+      }
+     ]
+    },
+    {
+     "id": 850,
+     "kanji": "じっと",
+     "kana": "じっと",
+     "meaningVi": "chăm chú, yên lặng, bất động; nhẫn nại",
+     "meaningEn": "intently, patiently; still",
+     "page": 195,
+     "pos": "副詞・する",
+     "examples": [
+      {
+       "jp": "じっと見る。",
+       "vi": "Nhìn chăm chú."
+      },
+      {
+       "jp": "暑くて、じっと座っていても汗が出てくる。",
+       "vi": "Nóng đến mức ngồi yên cũng đổ mồ hôi."
+      },
+      {
+       "jp": "小さい子どもはなかなかじっとしていない。",
+       "vi": "Trẻ nhỏ khó mà ngồi yên."
+      }
+     ]
+    },
+    {
+     "id": 851,
+     "kanji": "そっと",
+     "kana": "そっと",
+     "meaningVi": "nhẹ nhàng, khẽ; để yên",
+     "meaningEn": "quietly; gently; leaving alone",
+     "page": 195,
+     "pos": "副詞・する",
+     "examples": [
+      {
+       "jp": "寝ている人を起こさないように、そっと部屋を出た。",
+       "vi": "Tôi nhẹ nhàng ra khỏi phòng để không đánh thức người đang ngủ."
+      },
+      {
+       "jp": "壊さないように、そっと持ってください。",
+       "vi": "Hãy cầm nhẹ tay để khỏi vỡ."
+      },
+      {
+       "jp": "「今はだれとも話したくないので、そっとしておいてください」",
+       "vi": "\"Giờ tôi không muốn nói chuyện với ai, hãy để tôi yên.\""
+      }
+     ]
+    },
+    {
+     "id": 852,
+     "kanji": "別々に",
+     "kana": "べつべつに",
+     "meaningVi": "riêng rẽ, riêng biệt",
+     "meaningEn": "separately",
+     "page": 196,
+     "pos": "副詞",
+     "examples": [
+      {
+       "jp": "「チョコレートとクッキーは別々に包んでください」",
+       "vi": "\"Hãy gói riêng sô-cô-la và bánh quy.\""
+      },
+      {
+       "jp": "今までは二人でやってきたが、これからは別々の道を行くことにした。",
+       "vi": "Trước giờ hai người làm cùng nhau, nhưng từ nay quyết định mỗi người một đường."
+      }
+     ]
+    },
+    {
+     "id": 853,
+     "kanji": "それぞれ",
+     "kana": "それぞれ",
+     "meaningVi": "mỗi, từng (người/cái)",
+     "meaningEn": "each, respective",
+     "page": 196,
+     "pos": "副詞・名詞",
+     "examples": [
+      {
+       "jp": "みんなはそれぞれ意見を言った。",
+       "vi": "Mọi người mỗi người nói ý kiến của mình."
+      },
+      {
+       "jp": "これらの絵には、それぞれよいところがある。",
+       "vi": "Mỗi bức tranh này đều có điểm hay riêng."
+      },
+      {
+       "jp": "うちは家族のそれぞれがパソコンを持っている。",
+       "vi": "Nhà tôi mỗi người đều có máy tính riêng."
+      }
+     ]
+    },
+    {
+     "id": 854,
+     "kanji": "互いに",
+     "kana": "たがいに",
+     "meaningVi": "lẫn nhau",
+     "meaningEn": "each other",
+     "page": 196,
+     "pos": "副詞",
+     "examples": [
+      {
+       "jp": "彼らは互いにはげまし合って練習した。",
+       "vi": "Họ động viên lẫn nhau để luyện tập."
+      },
+      {
+       "jp": "国際理解のためには、お互いの文化を尊敬しなければならない。",
+       "vi": "Để hiểu nhau giữa các nước, phải tôn trọng văn hóa của nhau."
+      }
+     ]
+    },
+    {
+     "id": 855,
+     "kanji": "直接",
+     "kana": "ちょくせつ",
+     "meaningVi": "trực tiếp",
+     "meaningEn": "directly, on one's own",
+     "page": 196,
+     "pos": "副詞・名詞",
+     "examples": [
+      {
+       "jp": "新聞記者は、関係者から直接話を聞く必要がある。",
+       "vi": "Phóng viên cần nghe trực tiếp từ người liên quan."
+      },
+      {
+       "jp": "集合時間に遅れたので、一人で直接目的地に行かなければならなかった。",
+       "vi": "Vì trễ giờ tập trung nên tôi phải tự đi thẳng đến nơi."
+      }
+     ]
+    },
+    {
+     "id": 856,
+     "kanji": "本当に",
+     "kana": "ほんとうに",
+     "meaningVi": "thật sự, thật là",
+     "meaningEn": "really; to tell the truth",
+     "page": 196,
+     "pos": "副詞",
+     "examples": [
+      {
+       "jp": "優勝できて、本当にうれしい。",
+       "vi": "Vô địch được, thật sự rất vui."
+      },
+      {
+       "jp": "「私は本当に悪いことはしていないんです。信じてください」",
+       "vi": "\"Tôi thật sự không làm gì sai. Hãy tin tôi.\""
+      },
+      {
+       "jp": "行くと返事をしたが、本当は行きたくない。",
+       "vi": "Đã trả lời là đi nhưng thật ra không muốn đi."
+      }
+     ]
+    },
+    {
+     "id": 857,
+     "kanji": "必ず",
+     "kana": "かならず",
+     "meaningVi": "nhất định, chắc chắn; luôn luôn",
+     "meaningEn": "surely, without fail; always",
+     "page": 196,
+     "pos": "副詞",
+     "examples": [
+      {
+       "jp": "この書類はあした必ず出してください。",
+       "vi": "Ngày mai nhất định phải nộp giấy tờ này."
+      },
+      {
+       "jp": "「あしたのパーティーにぜひ来てください」「わあ、うれしい。必ず行きます」",
+       "vi": "\"Nhất định đến bữa tiệc ngày mai nhé.\" \"Ôi vui quá. Chắc chắn tôi sẽ đến.\""
+      },
+      {
+       "jp": "私は毎朝必ず牛乳を飲むことにしています。",
+       "vi": "Sáng nào tôi cũng uống sữa."
+      }
+     ]
+    },
+    {
+     "id": 858,
+     "kanji": "絶対（に）",
+     "kana": "ぜったい（に）",
+     "meaningVi": "tuyệt đối, nhất định; (phủ định) tuyệt đối không",
+     "meaningEn": "absolutely; never",
+     "page": 197,
+     "pos": "副詞",
+     "examples": [
+      {
+       "jp": "今年は絶対合格するつもりだ。",
+       "vi": "Năm nay nhất định tôi sẽ đỗ."
+      },
+      {
+       "jp": "「約束は守ってください。絶対ですよ」",
+       "vi": "\"Hãy giữ lời hứa nhé. Nhất định đấy.\""
+      },
+      {
+       "jp": "あしたは大事な試験だから、絶対遅刻できない。",
+       "vi": "Mai là kỳ thi quan trọng nên tuyệt đối không được đến muộn."
+      }
+     ]
+    },
+    {
+     "id": 859,
+     "kanji": "特に",
+     "kana": "とくに",
+     "meaningVi": "đặc biệt là",
+     "meaningEn": "especially, in particular",
+     "page": 197,
+     "pos": "副詞",
+     "examples": [
+      {
+       "jp": "くだものは何でも好きですが、特にメロンが好きです。",
+       "vi": "Hoa quả gì tôi cũng thích nhưng đặc biệt thích dưa lưới."
+      },
+      {
+       "jp": "かぜがはやっている。特に子どもとお年寄りは注意が必要だ。",
+       "vi": "Đang có dịch cảm. Đặc biệt trẻ em và người già cần chú ý."
+      },
+      {
+       "jp": "「何かほしいもの、ある？」「特にないよ」",
+       "vi": "\"Có muốn gì không?\" \"Không có gì đặc biệt.\""
+      }
+     ]
+    },
+    {
+     "id": 860,
+     "kanji": "ただ",
+     "kana": "ただ",
+     "meaningVi": "chỉ, chỉ là; duy nhất",
+     "meaningEn": "just; only",
+     "page": 197,
+     "pos": "副詞",
+     "examples": [
+      {
+       "jp": "子どもは何を聞いてもただ泣いているだけだった。",
+       "vi": "Hỏi gì đứa bé cũng chỉ khóc."
+      },
+      {
+       "jp": "「私はただ、あなたを助けたいと思って手伝ったのです」",
+       "vi": "\"Tôi chỉ muốn giúp bạn nên mới giúp thôi.\""
+      },
+      {
+       "jp": "その学校で、私はただ一人の日本人だった。",
+       "vi": "Ở trường đó, tôi là người Nhật duy nhất."
+      }
+     ]
+    },
+    {
+     "id": 861,
+     "kanji": "少なくとも",
+     "kana": "すくなくとも",
+     "meaningVi": "ít nhất",
+     "meaningEn": "at least",
+     "page": 197,
+     "pos": "副詞",
+     "examples": [
+      {
+       "jp": "ここから駅まで歩いたら、少なくとも30分はかかるだろう。",
+       "vi": "Đi bộ từ đây ra ga ít nhất cũng mất 30 phút."
+      },
+      {
+       "jp": "「毎日予習をしてください。少なくとも、言葉の意味は調べてきてください」",
+       "vi": "\"Hãy chuẩn bị bài mỗi ngày. Ít nhất là tra nghĩa từ trước.\""
+      }
+     ]
+    },
+    {
+     "id": 862,
+     "kanji": "決して",
+     "kana": "けっして",
+     "meaningVi": "nhất quyết không, không bao giờ (đi với phủ định)",
+     "meaningEn": "never",
+     "page": 197,
+     "pos": "副詞",
+     "examples": [
+      {
+       "jp": "「このことは、決してほかの人には言わないつもりだ」",
+       "vi": "\"Chuyện này tôi nhất quyết không nói với ai.\""
+      },
+      {
+       "jp": "「最後まで決してあきらめるな」",
+       "vi": "\"Không bao giờ được bỏ cuộc cho đến cuối cùng.\""
+      }
+     ]
+    },
+    {
+     "id": 863,
+     "kanji": "少しも",
+     "kana": "すこしも",
+     "meaningVi": "một chút cũng không (đi với phủ định)",
+     "meaningEn": "(not) at all",
+     "page": 198,
+     "pos": "副詞",
+     "examples": [
+      {
+       "jp": "毎日運動しているのに、少しも体重が減らない。",
+       "vi": "Ngày nào cũng tập thể dục mà cân nặng chẳng giảm chút nào."
+      },
+      {
+       "jp": "あの人がうそをついているとは、少しも思わなかった。",
+       "vi": "Tôi không hề nghĩ người đó lại nói dối."
+      }
+     ]
+    },
+    {
+     "id": 864,
+     "kanji": "ちっとも",
+     "kana": "ちっとも",
+     "meaningVi": "chẳng chút nào (văn nói, đi với phủ định)",
+     "meaningEn": "(not) at all",
+     "page": 198,
+     "pos": "副詞",
+     "examples": [
+      {
+       "jp": "「あの二人、付き合っているらしいよ」「へえ、ちっとも知らなかった」",
+       "vi": "\"Hai người đó hình như đang hẹn hò đấy.\" \"Ồ, tôi chẳng biết gì cả.\""
+      },
+      {
+       "jp": "まわりがうるさいので、ちっとも勉強が進まない。",
+       "vi": "Xung quanh ồn ào nên việc học chẳng tiến triển chút nào."
+      }
+     ]
+    },
+    {
+     "id": 865,
+     "kanji": "全く",
+     "kana": "まったく",
+     "meaningVi": "hoàn toàn (không); hoàn toàn, thật là",
+     "meaningEn": "(not) at all; completely; really",
+     "page": 198,
+     "pos": "副詞",
+     "examples": [
+      {
+       "jp": "タンさんが帰国したことを、私は全く知らなかった。",
+       "vi": "Tôi hoàn toàn không biết anh Tan đã về nước."
+      },
+      {
+       "jp": "この二つは全く同じように見えるが、実はこちらは偽物なのだ。",
+       "vi": "Hai cái này trông hoàn toàn giống nhau nhưng thật ra cái này là đồ giả."
+      },
+      {
+       "jp": "上田君は勉強もしないし欠席も多い。全く困った学生だ。",
+       "vi": "Ueda không học lại hay nghỉ. Thật là học sinh khó bảo."
+      }
+     ]
+    },
+    {
+     "id": 866,
+     "kanji": "とても",
+     "kana": "とても",
+     "meaningVi": "rất; (với phủ định) không thể nào",
+     "meaningEn": "very; hardly",
+     "page": 198,
+     "pos": "副詞",
+     "examples": [
+      {
+       "jp": "このレポートはとてもよく書けている。",
+       "vi": "Bản báo cáo này viết rất tốt."
+      },
+      {
+       "jp": "こんな大変な仕事、私にはとてもできそうもない。",
+       "vi": "Công việc vất vả thế này tôi không thể nào làm nổi."
+      }
+     ]
+    },
+    {
+     "id": 867,
+     "kanji": "どんなに",
+     "kana": "どんなに",
+     "meaningVi": "biết bao nhiêu; dù ~ thế nào đi nữa",
+     "meaningEn": "how much; no matter how",
+     "page": 198,
+     "pos": "副詞",
+     "examples": [
+      {
+       "jp": "「どうして連絡してくれなかったの？どんなに心配したか、わかる？」",
+       "vi": "\"Sao không liên lạc? Có biết tôi lo thế nào không?\""
+      },
+      {
+       "jp": "どんなにがんばってもあの人には勝てない。",
+       "vi": "Dù cố gắng thế nào cũng không thắng được người đó."
+      }
+     ]
+    },
+    {
+     "id": 868,
+     "kanji": "どうしても",
+     "kana": "どうしても",
+     "meaningVi": "bằng mọi giá, nhất định; (phủ định) thế nào cũng không",
+     "meaningEn": "by all means; no matter what; just (can't)",
+     "page": 199,
+     "pos": "副詞",
+     "examples": [
+      {
+       "jp": "このレポートはどうしてもあしたまでに完成させなければならない。",
+       "vi": "Báo cáo này bằng mọi giá phải hoàn thành trước ngày mai."
+      },
+      {
+       "jp": "あしたのパーティーにはどうしても行きたい。",
+       "vi": "Tôi rất muốn đi bữa tiệc ngày mai."
+      },
+      {
+       "jp": "この問題がどうしてもわからない。",
+       "vi": "Bài này thế nào tôi cũng không hiểu."
+      }
+     ]
+    },
+    {
+     "id": 869,
+     "kanji": "まるで",
+     "kana": "まるで",
+     "meaningVi": "cứ như là; (phủ định) hoàn toàn không",
+     "meaningEn": "just like; (not) at all",
+     "page": 199,
+     "pos": "副詞",
+     "examples": [
+      {
+       "jp": "まだ５月なのに、まるで真夏のように暑い。",
+       "vi": "Mới tháng 5 mà nóng cứ như giữa hè."
+      },
+      {
+       "jp": "宝くじが当たった。まるで夢を見ているみたいな気分だ。",
+       "vi": "Trúng xổ số rồi. Cảm giác cứ như đang mơ."
+      },
+      {
+       "jp": "きょうの試験は難しくて、まるでできなかった。",
+       "vi": "Bài thi hôm nay khó, tôi hoàn toàn không làm được."
+      }
+     ]
+    },
+    {
+     "id": 870,
+     "kanji": "一体",
+     "kana": "いったい",
+     "meaningVi": "rốt cuộc, không biết (đi với từ để hỏi)",
+     "meaningEn": "what in the world",
+     "page": 199,
+     "pos": "副詞",
+     "examples": [
+      {
+       "jp": "あの人はいったい何をしているのだろう。",
+       "vi": "Người đó rốt cuộc đang làm gì vậy nhỉ."
+      },
+      {
+       "jp": "「あなたはいったい何が言いたいのですか」",
+       "vi": "\"Rốt cuộc anh muốn nói gì?\""
+      },
+      {
+       "jp": "困った。いったいどうしたらいいのだろう。",
+       "vi": "Khổ quá. Rốt cuộc phải làm sao đây."
+      }
+     ]
+    },
+    {
+     "id": 871,
+     "kanji": "別に",
+     "kana": "べつに",
+     "meaningVi": "không ~ đặc biệt (đi với phủ định)",
+     "meaningEn": "nothing in particular",
+     "page": 199,
+     "pos": "副詞",
+     "examples": [
+      {
+       "jp": "別に用はなかったが、声が聞きたくなって母に電話した。",
+       "vi": "Không có việc gì đặc biệt nhưng muốn nghe giọng nên gọi cho mẹ."
+      },
+      {
+       "jp": "「何か意見がありますか」「いいえ、別に……」",
+       "vi": "\"Có ý kiến gì không?\" \"Không, không có gì đặc biệt...\""
+      }
+     ]
+    },
+    {
+     "id": 872,
+     "kanji": "たった",
+     "kana": "たった",
+     "meaningVi": "chỉ, vỏn vẹn (đi với số)",
+     "meaningEn": "just; only",
+     "page": 199,
+     "pos": "連体詞",
+     "examples": [
+      {
+       "jp": "5,000人の会場に、たった100人しかお客さんが来なかった。",
+       "vi": "Hội trường 5.000 chỗ mà chỉ có vỏn vẹn 100 khách đến."
+      },
+      {
+       "jp": "インスタントラーメンは、湯を注いでたった３分でできる。",
+       "vi": "Mì ăn liền chỉ cần đổ nước sôi 3 phút là xong."
+      },
+      {
+       "jp": "あの人にはたった一度会っただけなのに、なぜか忘れられない。",
+       "vi": "Chỉ gặp người đó đúng một lần mà không hiểu sao không quên được."
+      }
+     ]
+    },
+    {
+     "id": 873,
+     "kanji": "ほんの",
+     "kana": "ほんの",
+     "meaningVi": "chỉ, chút xíu, đơn thuần",
+     "meaningEn": "just, merely",
+     "page": 200,
+     "pos": "連体詞",
+     "examples": [
+      {
+       "jp": "ここから隣町まで、バスでほんの５分しかかからない。",
+       "vi": "Từ đây đến thị trấn bên cạnh đi xe buýt chỉ mất 5 phút."
+      },
+      {
+       "jp": "あの子はまだほんの子どもで、何が悪いかよくわかっていない。",
+       "vi": "Đứa bé đó vẫn chỉ là trẻ con, chưa hiểu điều gì là xấu."
+      },
+      {
+       "jp": "「お世話になり、ありがとうございました。これはほんの気持ちですが、どうぞお受け取りください」",
+       "vi": "\"Cảm ơn đã giúp đỡ. Đây chỉ là chút lòng thành, xin hãy nhận cho.\""
+      },
+      {
+       "jp": "ずっと日照りが続いていたが、きのうほんの少し雨が降った。",
+       "vi": "Hạn hán kéo dài mãi, hôm qua mới mưa được một chút."
+      }
+     ]
+    },
+    {
+     "id": 874,
+     "kanji": "それで",
+     "kana": "それで",
+     "meaningVi": "vì thế, do đó; rồi sao nữa (văn nói)",
+     "meaningEn": "so, then",
+     "page": 200,
+     "pos": "接続詞",
+     "examples": [
+      {
+       "jp": "けさ駅で事故があった。それで、２～３時間電車が遅れた。",
+       "vi": "Sáng nay có tai nạn ở ga. Vì thế tàu trễ 2-3 tiếng."
+      },
+      {
+       "jp": "「彼、インフルエンザなんだって」「それで、この１週間お休みだったのか」",
+       "vi": "\"Nghe nói anh ấy bị cúm.\" \"Thảo nào nghỉ cả tuần nay.\""
+      },
+      {
+       "jp": "「今の仕事、辞めようかと思っているんだ」「それで、その後どうするつもり？」",
+       "vi": "\"Tớ định bỏ công việc hiện tại.\" \"Rồi sau đó định làm gì?\""
+      }
+     ]
+    },
+    {
+     "id": 875,
+     "kanji": "そこで",
+     "kana": "そこで",
+     "meaningVi": "vì vậy, thế là (hành động tiếp theo)",
+     "meaningEn": "and so",
+     "page": 200,
+     "pos": "接続詞",
+     "examples": [
+      {
+       "jp": "新しいパソコンが必要になった。そこで、銀行から貯金を少しおろすことにした。",
+       "vi": "Cần máy tính mới. Vì vậy tôi quyết định rút ít tiền tiết kiệm."
+      },
+      {
+       "jp": "今までの薬では治らなかった。そこで、新しい薬をためしてみることにした。",
+       "vi": "Thuốc cũ không khỏi. Thế là quyết định thử thuốc mới."
+      }
+     ]
+    },
+    {
+     "id": 876,
+     "kanji": "そのうえ",
+     "kana": "そのうえ",
+     "meaningVi": "hơn nữa, thêm vào đó",
+     "meaningEn": "what's more",
+     "page": 200,
+     "pos": "接続詞",
+     "examples": [
+      {
+       "jp": "彼女は優秀な研究者だ。そのうえ、性格もいいので、みんなから尊敬されている。",
+       "vi": "Cô ấy là nhà nghiên cứu giỏi. Hơn nữa tính tình tốt nên được mọi người kính trọng."
+      },
+      {
+       "jp": "かぜをひき、そのうえ、おなかもこわして、結局試験を受けられなかった。",
+       "vi": "Bị cảm, lại thêm đau bụng, cuối cùng không thi được."
+      }
+     ]
+    },
+    {
+     "id": 877,
+     "kanji": "また",
+     "kana": "また",
+     "meaningVi": "và, đồng thời, ngoài ra",
+     "meaningEn": "and; or; also",
+     "page": 201,
+     "pos": "接続詞",
+     "examples": [
+      {
+       "jp": "彼は銀行員で、また、有名な作家でもある。",
+       "vi": "Anh ấy là nhân viên ngân hàng, đồng thời cũng là nhà văn nổi tiếng."
+      },
+      {
+       "jp": "お酒は、飲み方によって、健康のためにもなり、また害にもなる。",
+       "vi": "Rượu tùy cách uống mà có thể tốt cho sức khỏe, cũng có thể gây hại."
+      },
+      {
+       "jp": "正月は、多くの人がうちでお祝いをする。また、最近では旅行先や海外で過ごす人も増えている。",
+       "vi": "Tết nhiều người ăn mừng ở nhà. Ngoài ra gần đây người đón Tết khi đi du lịch hay ở nước ngoài cũng tăng."
+      }
+     ]
+    },
+    {
+     "id": 878,
+     "kanji": "または",
+     "kana": "または",
+     "meaningVi": "hoặc là",
+     "meaningEn": "or",
+     "page": 201,
+     "pos": "接続詞",
+     "examples": [
+      {
+       "jp": "「この書類は、黒または青のペンで書くこと」",
+       "vi": "\"Giấy tờ này phải viết bằng bút đen hoặc xanh.\""
+      },
+      {
+       "jp": "「試験に欠席した人は、追試験を受けるか、またはレポートを出してください」",
+       "vi": "\"Ai vắng thi thì hãy thi bù hoặc nộp báo cáo.\""
+      }
+     ]
+    },
+    {
+     "id": 879,
+     "kanji": "それとも",
+     "kana": "それとも",
+     "meaningVi": "hay là (trong câu hỏi)",
+     "meaningEn": "or",
+     "page": 201,
+     "pos": "接続詞",
+     "examples": [
+      {
+       "jp": "「コーヒーにしますか、それとも紅茶にしますか？」",
+       "vi": "\"Bạn dùng cà phê hay trà?\""
+      },
+      {
+       "jp": "卒業後は国に帰るか、それとも日本で就職するか、迷っている。",
+       "vi": "Tôi đang phân vân sau khi tốt nghiệp sẽ về nước hay đi làm ở Nhật."
+      }
+     ]
+    },
+    {
+     "id": 880,
+     "kanji": "つまり",
+     "kana": "つまり",
+     "meaningVi": "tức là, nói cách khác",
+     "meaningEn": "that is, in other words",
+     "page": 201,
+     "pos": "接続詞",
+     "examples": [
+      {
+       "jp": "彼は、父の姉の息子、つまり私のいとこにあたる。",
+       "vi": "Anh ấy là con trai của chị gái bố, tức là anh họ tôi."
+      },
+      {
+       "jp": "「この仕事は、知識と経験が必要だと思いますが、私にはありません」「つまり、あなたには無理だということですか」",
+       "vi": "\"Việc này cần kiến thức và kinh nghiệm nhưng tôi không có.\" \"Tức là anh không làm được phải không?\""
+      }
+     ]
+    }
+   ]
   }
  },
  "bunpou": {

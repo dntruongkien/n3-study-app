@@ -4,11 +4,11 @@
 
 Giao diện và chức năng kế thừa từ [medect06/n3-study-app](https://github.com/medect06/n3-study-app). Trang chính dùng chung thanh chọn sách và Unit/Tuần cho Flashcard, Bảng ôn, Bài tập sách và Trang gốc.
 
-- **Goi** gồm Unit 1–11, từ 1–835.
+- **Goi** gồm Unit 1–12, từ 1–880.
 - **Bunpou** gồm Unit 1–10, mẫu 1–110.
 - **Kanji** gồm Tuần 1–6, các mục 1–336 theo thứ tự sách. Các chữ bổ sung cuối tuần nằm trong tuần tương ứng.
 
-Goi U6–U11, Bunpou U6–U10 và Kanji 201–336 nằm trong `data_extra_more.js` (`window.EXTRA_UNITS_MORE`). `extension.js` gộp file này vào `extraUnits` và tạo bài luyện tự soạn cho từng unit.
+Goi U6–U12, Bunpou U6–U10 và Kanji 201–336 nằm trong `data_extra_more.js` (`window.EXTRA_UNITS_MORE`). `extension.js` gộp file này vào `extraUnits` và tạo bài luyện tự soạn cho từng unit.
 
 Bộ bài tập giữ 700 câu của repo gốc và thêm 274 câu tự soạn cho các mục bổ sung. Nhãn “Bài luyện tự soạn” nằm trong bộ lọc bài tập. Chọn VI, EN hoặc Song ngữ ở đầu trang. Nút loa dùng giọng đọc của thiết bị.
 
