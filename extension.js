@@ -7860,8 +7860,61 @@ extraUnits.goi.u4.pdfPages = pageRange(70, 89);
 extraUnits.goi.u5.pdfPages = pageRange(90, 111);
 extraUnits.bunpou.u4.pdfPages = pageRange(31, 38);
 extraUnits.bunpou.u5.pdfPages = pageRange(43, 50);
-extraUnits.kanji.u4.pdfPages = pageRange(60, 67);
-extraUnits.kanji.u4.days = [1,2,3,4].map(dayNum => ({dayNum, titleEn: 'Day '+dayNum}));
+// Units added from the books (data_extra_more.js): Goi U6–U11, Bunpou U6–U10, Kanji weeks 4–6.
+const KANJI_EXTRA_DAYS = {
+  u4: [
+    ['日目', 'Ngày 1', 'Day 1'], ['日目', 'Ngày 2', 'Day 2'], ['日目', 'Ngày 3', 'Day 3'], ['日目', 'Ngày 4', 'Day 4'],
+    ['日目：注文', 'Ngày 5: Đặt hàng', 'Day 5: Orders'],
+    ['日目：不在通知', 'Ngày 6: Thông báo vắng nhà', 'Day 6: Delivery Notice'],
+    ['日目：実戦問題', 'Ngày 7: Bài tập thực hành', 'Day 7: Practice Exercise']
+  ],
+  u5: [
+    ['日目：メールを送る', 'Ngày 1: Gửi email', 'Day 1: Sending Email'],
+    ['日目：アンケート', 'Ngày 2: Phiếu khảo sát', 'Day 2: Questionnaires'],
+    ['日目：日本語クラス', 'Ngày 3: Lớp tiếng Nhật', 'Day 3: Japanese Class'],
+    ['日目：作文', 'Ngày 4: Bài văn', 'Day 4: Compositions'],
+    ['日目：問診票—歯科で', 'Ngày 5: Phiếu khám — nha khoa', 'Day 5: Medical Form at the Dentist'],
+    ['日目：問診票—健康診断', 'Ngày 6: Phiếu khám — khám sức khỏe', 'Day 6: Medical Form for a Checkup'],
+    ['日目：実戦問題', 'Ngày 7: Bài tập thực hành', 'Day 7: Practice Exercise']
+  ],
+  u6: [
+    ['日目：天気予報', 'Ngày 1: Dự báo thời tiết', 'Day 1: Weather Forecast'],
+    ['日目：求人広告', 'Ngày 2: Quảng cáo tuyển dụng', 'Day 2: Job Ads'],
+    ['日目：スポーツ記事', 'Ngày 3: Bài báo thể thao', 'Day 3: Sports Articles'],
+    ['日目：経済', 'Ngày 4: Kinh tế', 'Day 4: Economy'],
+    ['日目：地球温暖化', 'Ngày 5: Trái Đất nóng lên', 'Day 5: Global Warming'],
+    ['日目：政治', 'Ngày 6: Chính trị', 'Day 6: Politics'],
+    ['日目：実戦問題', 'Ngày 7: Bài tập thực hành', 'Day 7: Practice Exercise']
+  ]
+};
+const moreUnits = window.EXTRA_UNITS_MORE || {};
+for (const [book, units] of Object.entries(moreUnits)) {
+  for (const [unitId, unit] of Object.entries(units)) {
+    const current = extraUnits[book][unitId];
+    if (current && book === 'kanji') current.kanjiList = [...current.kanjiList, ...unit.kanjiList];
+    else extraUnits[book][unitId] = unit;
+  }
+}
+for (const [unitId, days] of Object.entries(KANJI_EXTRA_DAYS)) {
+  extraUnits.kanji[unitId].days = days.map(([jp, vi, en], i) => {
+    const dayNum = i + 1;
+    return {dayNum, titleJp: jp === '日目' ? undefined : dayNum + jp, titleVi: vi, titleEn: en};
+  });
+}
+extraUnits.kanji.u4.pdfPages = pageRange(60, 76);
+extraUnits.kanji.u5.pdfPages = pageRange(77, 92);
+extraUnits.kanji.u6.pdfPages = pageRange(93, 109);
+extraUnits.goi.u6.pdfPages = pageRange(112, 120);
+extraUnits.goi.u7.pdfPages = pageRange(121, 132);
+extraUnits.goi.u8.pdfPages = pageRange(133, 142);
+extraUnits.goi.u9.pdfPages = pageRange(143, 160);
+extraUnits.goi.u10.pdfPages = pageRange(161, 182);
+extraUnits.goi.u11.pdfPages = pageRange(183, 190);
+extraUnits.bunpou.u6.pdfPages = pageRange(52, 61);
+extraUnits.bunpou.u7.pdfPages = pageRange(62, 75);
+extraUnits.bunpou.u8.pdfPages = pageRange(76, 85);
+extraUnits.bunpou.u9.pdfPages = pageRange(86, 95);
+extraUnits.bunpou.u10.pdfPages = pageRange(96, 105);
 for (const [book, units] of Object.entries(extraUnits)) {
   for (const unit of Object.values(units)) {
     const items = unit.words || unit.grammarList || unit.kanjiList;

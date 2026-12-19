@@ -101,7 +101,7 @@ function getBunpouUnitsMap() {
 }
 
 function getKanjiUnitsMap() {
-  const units = {u4: extraUnits.kanji.u4};
+  const units = {u4: extraUnits.kanji.u4, u5: extraUnits.kanji.u5, u6: extraUnits.kanji.u6};
   for (let week = 1; week <= 3; week++) {
     const base = window['KANJI_WEEK'+week+'_DATA'];
     const extra = extraUnits.kanji['u'+week];
@@ -111,7 +111,7 @@ function getKanjiUnitsMap() {
       exercises: [...base.exercises, ...extra.exercises]
     };
   }
-  return {u1:units.u1, u2:units.u2, u3:units.u3, u4:units.u4};
+  return {u1:units.u1, u2:units.u2, u3:units.u3, u4:units.u4, u5:units.u5, u6:units.u6};
 }
 
 function selectedUnitData(units, fields) {
@@ -174,7 +174,13 @@ function getUnitTabsForCurrentBook() {
       { id: 'u3', labelVi: 'Unit 3: Tính từ (259–310)', labelEn: 'Unit 3: Adjectives (259–310)' },
       { id: 'u4', labelVi: 'Unit 4: Danh từ (311–410)', labelEn: 'Unit 4: Nouns (311–410)' },
       { id: 'u5', labelVi: 'Unit 5: Động từ (411–510)', labelEn: 'Unit 5: Verbs (411–510)' },
-      { id: 'all', labelVi: 'Tất cả U1–U5 (1–510)', labelEn: 'All U1–U5 (1–510)' }
+      { id: 'u6', labelVi: 'Unit 6: Katakana (511–550)', labelEn: 'Unit 6: Katakana (511–550)' },
+      { id: 'u7', labelVi: 'Unit 7: Tính từ (551–590)', labelEn: 'Unit 7: Adjectives (551–590)' },
+      { id: 'u8', labelVi: 'Unit 8: Phó từ (591–635)', labelEn: 'Unit 8: Adverbs (591–635)' },
+      { id: 'u9', labelVi: 'Unit 9: Danh từ (636–715)', labelEn: 'Unit 9: Nouns (636–715)' },
+      { id: 'u10', labelVi: 'Unit 10: Động từ (716–795)', labelEn: 'Unit 10: Verbs (716–795)' },
+      { id: 'u11', labelVi: 'Unit 11: Katakana (796–835)', labelEn: 'Unit 11: Katakana (796–835)' },
+      { id: 'all', labelVi: 'Tất cả U1–U11 (1–835)', labelEn: 'All U1–U11 (1–835)' }
     ];
   }
   if (APP_STATE.book === 'kanji') {
@@ -182,8 +188,10 @@ function getUnitTabsForCurrentBook() {
       { id: 'u1', labelVi: 'Tuần 1: でかける①', labelEn: 'Week 1: Going Out ①' },
       { id: 'u2', labelVi: 'Tuần 2: でかける②', labelEn: 'Week 2: Going Out ②' },
       { id: 'u3', labelVi: 'Tuần 3: つかう', labelEn: 'Week 3: Using Things' },
-      { id: 'u4', labelVi: 'Tuần 4 (171–200)', labelEn: 'Week 4 (171–200)' },
-      { id: 'all', labelVi: 'Tất cả (1–200)', labelEn: 'All (1–200)' }
+      { id: 'u4', labelVi: 'Tuần 4: つかう・とどく (171–225)', labelEn: 'Week 4 (171–225)' },
+      { id: 'u5', labelVi: 'Tuần 5: かく (226–280)', labelEn: 'Week 5: Writing (226–280)' },
+      { id: 'u6', labelVi: 'Tuần 6: よむ (281–336)', labelEn: 'Week 6: Reading (281–336)' },
+      { id: 'all', labelVi: 'Tất cả (1–336)', labelEn: 'All (1–336)' }
     ];
   }
   return [
@@ -192,12 +200,17 @@ function getUnitTabsForCurrentBook() {
     { id: 'u3', labelVi: 'Unit 3 (Mẫu 16–28)', labelEn: 'Unit 3 (Patterns 16–28)' },
     { id: 'u4', labelVi: 'Unit 4 (Mẫu 29–38)', labelEn: 'Unit 4 (Patterns 29–38)' },
     { id: 'u5', labelVi: 'Unit 5 (Mẫu 39–50)', labelEn: 'Unit 5 (Patterns 39–50)' },
-    { id: 'all', labelVi: 'Tất cả (1–50)', labelEn: 'All (1–50)' }
+    { id: 'u6', labelVi: 'Unit 6 (Mẫu 51–63)', labelEn: 'Unit 6 (Patterns 51–63)' },
+    { id: 'u7', labelVi: 'Unit 7 (Mẫu 64–75)', labelEn: 'Unit 7 (Patterns 64–75)' },
+    { id: 'u8', labelVi: 'Unit 8 (Mẫu 76–85)', labelEn: 'Unit 8 (Patterns 76–85)' },
+    { id: 'u9', labelVi: 'Unit 9 (Mẫu 86–98)', labelEn: 'Unit 9 (Patterns 86–98)' },
+    { id: 'u10', labelVi: 'Unit 10 (Mẫu 99–110)', labelEn: 'Unit 10 (Patterns 99–110)' },
+    { id: 'all', labelVi: 'Tất cả (1–110)', labelEn: 'All (1–110)' }
   ];
 }
 
 function getScopesForCurrentBook() {
-  if (APP_STATE.book !== 'kanji' && ['u4','u5'].includes(APP_STATE.unit)) {
+  if (APP_STATE.book !== 'kanji' && /^u([4-9]|1[01])$/.test(APP_STATE.unit)) {
     const items = getRawItemsForCurrentBook();
     const first = items[0].id, last = items[items.length-1].id;
     const scopes = [{id:'all',labelVi:'Tất cả',labelEn:'All',filter:()=>true}];
@@ -243,12 +256,18 @@ function getScopesForCurrentBook() {
       ];
     }
     return [
-      { id: 'all', labelVi: 'Tất cả (1–510)', labelEn: 'All (1–510)', filter: () => true },
+      { id: 'all', labelVi: 'Tất cả (1–835)', labelEn: 'All (1–835)', filter: () => true },
       { id: 'u1', labelVi: 'Unit 1 (1–120)', labelEn: 'Unit 1 (1–120)', filter: (w) => w.id >= 1 && w.id <= 120 },
       { id: 'u2', labelVi: 'Unit 2 (121–258)', labelEn: 'Unit 2 (121–258)', filter: (w) => w.id >= 121 && w.id <= 258 },
       { id: 'u3', labelVi: 'Unit 3 (259–310)', labelEn: 'Unit 3 (259–310)', filter: (w) => w.id >= 259 && w.id <= 310 },
       { id:'u4',labelVi:'Unit 4',labelEn:'Unit 4',filter:w=>w.id>=311 && w.id<=410 },
-      { id:'u5',labelVi:'Unit 5',labelEn:'Unit 5',filter:w=>w.id>=411 && w.id<=510 }
+      { id:'u5',labelVi:'Unit 5',labelEn:'Unit 5',filter:w=>w.id>=411 && w.id<=510 },
+      { id:'u6',labelVi:'Unit 6',labelEn:'Unit 6',filter:w=>w.id>=511 && w.id<=550 },
+      { id:'u7',labelVi:'Unit 7',labelEn:'Unit 7',filter:w=>w.id>=551 && w.id<=590 },
+      { id:'u8',labelVi:'Unit 8',labelEn:'Unit 8',filter:w=>w.id>=591 && w.id<=635 },
+      { id:'u9',labelVi:'Unit 9',labelEn:'Unit 9',filter:w=>w.id>=636 && w.id<=715 },
+      { id:'u10',labelVi:'Unit 10',labelEn:'Unit 10',filter:w=>w.id>=716 && w.id<=795 },
+      { id:'u11',labelVi:'Unit 11',labelEn:'Unit 11',filter:w=>w.id>=796 && w.id<=835 }
     ];
   }
   if (APP_STATE.book === 'kanji') {
@@ -261,7 +280,7 @@ function getScopesForCurrentBook() {
     }));
     if (APP_STATE.unit === 'all') {
       return [
-        { id: 'all', labelVi: 'Tất cả (1–200)', labelEn: 'All (1–200)', filter: () => true }
+        { id: 'all', labelVi: 'Tất cả (1–336)', labelEn: 'All (1–336)', filter: () => true }
       ];
     }
     return [
@@ -292,7 +311,7 @@ function getScopesForCurrentBook() {
     ];
   }
   return [
-    { id: 'all', labelVi: 'Tất cả (1–50)', labelEn: 'All (1–50)', filter: () => true }
+    { id: 'all', labelVi: 'Tất cả (1–110)', labelEn: 'All (1–110)', filter: () => true }
   ];
 }
 
@@ -381,7 +400,8 @@ function renderUnitTabs() {
 
 function switchBookTab(book) {
   APP_STATE.book = book;
-  if (book === 'kanji' && APP_STATE.unit === 'u5') { APP_STATE.unit = 'u4'; localStorage.setItem('n3_pdf_unit','u4'); }
+  // Each book has a different number of units (Goi U11, Bunpou U10, Kanji week 6).
+  if (!getUnitTabsForCurrentBook().some(tab => tab.id === APP_STATE.unit)) { APP_STATE.unit = 'u1'; localStorage.setItem('n3_pdf_unit','u1'); }
   localStorage.setItem('n3_pdf_book', book);
   APP_STATE.scope = 'all';
   APP_STATE.filterHardOnly = false;
