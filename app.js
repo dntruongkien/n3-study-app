@@ -780,9 +780,8 @@ function renderGoiFlashcard(item, maskClass) {
   readingEl.innerText = item.kana || '';
 
   document.getElementById('fcFrontMain').innerText = item.kanji || item.kana;
-  document.getElementById('fcFrontSubJp').innerHTML = item.hanviet
-    ? `<span class="inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600">${item.hanviet}</span>`
-    : '';
+  // Hán Việt is shown only on the back face (fcBackHanviet) so it doesn't give away the meaning.
+  document.getElementById('fcFrontSubJp').innerHTML = '';
 
   const exFrontHtml = (item.examples || []).map((ex) => `
     <div class="flex items-start justify-between gap-2 text-xs sm:text-sm font-jp text-slate-800">
