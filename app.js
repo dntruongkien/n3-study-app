@@ -1633,7 +1633,28 @@ function initTouchSwipe() {
 /* ==========================================================================
    10. INITIALIZATION
    ========================================================================== */
+// Keyboard shortcuts in flashcard mode: → next card, ← previous card, Space flips.
+function handleFlashcardKeydown(event) {
+  if (APP_STATE.mode !== 'flashcard') return;
+  if (event.ctrlKey || event.metaKey || event.altKey) return;
+  const target = event.target;
+  if (target && (target.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName))) return;
+
+  if (event.key === 'ArrowRight') {
+    event.preventDefault();
+    nextFlashcard();
+  } else if (event.key === 'ArrowLeft') {
+    event.preventDefault();
+    prevFlashcard();
+  } else if (event.key === ' ' || event.code === 'Space') {
+    // preventDefault stops page scroll and stops Space from also "clicking" a focused button.
+    event.preventDefault();
+    if (!event.repeat) flipFlashcard();
+  }
+}
+
 window.addEventListener('DOMContentLoaded', () => {
+  document.addEventListener('keydown', handleFlashcardKeydown);
   if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('./sw.js').catch(() => {});
   }
