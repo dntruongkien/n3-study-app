@@ -579,15 +579,11 @@ function updateHardCountUI() {
     if (APP_STATE.hideHira) {
       hiraBtn.className = 'text-xs font-bold px-2.5 py-1.5 rounded-xl border transition flex items-center gap-1.5 bg-emerald-600 border-emerald-700 text-white shadow-sm';
       hiraIcon.className = 'fa-solid fa-eye-slash text-white';
-      hiraLbl.innerText = APP_STATE.book === 'kanji'
-        ? (APP_STATE.lang === 'en' ? 'Hira + VI Hidden' : 'Đang ẩn Hira + Việt')
-        : (APP_STATE.lang === 'en' ? 'Hira Hidden' : 'Đang ẩn Hira');
+      hiraLbl.innerText = APP_STATE.lang === 'en' ? 'Hira Hidden' : 'Đang ẩn Hira';
     } else {
       hiraBtn.className = 'text-xs font-bold px-2.5 py-1.5 rounded-xl border transition flex items-center gap-1.5 bg-slate-50 border-slate-200 text-slate-700';
       hiraIcon.className = 'fa-solid fa-eye text-emerald-600';
-      hiraLbl.innerText = APP_STATE.book === 'kanji'
-        ? (APP_STATE.lang === 'en' ? 'Hide Hira + VI' : 'Ẩn Hira + Việt')
-        : (APP_STATE.lang === 'en' ? 'Hide Hira' : 'Ẩn Hira');
+      hiraLbl.innerText = APP_STATE.lang === 'en' ? 'Hide Hira' : 'Ẩn Hira';
     }
   }
 }
@@ -780,9 +776,8 @@ function renderGoiFlashcard(item, maskClass) {
   readingEl.innerText = item.kana || '';
 
   document.getElementById('fcFrontMain').innerText = item.kanji || item.kana;
-  document.getElementById('fcFrontSubJp').innerHTML = item.hanviet
-    ? `<span class="inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600">${item.hanviet}</span>`
-    : '';
+  // Hán Việt is shown only on the back face (fcBackHanviet) so it doesn't give away the meaning.
+  document.getElementById('fcFrontSubJp').innerHTML = '';
 
   const exFrontHtml = (item.examples || []).map((ex) => `
     <div class="flex items-start justify-between gap-2 text-xs sm:text-sm font-jp text-slate-800">
@@ -865,11 +860,12 @@ function renderKanjiFlashcard(item, maskClass) {
   document.getElementById('fcFrontPageBtn').innerHTML = `<i class="fa-regular fa-file-lines mr-1"></i>Trang ${item.page || 12}`;
 
   const readingEl = document.getElementById('fcFrontReading');
-  readingEl.className = `text-sm sm:text-base font-bold text-amber-700 font-jp tracking-wide ${maskClass}`;
-  readingEl.innerText = `音: ${item.onyomi || '-'}　｜　訓: ${item.kunyomi || '-'}`;
+  // 音/訓 readings and Hán Việt are shown only on the back face so the front stays a pure recall test.
+  readingEl.className = 'text-sm sm:text-base font-bold text-amber-700 font-jp tracking-wide';
+  readingEl.innerText = '';
 
   document.getElementById('fcFrontMain').innerText = item.kanji;
-  document.getElementById('fcFrontSubJp').innerHTML = `<span class="inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 ${maskClass}">${item.hanviet || ''}</span>`;
+  document.getElementById('fcFrontSubJp').innerHTML = '';
 
   const compFront = (item.compounds || []).map((c) => `
     <div class="flex items-center justify-between gap-2 text-xs sm:text-sm font-jp py-0.5">
@@ -895,7 +891,7 @@ function renderKanjiFlashcard(item, maskClass) {
 
   // BACK
   document.getElementById('fcBackJpHead').innerText = item.kanji;
-  document.getElementById('fcBackKanaHead').innerText = `${item.onyomi !== '-' ? item.onyomi : ''} ${item.kunyomi !== '-' ? item.kunyomi : ''}`.trim();
+  document.getElementById('fcBackKanaHead').innerText = `音: ${item.onyomi || '-'}　｜　訓: ${item.kunyomi || '-'}`;
   document.getElementById('fcBackHanviet').innerText = item.hanviet || 'KANJI';
 
   document.getElementById('fcBackMeaningBox').innerHTML = renderBilingualBlock(item.meaningVi, item.meaningEn, {
