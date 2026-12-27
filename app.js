@@ -785,7 +785,7 @@ function renderGoiFlashcard(item, maskClass) {
         <div class="font-bold">・${ex.jp} ${originalExampleLabel(ex)}</div>
         ${ex.hira ? `<div class="text-[11px] text-slate-500 mt-0.5 ${maskClass}">${ex.hira}</div>` : ''}
       </div>
-      <button onclick="event.stopPropagation(); speakText(${speechArgument(ex.jp.replace(/[｛｝\{\}○×]/g, ''))})" class="w-7 h-7 rounded-full bg-white border border-slate-200 text-emerald-600 shrink-0 flex items-center justify-center hover:bg-emerald-50">
+      <button onclick="event.stopPropagation(); speakText(${speechArgument(ex.jp.replace(/[｛｝\{\}○×]/g, ''))}, ${speechArgument(ex.hira)})" class="w-7 h-7 rounded-full bg-white border border-slate-200 text-emerald-600 shrink-0 flex items-center justify-center hover:bg-emerald-50">
         <i class="fa-solid fa-volume-low text-xs"></i>
       </button>
     </div>
@@ -873,7 +873,7 @@ function renderKanjiFlashcard(item, maskClass) {
         <span class="font-black text-slate-900 text-sm sm:text-base">${c.word}</span>
         <span class="text-emerald-700 font-bold ml-2 ${maskClass}">（${c.reading}）</span>
       </div>
-      <button onclick="event.stopPropagation(); speakText(${speechArgument(c.word)})" class="w-7 h-7 rounded-full bg-white border border-slate-200 text-emerald-600 shrink-0 flex items-center justify-center">
+      <button onclick="event.stopPropagation(); speakWord(${speechArgument(c.word)}, ${speechArgument(c.reading)})" class="w-7 h-7 rounded-full bg-white border border-slate-200 text-emerald-600 shrink-0 flex items-center justify-center">
         <i class="fa-solid fa-volume-low text-xs"></i>
       </button>
     </div>
@@ -885,7 +885,7 @@ function renderKanjiFlashcard(item, maskClass) {
     ${item.examples?.length ? `<div class="mt-2 text-xs font-bold text-slate-500">${tUI('Ví dụ tự soạn', 'Original examples')}</div>
       ${item.examples.map(ex => `<div class="flex items-center justify-between gap-2">
         <span class="text-sm font-jp font-bold">${ex.jp}</span>
-        <button aria-label="${tUI('Nghe ví dụ', 'Play example')}" onclick="event.stopPropagation(); speakText(${speechArgument(ex.jp)})" class="w-7 h-7 rounded-full bg-white border shrink-0 text-emerald-600"><i class="fa-solid fa-volume-low"></i></button>
+        <button aria-label="${tUI('Nghe ví dụ', 'Play example')}" onclick="event.stopPropagation(); speakText(${speechArgument(ex.jp)}, ${speechArgument(window.KANJI_SENTENCE_READINGS?.[ex.jp])})" class="w-7 h-7 rounded-full bg-white border shrink-0 text-emerald-600"><i class="fa-solid fa-volume-low"></i></button>
       </div>`).join('')}` : ''}
   `;
 
@@ -965,7 +965,7 @@ function renderBunpouFlashcard(item, maskClass) {
         <div class="font-bold">${idx + 1}. ${ex.jp} ${originalExampleLabel(ex)}</div>
         ${ex.hira ? `<div class="text-[11px] text-slate-500 mt-0.5 ${maskClass}">${ex.hira}</div>` : ''}
       </div>
-      <button onclick="event.stopPropagation(); speakText(${speechArgument(ex.jp)})" class="w-7 h-7 rounded-full bg-white border border-slate-200 text-indigo-600 shrink-0 flex items-center justify-center">
+      <button onclick="event.stopPropagation(); speakText(${speechArgument(ex.jp)}, ${speechArgument(ex.hira)})" class="w-7 h-7 rounded-full bg-white border border-slate-200 text-indigo-600 shrink-0 flex items-center justify-center">
         <i class="fa-solid fa-volume-low text-xs"></i>
       </button>
     </div>
@@ -1085,7 +1085,7 @@ function renderQuickList() {
               ${item.hanviet ? `<span class="text-[10px] font-extrabold px-2 py-0.5 rounded bg-slate-100 text-slate-600">${item.hanviet}</span>` : ''}
             </div>
             <div class="flex items-center gap-1 shrink-0">
-              <button onclick="speakText(${speechArgument(item.kanji || item.kana)})" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-emerald-50 text-slate-600 hover:text-emerald-600 flex items-center justify-center">
+              <button onclick="speakWord(${speechArgument(item.kanji)}, ${speechArgument(item.kana)})" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-emerald-50 text-slate-600 hover:text-emerald-600 flex items-center justify-center">
                 <i class="fa-solid fa-volume-high text-xs"></i>
               </button>
               <button onclick="toggleItemHardById('goi', ${item.id})" class="w-8 h-8 rounded-full ${hard ? 'bg-amber-500 text-white' : 'bg-slate-100 text-slate-400'} flex items-center justify-center">
@@ -1584,26 +1584,69 @@ function speechArgument(text) {
   return JSON.stringify(text || '').replaceAll('&', '&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;');
 }
 
-function speakText(text) {
+// eSpeak (giọng mặc định của Chrome trên Linux) không biết đọc chữ Hán: nó đọc mỗi chữ thành "Chinese letter".
+function isKanaOnlyVoice(voice) {
+  return /espeak/i.test(`${voice.name} ${voice.voiceURI}`);
+}
+
+function findJapaneseVoice() {
+  const voices = window.speechSynthesis.getVoices().filter((v) => /^ja\b|^ja_/i.test(v.lang));
+  const full = voices.filter((v) => !isKanaOnlyVoice(v));
+  return full.find((v) => v.default) || full[0] || voices[0] || null;
+}
+
+// kana: cách đọc của text, dùng thay cho text khi giọng của máy không đọc được chữ Hán.
+function speakText(text, kana) {
   if (!('speechSynthesis' in window) || !text) return;
-  window.speechSynthesis.cancel();
-  const utter = new SpeechSynthesisUtterance(text);
+  const synth = window.speechSynthesis;
+  const voice = findJapaneseVoice();
+  const noJapanese = !voice && synth.getVoices().length > 0;
+  const kanaOnly = !!voice && isKanaOnlyVoice(voice);
+  const spoken = kanaOnly && kana ? kana : text;
+  if (noJapanese || (kanaOnly && /\p{Script=Han}/u.test(spoken))) showVoiceNotice();
+
+  synth.cancel();
+  const utter = new SpeechSynthesisUtterance(spoken);
   utter.lang = 'ja-JP';
+  if (voice) utter.voice = voice;
   utter.rate = APP_STATE.audioSpeed;
-  window.speechSynthesis.speak(utter);
+  synth.speak(utter);
+}
+
+// Từ đơn luôn đọc theo kana trong sách, nên giọng nào cũng đọc đúng âm.
+function speakWord(word, reading) {
+  const kana = (reading || '').replace(/[()（）〇○〜～]/g, '').replace(/[／/]/g, '、');
+  speakText(kana || word);
+}
+
+let voiceNoticeShown = false;
+function showVoiceNotice() {
+  if (voiceNoticeShown) return;
+  voiceNoticeShown = true;
+  const box = document.createElement('div');
+  box.id = 'voiceNotice';
+  box.setAttribute('role', 'status');
+  box.className = 'fixed inset-x-3 top-3 z-50 mx-auto max-w-md rounded-2xl bg-amber-50 border border-amber-300 p-3 text-xs sm:text-sm text-amber-950 shadow-lg flex items-start gap-2';
+  box.innerHTML = `
+    <div class="flex-1">${tUI(
+      'Máy này chưa có giọng tiếng Nhật đọc được chữ Hán nên phát âm có thể sai. Hãy cài giọng tiếng Nhật trong phần cài đặt giọng đọc của máy, hoặc mở app bằng Google Chrome hay Microsoft Edge.',
+      'This device has no Japanese voice that can read kanji, so audio may be wrong. Install a Japanese voice in your text-to-speech settings, or open the app in Google Chrome or Microsoft Edge.'
+    )}</div>
+    <button aria-label="${tUI('Đóng', 'Close')}" onclick="this.parentElement.remove()" class="w-7 h-7 shrink-0 rounded-full bg-white border border-amber-300"><i class="fa-solid fa-xmark"></i></button>`;
+  document.body.appendChild(box);
 }
 
 function speakCurrentItem() {
   const item = APP_STATE.fcList[APP_STATE.fcIndex];
   if (!item) return;
   if (APP_STATE.book === 'goi') {
-    speakText(item.kanji || item.kana);
+    speakWord(item.kanji, item.kana);
   } else if (APP_STATE.book === 'kanji') {
-    const words = (item.compounds || []).map((c) => c.word).join('、');
-    speakText(words || item.kanji);
+    const compounds = item.compounds || [];
+    speakWord(compounds.map((c) => c.word).join('、') || item.kanji, compounds.map((c) => c.reading).join('、'));
   } else {
-    const firstEx = item.examples?.[0]?.jp || item.pattern;
-    speakText(firstEx);
+    const ex = item.examples?.[0];
+    speakText(ex?.jp || item.pattern, ex?.hira);
   }
 }
 
@@ -1654,6 +1697,8 @@ function handleFlashcardKeydown(event) {
 }
 
 window.addEventListener('DOMContentLoaded', () => {
+  // Trình duyệt nạp danh sách giọng bất đồng bộ, gọi sớm để lần bấm nghe đầu tiên đã có.
+  if ('speechSynthesis' in window) window.speechSynthesis.getVoices();
   document.addEventListener('keydown', handleFlashcardKeydown);
   if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('./sw.js').catch(() => {});
