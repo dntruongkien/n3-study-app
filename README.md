@@ -46,3 +46,7 @@ Nếu Windows Firewall hỏi, cho phép Node.js trên mạng Private. Không m�
 ## Triển khai sau này
 
 Có thể chạy cùng `npm start` trên máy chủ/container Node.js. Dữ liệu chung hiện là JSON nhẹ, phù hợp nhóm nhỏ và một server duy nhất; nếu cần nhiều người ghi đồng thời hoặc lịch sử tiến độ, nên chuyển lớp lưu trữ sang SQLite/PostgreSQL và thêm kiểm soát truy cập.
+
+## Hình minh họa cách nhớ Kanji
+
+Mẹo nhớ trong `data_kanji_mnemonics.js` do dự án tự soạn, chỉ giúp dễ nhớ và không phải nguồn gốc của chữ. Hình trong `mnemonics/` lấy từ [OpenMoji](https://openmoji.org) 17.0.0, giấy phép [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

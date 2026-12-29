@@ -1,4 +1,4 @@
-const CACHE_NAME = 'n3-pdf-study-v16';
+const CACHE_NAME = 'n3-pdf-study-v17';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -13,6 +13,7 @@ const CORE_ASSETS = [
   './data_kanji_w1.js',
   './data_kanji_w2.js',
   './data_kanji_w3.js',
+  './data_kanji_mnemonics.js',
   './data_bunpou_u1.js',
   './data_bunpou_u2.js',
   './data_bunpou_u3.js'
