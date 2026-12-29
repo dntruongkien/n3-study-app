@@ -745,6 +745,7 @@ function renderFlashcard() {
   const maskClass = APP_STATE.hideHira ? 'hira-masked' : '';
 
   // Render by Book Type
+  document.getElementById('fcBackMnemonicBox').classList.add('hidden');
   if (APP_STATE.book === 'goi') {
     renderGoiFlashcard(item, maskClass);
   } else if (APP_STATE.book === 'kanji') {
@@ -761,8 +762,30 @@ function originalExampleLabel(ex) {
 function kanjiSentences(item) {
   if (!item.examples?.length) return '';
   return `<div class="text-xs font-bold text-slate-500">${tUI('Ví dụ tự soạn', 'Original examples')}</div>` +
-    item.examples.map(ex => `<div class="text-sm"><b class="font-jp">${ex.jp}</b>
+    item.examples.map(ex => `<div class="text-base sm:text-lg"><b class="font-jp">${ex.jp}</b>
       <div>${renderBilingualInline(ex.vi, ex.en)}</div></div>`).join('');
+}
+
+// Self-written picture mnemonic: component pictures laid out like the kanji, then the kanji itself.
+function kanjiMnemonic(item) {
+  const entry = window.KANJI_MNEMONICS?.[item.kanji];
+  if (!entry) return '';
+  const [layout, parts, story] = entry;
+  const cells = parts.map(([char, icon, label]) => `
+    <div class="mnemo-part">
+      <img src="./mnemonics/${icon}.svg" alt="" loading="lazy" draggable="false">
+      <span>${char ? `<b class="font-jp">${char}</b> ` : ''}${label}</span>
+    </div>`).join('');
+  const storyHtml = story.replace(/\*(.+?)\*/, '<b class="text-rose-700">$1</b>');
+  return `<div class="mnemo">
+    <div class="text-[11px] font-extrabold uppercase text-sky-800">${tUI('Hình minh họa cách nhớ', 'Picture mnemonic (Vietnamese)')}</div>
+    <div class="mnemo-row">
+      <div class="mnemo-scene mnemo-${layout} mnemo-n${parts.length}">${cells}</div>
+      <i class="fa-solid fa-arrow-right text-slate-400" aria-hidden="true"></i>
+      <div class="mnemo-kanji font-jp">${item.kanji}</div>
+    </div>
+    <div class="text-sm sm:text-base text-slate-800">${storyHtml}</div>
+  </div>`;
 }
 
 function renderGoiFlashcard(item, maskClass) {
@@ -854,6 +877,11 @@ function renderGoiFlashcard(item, maskClass) {
 }
 
 function renderKanjiFlashcard(item, maskClass) {
+  // The picture gives the meaning away, so it only goes on the back face.
+  const mnemonicBox = document.getElementById('fcBackMnemonicBox');
+  mnemonicBox.innerHTML = kanjiMnemonic(item);
+  mnemonicBox.classList.toggle('hidden', !mnemonicBox.innerHTML);
+
   // FRONT
   document.getElementById('fcFrontBadge').innerText = `Kanji #${item.bookNum || item.id} (${item.day}日目)`;
   document.getElementById('fcFrontPos').innerText = `${item.strokes || ''}画`;
@@ -868,9 +896,9 @@ function renderKanjiFlashcard(item, maskClass) {
   document.getElementById('fcFrontSubJp').innerHTML = '';
 
   const compFront = (item.compounds || []).map((c) => `
-    <div class="flex items-center justify-between gap-2 text-xs sm:text-sm font-jp py-0.5">
+    <div class="flex items-center justify-between gap-2 text-base sm:text-lg font-jp py-1">
       <div>
-        <span class="font-black text-slate-900 text-sm sm:text-base">${c.word}</span>
+        <span class="font-black text-slate-900 text-xl sm:text-2xl">${c.word}</span>
         <span class="text-emerald-700 font-bold ml-2 ${maskClass}">（${c.reading}）</span>
       </div>
       <button onclick="event.stopPropagation(); speakText(${speechArgument(c.word)})" class="w-7 h-7 rounded-full bg-white border border-slate-200 text-emerald-600 shrink-0 flex items-center justify-center">
@@ -884,7 +912,7 @@ function renderKanjiFlashcard(item, maskClass) {
     <div class="divide-y divide-slate-200/60">${compFront}</div>
     ${item.examples?.length ? `<div class="mt-2 text-xs font-bold text-slate-500">${tUI('Ví dụ tự soạn', 'Original examples')}</div>
       ${item.examples.map(ex => `<div class="flex items-center justify-between gap-2">
-        <span class="text-sm font-jp font-bold">${ex.jp}</span>
+        <span class="text-base sm:text-lg font-jp font-bold">${ex.jp}</span>
         <button aria-label="${tUI('Nghe ví dụ', 'Play example')}" onclick="event.stopPropagation(); speakText(${speechArgument(ex.jp)})" class="w-7 h-7 rounded-full bg-white border shrink-0 text-emerald-600"><i class="fa-solid fa-volume-low"></i></button>
       </div>`).join('')}` : ''}
   `;
@@ -902,7 +930,7 @@ function renderKanjiFlashcard(item, maskClass) {
   document.getElementById('fcBackCollocationsBox').classList.remove('hidden');
   document.getElementById('fcBackCollocationsBox').innerHTML = `
     <div class="text-[11px] font-extrabold uppercase text-slate-500 mb-1">${tUI('Nghĩa các từ ghép trong sách', 'Book Compounds & Meanings')}</div>
-    <div class="space-y-1.5 text-xs sm:text-sm">
+    <div class="space-y-1.5 text-base sm:text-lg">
       ${(item.compounds || []).map((c) => `
         <div class="flex flex-wrap items-baseline justify-between gap-1 border-b last:border-b-0 border-slate-200/60 pb-1 last:pb-0">
           <div class="font-jp"><b class="text-slate-900">${c.word}</b> <span class="text-emerald-700 font-semibold">(${c.reading})</span></div>
@@ -918,7 +946,7 @@ function renderKanjiFlashcard(item, maskClass) {
     exampleBox.innerHTML = `
       <div class="text-[11px] font-extrabold uppercase text-slate-500 mb-1">${tUI('Biển báo / Cụm từ minh họa đầu trang', 'Illustration Signs on Page')}</div>
       ${item.introPhrases.map((p) => `
-        <div class="text-xs space-y-0.5">
+        <div class="text-sm sm:text-base space-y-0.5">
           <div class="font-jp font-bold text-slate-900">・${p.jp}</div>
           <div class="pl-3">${renderBilingualInline(p.vi, p.en)}</div>
         </div>
@@ -1128,13 +1156,14 @@ function renderQuickList() {
             </button>
           </div>
           <div onclick="this.classList.remove('hira-masked')" class="${maskMeaningClass} space-y-1">
+            ${kanjiMnemonic(item)}
             ${renderBilingualBlock(item.meaningVi, item.meaningEn, {
               viClass: 'text-slate-900 font-bold text-xs sm:text-sm',
               enClass: 'text-indigo-700 font-semibold text-xs'
             })}
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-1 pt-1">
               ${(item.compounds || []).map((c) => `
-                <div class="text-xs bg-slate-50 px-2.5 py-1 rounded-lg border border-slate-200/70">
+                <div class="text-sm sm:text-base bg-slate-50 px-2.5 py-1 rounded-lg border border-slate-200/70">
                   <b class="font-jp text-slate-900">${c.word}</b> <span class="font-jp text-emerald-700">(${c.reading})</span>: ${renderBilingualInline(c.vi, c.en)}
                 </div>
               `).join('')}

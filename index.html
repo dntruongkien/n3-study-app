@@ -79,6 +79,31 @@
     .hira-masked:active, .hira-masked.reveal-temp {
       filter: none;
     }
+
+    /* Kanji picture mnemonic: grid mirrors where each component sits in the kanji */
+    .mnemo { background: #f0f9ff; border: 1px solid #bae6fd; border-radius: 1rem; padding: .75rem; }
+    .mnemo > * + * { margin-top: .5rem; }
+    .mnemo-row { display: flex; align-items: center; justify-content: center; gap: .75rem; }
+    .mnemo-scene { display: grid; width: 13rem; height: 10rem; flex: 0 1 auto; min-width: 0; background: #fff; border-radius: .75rem; padding: .375rem; gap: .25rem; grid-auto-rows: minmax(0, 1fr); grid-auto-columns: minmax(0, 1fr); }
+    .mnemo-L { grid-auto-flow: column; }
+    .mnemo-LT { grid-template-columns: 1fr 1fr; }
+    .mnemo-LT > :first-child { grid-column: 1; grid-row: 1 / span 2; }
+    .mnemo-LT.mnemo-n4 > :first-child { grid-row: 1 / span 3; }
+    .mnemo-LT > :not(:first-child) { grid-column: 2; }
+    .mnemo-RT { grid-template-columns: 1fr 1fr; }
+    .mnemo-RT > :last-child { grid-column: 2; grid-row: 1 / span 2; }
+    .mnemo-RT > :not(:last-child) { grid-column: 1; }
+    .mnemo-TL, .mnemo-BL { grid-template-columns: 1fr 1fr; }
+    .mnemo-TL > :first-child, .mnemo-BL > :last-child { grid-column: 1 / -1; }
+    .mnemo-part { display: flex; flex-direction: column; align-items: center; justify-content: center; min-width: 0; min-height: 0; }
+    .mnemo-part img { flex: 1 1 0; min-height: 0; width: 100%; object-fit: contain; }
+    .mnemo-part span { font-size: .75rem; line-height: 1.1; color: #475569; text-align: center; }
+    .mnemo-part b { color: #0f172a; }
+    .mnemo-T .mnemo-part, .mnemo-LT .mnemo-part:not(:first-child), .mnemo-RT .mnemo-part:not(:last-child) { flex-direction: row; gap: .375rem; }
+    .mnemo-T .mnemo-part img, .mnemo-LT .mnemo-part:not(:first-child) img, .mnemo-RT .mnemo-part:not(:last-child) img { flex: 0 0 auto; width: auto; height: 100%; }
+    .mnemo-T .mnemo-part span, .mnemo-LT .mnemo-part:not(:first-child) span, .mnemo-RT .mnemo-part:not(:last-child) span { text-align: left; }
+    .mnemo-kanji { font-size: 5rem; line-height: 1; font-weight: 700; color: #0f172a; flex: none; }
+    @media (max-width: 400px) { .mnemo-kanji { font-size: 4rem; } .mnemo-row { gap: .5rem; } }
   </style>
 </head>
 <body class="bg-slate-100 text-slate-800 font-sans min-h-screen flex flex-col selection:bg-emerald-500 selection:text-white">
@@ -272,6 +297,9 @@
 
             <!-- Meaning + Details Body -->
             <div class="my-auto py-3 space-y-3 text-left">
+              <!-- Kanji picture mnemonic (kanji only) -->
+              <div id="fcBackMnemonicBox" class="hidden"></div>
+
               <!-- Primary Meaning Box -->
               <div id="fcBackMeaningBox" class="bg-emerald-50/80 border border-emerald-200 rounded-2xl p-3.5">
                 <!-- Populated dynamically according to VI / EN / BOTH -->
@@ -477,6 +505,7 @@
   <script src="./data_kanji_w1.js"></script>
   <script src="./data_kanji_w2.js"></script>
   <script src="./data_kanji_w3.js"></script>
+  <script src="./data_kanji_mnemonics.js"></script>
   <script src="./data_extra_more.js"></script>
   <script src="./extension.js"></script>
   <!-- MAIN APP ENGINE -->
