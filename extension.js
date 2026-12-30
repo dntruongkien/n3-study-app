@@ -4740,48 +4740,59 @@ const extraUnits = {
           "examples": [
             {
               "jp": "ここから駅まで10分ぐらいだ。",
+              "hira": "ここからえきまでじゅっぷんぐらいだ。",
               "vi": "Từ đây đến ga khoảng mười phút."
             },
             {
               "jp": "もう動けないくらい疲れた。",
+              "hira": "もううごけないくらいつかれた。",
               "vi": "Tôi mệt đến mức không nhúc nhích nổi."
             },
             {
               "jp": "ライバルに負けた。悔しくて泣きたいぐらいだ。",
+              "hira": "らいばるにまけた。くやしくてなきたいぐらいだ。",
               "vi": "Tôi thua đối thủ, tiếc đến muốn khóc."
             },
             {
               "jp": "彼くらいの背の高さなら、棚に手が届くだろう。",
+              "hira": "かれくらいのせのたかさなら、たなにてがとどくだろう。",
               "vi": "Cao cỡ anh ấy thì chắc với tới kệ."
             },
             {
               "jp": "かぜくらいで仕事を休めない。",
+              "hira": "かぜくらいでしごとをやすめない。",
               "vi": "Chỉ cảm nhẹ thì không thể nghỉ làm."
             },
             {
               "jp": "これぐらいの傷なら医者に行かなくてもいいだろう。",
+              "hira": "これぐらいのきずならいしゃにいかなくてもいいだろう。",
               "vi": "Vết thương cỡ này chắc không cần đi khám."
             },
             {
               "jp": "半年勉強したので、簡単な会話くらいならできる。",
+              "hira": "はんとしべんきょうしたので、かんたんなかいわくらいならできる。",
               "vi": "Học nửa năm nên ít ra tôi giao tiếp đơn giản được."
             },
             {
               "jp": "忙しくても、電話をするくらいの時間はあるはずだ。",
+              "hira": "いそがしくても、でんわをするくらいのじかんはあるはずだ。",
               "vi": "Dù bận chắc cũng có đủ thời gian gọi điện."
             },
             {
               "jp": "こんなことを知らないのは君ぐらいだよ。",
+              "hira": "こんなことをしらないのはきみぐらいだよ。",
               "vi": "Có lẽ chỉ có cậu mới không biết chuyện này."
             },
             {
               "jp": "今日は歩けないくらい疲れた。",
+              "hira": "きょうはあるけないくらいつかれた。",
               "vi": "Hôm nay tôi mệt đến mức không đi nổi.",
               "en": "I am so tired today that I cannot walk.",
               "original": true
             },
             {
               "jp": "声が出ないくらい緊張した。",
+              "hira": "こえがでないくらいきんちょうした。",
               "vi": "Tôi hồi hộp đến mức không nói nên lời.",
               "en": "I was so nervous I could hardly speak.",
               "original": true
@@ -4798,28 +4809,34 @@ const extraUnits = {
           "examples": [
             {
               "jp": "途中でやめるくらいなら、初めからやらないほうがいい。",
+              "hira": "とちゅうでやめるくらいなら、はじめからやらないほうがいい。",
               "vi": "Nếu bỏ giữa chừng thì thà đừng làm từ đầu."
             },
             {
               "jp": "お金のためにいやな仕事をするくらいなら、貧しくてもいい。",
+              "hira": "おかねのためにいやなしごとをするくらいなら、まずしくてもいい。",
               "vi": "Thà nghèo còn hơn làm việc mình ghét vì tiền."
             },
             {
               "jp": "あいつに謝るくらいなら、死んだほうがましだ。",
+              "hira": "あいつにあやまるくらいなら、しんだほうがましだ。",
               "vi": "Thà chết còn hơn xin lỗi hắn."
             },
             {
               "jp": "練習が辛くて泣くくらいなら、やめてしまいなさい。",
+              "hira": "れんしゅうがつらくてなくくらいなら、やめてしまいなさい。",
               "vi": "Nếu tập luyện khổ đến phát khóc thì hãy nghỉ đi."
             },
             {
               "jp": "一時間も待つくらいなら、歩いて帰る。",
+              "hira": "いちじかんもまつくらいなら、あるいてかえる。",
               "vi": "Nếu phải đợi cả tiếng thì tôi thà đi bộ về.",
               "en": "I'd rather walk home than wait an hour.",
               "original": true
             },
             {
               "jp": "嫌な仕事を続けるくらいなら、新しい道を探したい。",
+              "hira": "いやなしごとをつづけるくらいなら、あたらしいみちをさがしたい。",
               "vi": "Nếu phải tiếp tục công việc mình ghét thì tôi thà tìm hướng đi mới.",
               "en": "I'd rather find a new path than stay in a job I hate.",
               "original": true
@@ -4836,44 +4853,54 @@ const extraUnits = {
           "examples": [
             {
               "jp": "暗くならないうちに山を下りたい。",
+              "hira": "くらくならないうちにやまをおりたい。",
               "vi": "Tôi muốn xuống núi trước khi trời tối."
             },
             {
               "jp": "祖父は元気なうちにいろいろな所へ旅行したいと言っている。",
+              "hira": "そふはげんきなうちにいろいろなところへりょこうしたいといっている。",
               "vi": "Ông nói muốn đi nhiều nơi khi còn khỏe."
             },
             {
               "jp": "あしたは母の日だ。母が寝ているうちに朝ごはんを作って驚かせよう。",
+              "hira": "あしたはははのひだ。ははがねているうちにあさごはんをつくっておどろかせよう。",
               "vi": "Mai là Ngày của Mẹ. Mình sẽ nấu bữa sáng lúc mẹ còn ngủ để mẹ bất ngờ."
             },
             {
               "jp": "10代のうちに将来の目標を決めたいと思っている。",
+              "hira": "じゅうだいのうちにしょうらいのもくひょうをきめたいとおもっている。",
               "vi": "Tôi muốn xác định mục tiêu tương lai khi còn ở tuổi thiếu niên."
             },
             {
               "jp": "大事なことは忘れないうちにメモしておいたほうがいいですよ。",
+              "hira": "だいじなことはわすれないうちにめもしておいたほうがいいですよ。",
               "vi": "Việc quan trọng nên ghi lại trước khi quên."
             },
             {
               "jp": "テレビを見ているうちに寝てしまい、試験勉強ができなかった。",
+              "hira": "てれびをみているうちにねてしまい、しけんべんきょうができなかった。",
               "vi": "Tôi ngủ quên lúc xem tivi nên không ôn thi được."
             },
             {
               "jp": "切符を買っているうちに電車が出てしまった。",
+              "hira": "きっぷをかっているうちにでんしゃがでてしまった。",
               "vi": "Trong lúc tôi mua vé thì tàu chạy mất."
             },
             {
               "jp": "しばらく会わないうちに、その子はずいぶん大きくなっていた。",
+              "hira": "しばらくあわないうちに、そのこはずいぶんおおきくなっていた。",
               "vi": "Mới một thời gian không gặp mà đứa trẻ đã lớn hẳn."
             },
             {
               "jp": "温かいうちにスープを飲んでください。",
+              "hira": "あたたかいうちにすーぷをのんでください。",
               "vi": "Hãy uống súp khi còn nóng.",
               "en": "Please drink the soup while it is warm.",
               "original": true
             },
             {
               "jp": "忘れないうちに住所を書いておこう。",
+              "hira": "わすれないうちにじゅうしょをかいておこう。",
               "vi": "Hãy ghi địa chỉ lại khi còn nhớ.",
               "en": "Let's write down the address before we forget.",
               "original": true
@@ -4890,28 +4917,34 @@ const extraUnits = {
           "examples": [
             {
               "jp": "駅前を中心に再開発が進められ、新しいビルが次々と建てられている。",
+              "hira": "えきまえをちゅうしんにさいかいはつがすすめられ、あたらしいびるがつぎつぎとたてられている。",
               "vi": "Việc tái phát triển tập trung quanh ga, các tòa nhà mới lần lượt mọc lên."
             },
             {
               "jp": "今度の日本代表チームは主将の中村選手を中心によくまとまっている。",
+              "hira": "こんどのにほんだいひょうちーむはしゅしょうのなかむらせんしゅをちゅうしんによくまとまっている。",
               "vi": "Đội tuyển Nhật lần này rất đoàn kết quanh đội trưởng Nakamura."
             },
             {
               "jp": "A社を中心にしてABC3社の合併計画が進められている。",
+              "hira": "えーしゃをちゅうしんにしてえーびーしーさんしゃのがっぺいけいかくがすすめられている。",
               "vi": "Kế hoạch sáp nhập ba công ty A, B, C đang được triển khai với A là trung tâm."
             },
             {
               "jp": "この地域では大学生を中心とする若者たちが集まり、ボランティア活動をしている。",
+              "hira": "このちいきではだいがくせいをちゅうしんとするわかものたちがあつまり、ぼらんてぃあかつどうをしている。",
               "vi": "Thanh niên trong vùng, chủ yếu là sinh viên, tập hợp làm tình nguyện."
             },
             {
               "jp": "駅を中心に店が集まっている。",
+              "hira": "えきをちゅうしんにみせがあつまっている。",
               "vi": "Các cửa hàng tập trung quanh nhà ga.",
               "en": "Shops cluster around the station.",
               "original": true
             },
             {
               "jp": "この祭りは若者を中心に運営されている。",
+              "hira": "このまつりはわかものをちゅうしんにうんえいされている。",
               "vi": "Thanh niên là lực lượng chính tổ chức lễ hội này.",
               "en": "Young people play the central role in running this festival.",
               "original": true
@@ -4928,28 +4961,34 @@ const extraUnits = {
           "examples": [
             {
               "jp": "最近の携帯電話にはカメラをはじめとして、いろいろな機能がついている。",
+              "hira": "さいきんのけいたいでんわにはかめらをはじめとして、いろいろなきのうがついている。",
               "vi": "Điện thoại đời mới có nhiều chức năng, tiêu biểu là máy ảnh."
             },
             {
               "jp": "新宿には都庁をはじめ、多くの高層ビルが立ち並んでいる。",
+              "hira": "しんじゅくにはとちょうをはじめ、おおくのこうそうびるがたちならんでいる。",
               "vi": "Ở Shinjuku có nhiều cao ốc, tiêu biểu là tòa thị chính Tokyo."
             },
             {
               "jp": "サミットにはアメリカをはじめとする各国の首脳が集まる。",
+              "hira": "さみっとにはあめりかをはじめとするかっこくのしゅのうがあつまる。",
               "vi": "Hội nghị thượng đỉnh quy tụ lãnh đạo Mỹ và các nước."
             },
             {
               "jp": "校長先生をはじめ、先生方には大変お世話になりました。",
+              "hira": "こうちょうせんせいをはじめ、せんせいがたにはたいへんおせわになりました。",
               "vi": "Tôi được thầy hiệu trưởng cùng các thầy cô giúp đỡ rất nhiều."
             },
             {
               "jp": "京都をはじめ、多くの町を訪ねた。",
+              "hira": "きょうとをはじめ、おおくのまちをたずねた。",
               "vi": "Tôi đã thăm nhiều thành phố, tiêu biểu là Kyoto.",
               "en": "I visited many cities, including Kyoto.",
               "original": true
             },
             {
               "jp": "校長先生をはじめ、多くの先生が応援に来た。",
+              "hira": "こうちょうせんせいをはじめ、おおくのせんせいがおうえんにきた。",
               "vi": "Nhiều giáo viên, trong đó có hiệu trưởng, đã đến cổ vũ.",
               "en": "Many teachers, including the principal, came to cheer us on.",
               "original": true
@@ -4966,32 +5005,39 @@ const extraUnits = {
           "examples": [
             {
               "jp": "目上の人に対しては敬語を使わなければならない。",
+              "hira": "めうえのひとにたいしてはけいごをつかわなければならない。",
               "vi": "Phải dùng kính ngữ với người trên."
             },
             {
               "jp": "先生は学生のどんな質問に対しても、ていねいに答えてくれる。",
+              "hira": "せんせいはがくせいのどんなしつもんにたいしても、ていねいにこたえてくれる。",
               "vi": "Thầy trả lời tận tình mọi câu hỏi của sinh viên."
             },
             {
               "jp": "厳しい父に対し、私はいつも反抗的な態度をとった。",
+              "hira": "きびしいちちにたいし、わたしはいつもはんこうてきなたいどをとった。",
               "vi": "Tôi luôn có thái độ chống đối người cha nghiêm khắc."
             },
             {
               "jp": "長引く不況で、国民の政府に対する不満が高まっている。",
+              "hira": "ながびくふきょうで、こくみんのせいふにたいするふまんがたかまっている。",
               "vi": "Suy thoái kéo dài khiến người dân ngày càng bất mãn với chính phủ."
             },
             {
               "jp": "彼女は自分に対して非常に厳しい人だ。",
+              "hira": "かのじょはじぶんにたいしてひじょうにきびしいひとだ。",
               "vi": "Cô ấy rất nghiêm khắc với bản thân."
             },
             {
               "jp": "先生は学生に対して丁寧に説明した。",
+              "hira": "せんせいはがくせいにたいしてていねいにせつめいした。",
               "vi": "Thầy giải thích cặn kẽ cho sinh viên.",
               "en": "The teacher explained carefully to the students.",
               "original": true
             },
             {
               "jp": "この意見に対して質問はありますか。",
+              "hira": "このいけんにたいしてしつもんはありますか。",
               "vi": "Có ai có câu hỏi về ý kiến này không?",
               "en": "Does anyone have a question about this opinion?",
               "original": true
@@ -5008,32 +5054,39 @@ const extraUnits = {
           "examples": [
             {
               "jp": "近代工業はヨーロッパにおいて誕生した。",
+              "hira": "きんだいこうぎょうはよーろっぱにおいてたんじょうした。",
               "vi": "Công nghiệp hiện đại ra đời ở châu Âu."
             },
             {
               "jp": "災害時においては、冷静になることが何よりも大切だ。",
+              "hira": "さいがいじにおいては、れいせいになることがなによりもたいせつだ。",
               "vi": "Khi xảy ra thiên tai, giữ bình tĩnh là quan trọng nhất."
             },
             {
               "jp": "卒業式は〇〇ホールにおきまして10時より行われます。",
+              "hira": "そつぎょうしきは〇〇ほーるにおきましてじゅうじよりおこなわれます。",
               "vi": "Lễ tốt nghiệp được tổ chức từ 10 giờ tại hội trường."
             },
             {
               "jp": "我が社の車は、安全性においてはどこにも負けません。",
+              "hira": "わがしゃのくるまは、あんぜんせいにおいてはどこにもまけません。",
               "vi": "Về độ an toàn, xe của chúng tôi không thua hãng nào."
             },
             {
               "jp": "明治時代における学校教育について研究したい。",
+              "hira": "めいじじだいにおけるがっこうきょういくについてけんきゅうしたい。",
               "vi": "Tôi muốn nghiên cứu giáo dục nhà trường thời Minh Trị."
             },
             {
               "jp": "会議は本社において行われた。",
+              "hira": "かいぎはほんしゃにおいておこなわれた。",
               "vi": "Cuộc họp diễn ra tại trụ sở chính.",
               "en": "The meeting took place at headquarters.",
               "original": true
             },
             {
               "jp": "大会は市民ホールにおいて開催される。",
+              "hira": "たいかいはしみんほーるにおいてかいさいされる。",
               "vi": "Đại hội sẽ diễn ra tại hội trường thành phố.",
               "en": "The event will be held at the civic hall.",
               "original": true
@@ -5050,36 +5103,44 @@ const extraUnits = {
           "examples": [
             {
               "jp": "国立競技場では2週間にわたって熱戦が繰り広げられた。",
+              "hira": "こくりつきょうぎじょうではにしゅうかんにわたってねっせんがくりひろげられた。",
               "vi": "Tại sân vận động quốc gia diễn ra những trận đấu sôi nổi suốt hai tuần."
             },
             {
               "jp": "台風が近づき、関東地方全域にわたって暴風警報が出された。",
+              "hira": "たいふうがちかづき、かんとうちほうぜんいきにわたってぼうふうけいほうがだされた。",
               "vi": "Bão đến gần, toàn vùng Kanto nhận cảnh báo gió mạnh."
             },
             {
               "jp": "がけ崩れのため、その道路は10キロにわたり通行止めになった。",
+              "hira": "がけくずれのため、そのどうろはじゅっきろにわたりつうこうとめになった。",
               "vi": "Do sạt lở, tuyến đường bị phong tỏa suốt 10 km."
             },
             {
               "jp": "病院で食生活全般にわたる指導を受けた。",
+              "hira": "びょういんでしょくせいかつぜんぱんにわたるしどうをうけた。",
               "vi": "Tôi được bệnh viện hướng dẫn toàn diện về chế độ ăn."
             },
             {
               "jp": "20年にわたった内戦が終わり、国民の顔にもようやく笑顔が見られるようになった。",
+              "hira": "にじゅうねんにわたったないせんがおわり、こくみんのかおにもようやくえがおがみられるようになった。",
               "vi": "Nội chiến kéo dài 20 năm kết thúc, người dân cuối cùng cũng nở nụ cười."
             },
             {
               "jp": "その会議では、多岐にわたる問題が議論された。",
+              "hira": "そのかいぎでは、たきにわたるもんだいがぎろんされた。",
               "vi": "Hội nghị thảo luận vấn đề thuộc nhiều lĩnh vực."
             },
             {
               "jp": "調査は三年にわたって続いた。",
+              "hira": "ちょうさはさんねんにわたってつづいた。",
               "vi": "Cuộc khảo sát kéo dài suốt ba năm.",
               "en": "The survey continued for three years.",
               "original": true
             },
             {
               "jp": "工事は半年にわたって行われた。",
+              "hira": "こうじははんとしにわたっておこなわれた。",
               "vi": "Công trình được thi công suốt nửa năm.",
               "en": "Construction lasted six months.",
               "original": true
@@ -5096,32 +5157,39 @@ const extraUnits = {
           "examples": [
             {
               "jp": "東京は若者にとっては刺激のある魅力的な街だ。",
+              "hira": "とうきょうはわかものにとってはしげきのあるみりょくてきなまちだ。",
               "vi": "Đối với người trẻ, Tokyo là thành phố sôi động và hấp dẫn."
             },
             {
               "jp": "百万円は私にとっては大金だが、彼にとってはたいした金額ではないようだ。",
+              "hira": "ひゃくまんえんはわたしにとってはたいきんだが、かれにとってはたいしたきんがくではないようだ。",
               "vi": "Một triệu yên với tôi là khoản lớn nhưng với anh ấy có vẻ chẳng đáng bao nhiêu."
             },
             {
               "jp": "私にとって日本は、自分の夢を実現するための国だ。",
+              "hira": "わたしにとってにほんは、じぶんのゆめをじつげんするためのくにだ。",
               "vi": "Với tôi, Nhật Bản là nơi thực hiện ước mơ."
             },
             {
               "jp": "規制緩和は政府にとっても民間企業にとっても切実な問題だ。",
+              "hira": "きせいかんわはせいふにとってもみんかんきぎょうにとってもせつじつなもんだいだ。",
               "vi": "Nới lỏng quy định là vấn đề cấp thiết với cả chính phủ và doanh nghiệp tư nhân."
             },
             {
               "jp": "私にとっての故郷とは、青春時代を過ごしたあの町しかない。",
+              "hira": "わたしにとってのこきょうとは、せいしゅんじだいをすごしたあのまちしかない。",
               "vi": "Với tôi, quê hương chính là thị trấn nơi tôi sống thời thanh xuân."
             },
             {
               "jp": "私にとって家族が一番大切だ。",
+              "hira": "わたしにとってかぞくがいちばんたいせつだ。",
               "vi": "Với tôi, gia đình là quan trọng nhất.",
               "en": "My family matters most to me.",
               "original": true
             },
             {
               "jp": "初心者にとって、この辞書は使いやすい。",
+              "hira": "しょしんしゃにとって、このじしょはつかいやすい。",
               "vi": "Đối với người mới học, cuốn từ điển này dễ dùng.",
               "en": "This dictionary is easy for beginners to use.",
               "original": true
@@ -5138,68 +5206,84 @@ const extraUnits = {
           "examples": [
             {
               "jp": "森林の伐採により、世界各地で砂漠化現象が起こっている。",
+              "hira": "しんりんのばっさいにより、せかいかくちでさばくかげんしょうがおこっている。",
               "vi": "Do nạn chặt rừng, nhiều nơi trên thế giới bị sa mạc hóa."
             },
             {
               "jp": "今度の台風による被害は1億円に上る。",
+              "hira": "こんどのたいふうによるひがいはいちおくえんにのぼる。",
               "vi": "Thiệt hại do bão lần này lên tới 100 triệu yên."
             },
             {
               "jp": "少子化は結婚年齢が上がったことによるといわれている。",
+              "hira": "しょうしかはけっこんねんれいがあがったことによるといわれている。",
               "vi": "Người ta cho rằng tỷ lệ sinh giảm do tuổi kết hôn tăng."
             },
             {
               "jp": "インターネットによって瞬時に大量の情報が得られるようになった。",
+              "hira": "いんたーねっとによってしゅんじにたいりょうのじょうほうがえられるようになった。",
               "vi": "Nhờ Internet ta có thể nhận lượng lớn thông tin ngay tức thì."
             },
             {
               "jp": "電話によるお問い合わせはご遠慮ください。",
+              "hira": "でんわによるおといあわせはごえんりょください。",
               "vi": "Xin vui lòng không liên hệ qua điện thoại."
             },
             {
               "jp": "成績によってクラスを決める。",
+              "hira": "せいせきによってくらすをきめる。",
               "vi": "Chia lớp dựa vào kết quả học tập."
             },
             {
               "jp": "目撃者の証言により、犯人が逮捕された。",
+              "hira": "もくげきしゃのしょうげんにより、はんにんがたいほされた。",
               "vi": "Dựa vào lời nhân chứng, thủ phạm bị bắt."
             },
             {
               "jp": "国籍や性別による差別は許せない。",
+              "hira": "こくせきやせいべつによるさべつはゆるせない。",
               "vi": "Không thể chấp nhận phân biệt đối xử dựa vào quốc tịch hay giới tính."
             },
             {
               "jp": "文化や習慣は国によって違う。",
+              "hira": "ぶんかやしゅうかんはくにによってちがう。",
               "vi": "Văn hóa và tập quán thay đổi theo từng nước."
             },
             {
               "jp": "人により、この商品の評価は分かれる。",
+              "hira": "ひとにより、このしょうひんのひょうかはわかれる。",
               "vi": "Mỗi người đánh giá sản phẩm này một khác."
             },
             {
               "jp": "あの人の言うことは日によって変わる。",
+              "hira": "あのひとのいうことはひによってかわる。",
               "vi": "Người ấy mỗi ngày nói một khác."
             },
             {
               "jp": "仕事の状況によっては、旅行に参加できないかもしれません。",
+              "hira": "しごとのじょうきょうによっては、りょこうにさんかできないかもしれません。",
               "vi": "Tùy tình hình công việc, có thể tôi không tham gia chuyến đi được."
             },
             {
               "jp": "この食べ物は刺激が強いので、人によってはおなかをこわすことがある。",
+              "hira": "このたべものはしげきがつよいので、ひとによってはおなかをこわすことがある。",
               "vi": "Món này kích thích mạnh nên một số người có thể đau bụng."
             },
             {
               "jp": "国によっては安楽死が認められている。",
+              "hira": "くにによってはあんらくしがみとめられている。",
               "vi": "Một số nước cho phép an tử."
             },
             {
               "jp": "料金は季節によって変わる。",
+              "hira": "りょうきんはきせつによってかわる。",
               "vi": "Giá thay đổi tùy theo mùa.",
               "en": "The price varies by season.",
               "original": true
             },
             {
               "jp": "店によって営業時間が違う。",
+              "hira": "みせによってえいぎょうじかんがちがう。",
               "vi": "Giờ mở cửa khác nhau tùy cửa hàng.",
               "en": "Opening hours vary by store.",
               "original": true
@@ -5220,28 +5304,34 @@ const extraUnits = {
           "examples": [
             {
               "jp": "夜になっても電気がつかない。きっと出かけているに違いない。",
+              "hira": "よるになってもでんきがつかない。きっとでかけているにちがいない。",
               "vi": "Tối rồi mà đèn vẫn tắt. Chắc hẳn họ đã ra ngoài."
             },
             {
               "jp": "犯人はＡに違いない。強い動機があって、しかもアリバイがないのだから。",
+              "hira": "はんにんはえーにちがいない。つよいどうきがあって、しかもありばいがないのだから。",
               "vi": "Thủ phạm chắc hẳn là A vì có động cơ rõ ràng và không có chứng cứ ngoại phạm."
             },
             {
               "jp": "成績のいい山田さんでも半分しかできなかったということは、その試験は相当難しかったに違いない。",
+              "hira": "せいせきのいいやまださんでもはんぶんしかできなかったということは、そのしけんはそうとうむずかしかったにちがいない。",
               "vi": "Ngay cả Yamada học giỏi cũng chỉ làm được một nửa thì đề chắc hẳn rất khó."
             },
             {
               "jp": "鈴木さんがまだ来ませんね。遅れるような人ではないから、きっと何かあったに違いありません。",
+              "hira": "すずきさんがまだきませんね。おくれるようなひとではないから、きっとなにかあったにちがいありません。",
               "vi": "Suzuki vẫn chưa tới. Anh ấy không phải người hay trễ, chắc đã xảy ra chuyện."
             },
             {
               "jp": "この足跡は猫のものに違いない。",
+              "hira": "このあしあとはねこのものにちがいない。",
               "vi": "Dấu chân này chắc hẳn là của mèo.",
               "en": "These must be a cat’s tracks.",
               "original": true
             },
             {
               "jp": "道がこんでいる。近くで祭りがあるに違いない。",
+              "hira": "みちがこんでいる。ちかくでまつりがあるにちがいない。",
               "vi": "Đường đông thế này. Chắc hẳn gần đây có lễ hội.",
               "en": "The streets are packed. There must be a festival nearby.",
               "original": true
@@ -5258,28 +5348,34 @@ const extraUnits = {
           "examples": [
             {
               "jp": "著者というのはその本を書いた人のことです。",
+              "hira": "ちょしゃというのはそのほんをかいたひとのことです。",
               "vi": "Tác giả nghĩa là người viết cuốn sách đó."
             },
             {
               "jp": "あなたにとって仕事とは何でしょうか。",
+              "hira": "あなたにとってしごととはなんでしょうか。",
               "vi": "Đối với bạn, công việc là gì?"
             },
             {
               "jp": "バリアフリーというのは何のことですか。",
+              "hira": "ばりあふりーというのはなんのことですか。",
               "vi": "Thiết kế không rào cản nghĩa là gì?"
             },
             {
               "jp": "省エネとは「省エネルギー」の略で、電気やガスなどのエネルギーをあまり使わないようにすることである。",
+              "hira": "しょうえねとは「しょうえねるぎー」のりゃくで、でんきやがすなどのえねるぎーをあまりつかわないようにすることである。",
               "vi": "Shōene là cách viết tắt của tiết kiệm năng lượng, nghĩa là hạn chế dùng điện, khí đốt và các nguồn năng lượng khác."
             },
             {
               "jp": "終電とは、その日の最後の電車のことだ。",
+              "hira": "しゅうでんとは、そのひのさいごのでんしゃのことだ。",
               "vi": "Shūden là chuyến tàu cuối trong ngày.",
               "en": "The last train is the final train of the day.",
               "original": true
             },
             {
               "jp": "徒歩とは、歩いて行くことです。",
+              "hira": "とほとは、あるいていくことです。",
               "vi": "Toho nghĩa là đi bộ.",
               "en": "Toho means going on foot.",
               "original": true
@@ -5296,28 +5392,34 @@ const extraUnits = {
           "examples": [
             {
               "jp": "一口食べたとたん、まずくて吐き出した。",
+              "hira": "ひとくちたべたとたん、まずくてはきだした。",
               "vi": "Vừa ăn một miếng đã phải nhổ ra vì quá dở."
             },
             {
               "jp": "ボタンを押したとたんに、画面の文字が消えてしまった。",
+              "hira": "ぼたんをおしたとたんに、がめんのもじがきえてしまった。",
               "vi": "Vừa bấm nút thì chữ trên màn hình biến mất."
             },
             {
               "jp": "おもちゃを取り上げたとたん、子どもは激しく泣き出した。",
+              "hira": "おもちゃをとりあげたとたん、こどもははげしくなきだした。",
               "vi": "Vừa lấy đồ chơi đi thì đứa bé òa khóc."
             },
             {
               "jp": "名前を聞いたときは思い出せなかったが、顔を見たとたんに思い出した。",
+              "hira": "なまえをきいたときはおもいだせなかったが、かおをみたとたんにおもいだした。",
               "vi": "Nghe tên tôi chưa nhớ nhưng vừa thấy mặt đã nhận ra."
             },
             {
               "jp": "窓を開けたとたんに、鳥が飛び込んできた。",
+              "hira": "まどをあけたとたんに、とりがとびこんできた。",
               "vi": "Vừa mở cửa sổ thì một con chim bay vào.",
               "en": "A bird flew in just as I opened the window.",
               "original": true
             },
             {
               "jp": "席に座ったとたん、眠くなった。",
+              "hira": "せきにすわったとたん、ねむくなった。",
               "vi": "Vừa ngồi xuống tôi đã thấy buồn ngủ.",
               "en": "I felt sleepy as soon as I sat down.",
               "original": true
@@ -5334,28 +5436,34 @@ const extraUnits = {
           "examples": [
             {
               "jp": "試験が近づくにつれて、だんだん心配になってきた。",
+              "hira": "しけんがちかづくにつれて、だんだんしんぱいになってきた。",
               "vi": "Kỳ thi càng đến gần tôi càng lo."
             },
             {
               "jp": "日本での生活が長くなるにつれ、友だちもできて楽しくなった。",
+              "hira": "にほんでのせいかつがながくなるにつれ、ともだちもできてたのしくなった。",
               "vi": "Càng sống lâu ở Nhật, tôi càng có thêm bạn và thấy vui hơn."
             },
             {
               "jp": "再開発が進むにつれて、駅前の様子がすっかり変わってしまった。",
+              "hira": "さいかいはつがすすむにつれて、えきまえのようすがすっかりかわってしまった。",
               "vi": "Khi việc tái phát triển tiến triển, khu vực trước ga thay đổi hẳn."
             },
             {
               "jp": "時間の経過につれ、その事件のことは忘れられてしまった。",
+              "hira": "じかんのけいかにつれ、そのじけんのことはわすれられてしまった。",
               "vi": "Theo thời gian, vụ việc ấy dần bị quên lãng."
             },
             {
               "jp": "日が暮れるにつれて、寒くなった。",
+              "hira": "ひがくれるにつれて、さむくなった。",
               "vi": "Trời càng tối thì càng lạnh.",
               "en": "It grew colder as evening fell.",
               "original": true
             },
             {
               "jp": "練習を重ねるにつれて、発音が自然になった。",
+              "hira": "れんしゅうをかさねるにつれて、はつおんがしぜんになった。",
               "vi": "Càng luyện tập, cách phát âm càng tự nhiên.",
               "en": "My pronunciation grew more natural as I practised.",
               "original": true
@@ -5372,36 +5480,44 @@ const extraUnits = {
           "examples": [
             {
               "jp": "北半球では北へ行くにしたがって気温が下がる。",
+              "hira": "きたはんきゅうではきたへいくにしたがってきおんがさがる。",
               "vi": "Ở bán cầu Bắc, càng đi về phía bắc nhiệt độ càng giảm."
             },
             {
               "jp": "台風が近づくにしたがい、風雨はますます強まるでしょう。",
+              "hira": "たいふうがちかづくにしたがい、ふううはますますつよまるでしょう。",
               "vi": "Bão càng đến gần thì mưa gió sẽ càng mạnh."
             },
             {
               "jp": "携帯電話が普及するにしたがって、通信料も安くなった。",
+              "hira": "けいたいでんわがふきゅうするにしたがって、つうしんりょうもやすくなった。",
               "vi": "Khi điện thoại di động phổ biến hơn, cước liên lạc cũng giảm."
             },
             {
               "jp": "18歳人口の減少にしたがい、留学生の入学に熱心な大学が増えた。",
+              "hira": "じゅうはっさいじんこうのげんしょうにしたがい、りゅうがくせいのにゅうがくにねっしんなだいがくがふえた。",
               "vi": "Số người 18 tuổi giảm khiến ngày càng nhiều trường đại học chú trọng tuyển du học sinh."
             },
             {
               "jp": "デパートが火事になったが、客は店員の指示に従って避難し、全員無事だった。",
+              "hira": "でぱーとがかじになったが、きゃくはてんいんのしじにしたがってひなんし、ぜんいんぶじだった。",
               "vi": "Trung tâm thương mại bị cháy, nhưng khách sơ tán theo hướng dẫn của nhân viên và tất cả đều an toàn."
             },
             {
               "jp": "親の勧めに従い、地元で就職することにした。",
+              "hira": "おやのすすめにしたがい、じもとでしゅうしょくすることにした。",
               "vi": "Theo lời khuyên của bố mẹ, tôi quyết định tìm việc ở quê."
             },
             {
               "jp": "説明書にしたがって組み立てた。",
+              "hira": "せつめいしょにしたがってくみたてた。",
               "vi": "Tôi lắp theo sách hướng dẫn.",
               "en": "I assembled it according to the instructions.",
               "original": true
             },
             {
               "jp": "係員の指示にしたがって並んでください。",
+              "hira": "かかりいんのしじにしたがってならんでください。",
               "vi": "Hãy xếp hàng theo hướng dẫn của nhân viên.",
               "en": "Please line up as directed by the staff.",
               "original": true
@@ -5418,28 +5534,34 @@ const extraUnits = {
           "examples": [
             {
               "jp": "着替えをしている最中に玄関のチャイムが鳴った。",
+              "hira": "きがえをしているさいちゅうにげんかんのちゃいむがなった。",
               "vi": "Đang thay đồ thì chuông cửa reo."
             },
             {
               "jp": "友だちが迎えに来たとき、私はまだごはんを食べている最中だった。",
+              "hira": "ともだちがむかえにきたとき、わたしはまだごはんをたべているさいちゅうだった。",
               "vi": "Khi bạn đến đón, tôi vẫn đang ăn."
             },
             {
               "jp": "マナーモードにしておくのを忘れたので、授業の最中に携帯電話が鳴ってしまった。",
+              "hira": "まなーもーどにしておくのをわすれたので、じゅぎょうのさいちゅうにけいたいでんわがなってしまった。",
               "vi": "Quên để chế độ im lặng nên điện thoại tôi reo giữa giờ học."
             },
             {
               "jp": "その件については、今話し合っている最中だ。",
+              "hira": "そのけんについては、いまはなしあっているさいちゅうだ。",
               "vi": "Chúng tôi hiện đang bàn việc đó."
             },
             {
               "jp": "料理の最中に電話が鳴った。",
+              "hira": "りょうりのさいちゅうにでんわがなった。",
               "vi": "Điện thoại reo giữa lúc tôi đang nấu ăn.",
               "en": "The phone rang while I was cooking.",
               "original": true
             },
             {
               "jp": "会議の最中に停電した。",
+              "hira": "かいぎのさいちゅうにていでんした。",
               "vi": "Đang giữa cuộc họp thì mất điện.",
               "en": "The power went out in the middle of the meeting.",
               "original": true
@@ -5456,28 +5578,34 @@ const extraUnits = {
           "examples": [
             {
               "jp": "実物を見てからでないと買うかどうかは決められない。",
+              "hira": "じつぶつをみてからでないとかうかどうかはきめられない。",
               "vi": "Phải xem tận mắt mới quyết định mua hay không."
             },
             {
               "jp": "日本では昔、姉が結婚してからでないと妹は結婚できなかった。",
+              "hira": "にほんではむかし、あねがけっこんしてからでないといもうとはけっこんできなかった。",
               "vi": "Ở Nhật ngày xưa, chị phải lấy chồng trước rồi em gái mới được lấy."
             },
             {
               "jp": "契約書をよく読んでからでなければサインをしてはいけない。",
+              "hira": "けいやくしょをよくよんでからでなければさいんをしてはいけない。",
               "vi": "Phải đọc kỹ hợp đồng rồi mới được ký."
             },
             {
               "jp": "おやつは手を洗ってからでないと、食べちゃだめよ。",
+              "hira": "おやつはてをあらってからでないと、たべちゃだめよ。",
               "vi": "Phải rửa tay rồi mới được ăn quà vặt nhé."
             },
             {
               "jp": "予約してからでないと入れない。",
+              "hira": "よやくしてからでないとはいれない。",
               "vi": "Phải đặt trước mới được vào.",
               "en": "You can only enter after making a reservation.",
               "original": true
             },
             {
               "jp": "実物を見てからでないと、買うかどうか決められない。",
+              "hira": "じつぶつをみてからでないと、かうかどうかきめられない。",
               "vi": "Phải xem tận mắt tôi mới quyết định mua được.",
               "en": "I can't decide whether to buy it until I've seen it.",
               "original": true
@@ -5494,28 +5622,34 @@ const extraUnits = {
           "examples": [
             {
               "jp": "日本へ来て以来、忙しくてまだ一度も帰国していない。",
+              "hira": "にほんへきていらい、いそがしくてまだいちどもきこくしていない。",
               "vi": "Từ khi sang Nhật, tôi bận đến mức chưa về nước lần nào."
             },
             {
               "jp": "子どもが生まれて以来、家の中ではたばこを吸わないようにしている。",
+              "hira": "こどもがうまれていらい、いえのなかではたばこをすわないようにしている。",
               "vi": "Từ khi con ra đời, tôi tránh hút thuốc trong nhà."
             },
             {
               "jp": "この薬を飲みはじめて以来、体の調子がどんどん良くなってきた。",
+              "hira": "このくすりをのみはじめていらい、からだのちょうしがどんどんよくなってきた。",
               "vi": "Từ khi bắt đầu uống thuốc này, sức khỏe tôi ngày càng tốt."
             },
             {
               "jp": "車を買って以来、あまり自転車に乗らなくなった。",
+              "hira": "くるまをかっていらい、あまりじてんしゃにのらなくなった。",
               "vi": "Từ khi mua ô tô, tôi ít đi xe đạp."
             },
             {
               "jp": "引っ越して以来、自転車で通っている。",
+              "hira": "ひっこしていらい、じてんしゃでかよっている。",
               "vi": "Từ khi chuyển nhà tôi đi lại bằng xe đạp.",
               "en": "I have been commuting by bicycle since I moved.",
               "original": true
             },
             {
               "jp": "自転車を買って以来、毎朝公園を走っている。",
+              "hira": "じてんしゃをかっていらい、まいあさこうえんをはしっている。",
               "vi": "Từ khi mua xe đạp, sáng nào tôi cũng đạp xe trong công viên.",
               "en": "I've ridden through the park every morning since I bought a bicycle.",
               "original": true
@@ -5532,28 +5666,34 @@ const extraUnits = {
           "examples": [
             {
               "jp": "不況のせいで収入が減った。貯金も減る一方だ。",
+              "hira": "ふきょうのせいでしゅうにゅうがへった。ちょきんもへるいっぽうだ。",
               "vi": "Do suy thoái, thu nhập đã giảm. Tiền tiết kiệm cũng ngày càng ít."
             },
             {
               "jp": "祖母の病気は入院後も悪くなる一方だ。",
+              "hira": "そぼのびょうきはにゅういんごもわるくなるいっぽうだ。",
               "vi": "Sau khi nhập viện, bệnh của bà vẫn ngày càng nặng."
             },
             {
               "jp": "どこの都市も、増える一方のごみに悩まされているようだ。",
+              "hira": "どこのとしも、ふえるいっぽうのごみになやまされているようだ。",
               "vi": "Có vẻ thành phố nào cũng đau đầu vì lượng rác cứ tăng."
             },
             {
               "jp": "オリンピックが近づき、鈴木選手に対する期待は高まる一方だ。",
+              "hira": "おりんぴっくがちかづき、すずきせんしゅにたいするきたいはたかまるいっぽうだ。",
               "vi": "Olympic càng gần thì kỳ vọng dành cho vận động viên Suzuki càng lớn."
             },
             {
               "jp": "この町では空き家が増える一方だ。",
+              "hira": "このまちではあきやがふえるいっぽうだ。",
               "vi": "Ở thị trấn này nhà bỏ trống ngày càng nhiều.",
               "en": "The number of vacant houses in this town keeps growing.",
               "original": true
             },
             {
               "jp": "修理の費用は増える一方だ。",
+              "hira": "しゅうりのひようはふえるいっぽうだ。",
               "vi": "Chi phí sửa chữa cứ tăng mãi.",
               "en": "The cost of repairs keeps rising.",
               "original": true
@@ -5570,32 +5710,39 @@ const extraUnits = {
           "examples": [
             {
               "jp": "かさを持っていなかったので、ぬれて帰るしかなかった。",
+              "hira": "かさをもっていなかったので、ぬれてかえるしかなかった。",
               "vi": "Không mang ô nên tôi đành đội mưa về."
             },
             {
               "jp": "良い大学に入るためには、一生懸命勉強するほかない。",
+              "hira": "よいだいがくにはいるためには、いっしょうけんめいべんきょうするほかない。",
               "vi": "Muốn vào đại học tốt thì chỉ còn cách học chăm chỉ."
             },
             {
               "jp": "この苦しさから逃れるには、ただ時が過ぎるのを待つよりないだろう。",
+              "hira": "このくるしさからのがれるには、ただときがすぎるのをまつよりないだろう。",
               "vi": "Để thoát nỗi khổ này có lẽ chỉ còn cách đợi thời gian trôi."
             },
             {
               "jp": "台風で船も飛行機も欠航したので、ホテルにもう一泊するよりほかはなかった。",
+              "hira": "たいふうでふねもひこうきもけっこうしたので、ほてるにもういっぱくするよりほかはなかった。",
               "vi": "Do bão khiến cả tàu lẫn máy bay ngừng chạy, tôi đành ở khách sạn thêm một đêm."
             },
             {
               "jp": "コピー機が故障しているのでは、手で書き写すよりほかしかたがないだろう。",
+              "hira": "こぴーきがこしょうしているのでは、てでかきうつすよりほかしかたがないだろう。",
               "vi": "Máy photocopy hỏng thì chắc chỉ còn cách chép tay."
             },
             {
               "jp": "終電が出たので、歩くしかない。",
+              "hira": "しゅうでんがでたので、あるくしかない。",
               "vi": "Tàu cuối đã đi nên chỉ còn cách đi bộ.",
               "en": "The last train has left, so I have no choice but to walk.",
               "original": true
             },
             {
               "jp": "鍵がないので、家族が帰るのを待つしかない。",
+              "hira": "かぎがないので、かぞくがかえるのをまつしかない。",
               "vi": "Không có chìa khóa nên tôi chỉ còn cách chờ người nhà về.",
               "en": "Without a key I can only wait for my family to get home.",
               "original": true
@@ -5612,36 +5759,44 @@ const extraUnits = {
           "examples": [
             {
               "jp": "会社の経営が悪化して、ボーナスはもちろん給料も出ない状態だ。",
+              "hira": "かいしゃのけいえいがあっかして、ぼーなすはもちろんきゅうりょうもでないじょうたいだ。",
               "vi": "Công ty kinh doanh sa sút, nói gì thưởng, ngay cả lương cũng không trả được."
             },
             {
               "jp": "今度のパーティーには、君はもちろん、奥さんにも出席してもらいたい。",
+              "hira": "こんどのぱーてぃーには、きみはもちろん、おくさんにもしゅっせきしてもらいたい。",
               "vi": "Bữa tiệc tới tôi mong cả cậu lẫn vợ cậu đều đến."
             },
             {
               "jp": "コンビニでは日用品の販売はもちろん、宅配便の受け付けもするし、公共料金の支払いもできる。",
+              "hira": "こんびにではにちようひんのはんばいはもちろん、たくはいびんのうけつけもするし、こうきょうりょうきんのしはらいもできる。",
               "vi": "Cửa hàng tiện lợi ngoài bán đồ sinh hoạt còn nhận gửi hàng và thanh toán hóa đơn."
             },
             {
               "jp": "彼はスポーツマンで、自分でするのはもちろん、見るのも大好きだそうだ。",
+              "hira": "かれはすぽーつまんで、じぶんでするのはもちろん、みるのもだいすきだそうだ。",
               "vi": "Anh ấy yêu thể thao và nghe nói ngoài tự chơi còn rất thích xem."
             },
             {
               "jp": "日本へ留学するなら、言葉はもとより文化や習慣も学んでほしい。",
+              "hira": "にほんへりゅうがくするなら、ことばはもとよりぶんかやしゅうかんもまなんでほしい。",
               "vi": "Nếu sang Nhật du học, mong bạn học cả ngôn ngữ lẫn văn hóa, tập quán."
             },
             {
               "jp": "アメリカ大統領選挙の結果は、国内はもとより国外にも大きな影響を与える。",
+              "hira": "あめりかだいとうりょうせんきょのけっかは、こくないはもとよりこくがいにもおおきなえいきょうをあたえる。",
               "vi": "Kết quả bầu cử tổng thống Mỹ ảnh hưởng lớn cả trong và ngoài nước."
             },
             {
               "jp": "彼は漢字はもちろん、文法にも詳しい。",
+              "hira": "かれはかんじはもちろん、ぶんぽうにもくわしい。",
               "vi": "Anh ấy rành cả kanji lẫn ngữ pháp.",
               "en": "He knows grammar as well as kanji.",
               "original": true
             },
             {
               "jp": "この店は味はもちろん、サービスもいい。",
+              "hira": "このみせはあじはもちろん、さーびすもいい。",
               "vi": "Quán này đồ ăn ngon và dịch vụ cũng tốt.",
               "en": "This restaurant has both good food and good service.",
               "original": true
@@ -5658,24 +5813,29 @@ const extraUnits = {
           "examples": [
             {
               "jp": "買い物のついでにクリーニング屋に寄って、できあがった洗濯物を受け取ってきた。",
+              "hira": "かいもののついでにくりーにんぐやによって、できあがったせんたくものをうけとってきた。",
               "vi": "Nhân lúc đi mua sắm tôi ghé tiệm giặt lấy đồ đã giặt xong."
             },
             {
               "jp": "用事で都心へ出たついでに、美術館をのぞいてみた。",
+              "hira": "ようじでとしんへでたついでに、びじゅつかんをのぞいてみた。",
               "vi": "Nhân có việc ra trung tâm tôi ghé thăm bảo tàng mỹ thuật."
             },
             {
               "jp": "すみません、ついでにこれもお願いします。",
+              "hira": "すみません、ついでにこれもおねがいします。",
               "vi": "Xin lỗi, nhân tiện nhờ bạn làm giúp cả cái này."
             },
             {
               "jp": "買い物のついでに手紙を出した。",
+              "hira": "かいもののついでにてがみをだした。",
               "vi": "Nhân tiện đi mua sắm tôi gửi thư.",
               "en": "I mailed a letter while out shopping.",
               "original": true
             },
             {
               "jp": "郵便局に行ったついでに、切手も買った。",
+              "hira": "ゆうびんきょくにいったついでに、きってもかった。",
               "vi": "Nhân tiện đến bưu điện tôi mua luôn tem.",
               "en": "I bought stamps while I was at the post office.",
               "original": true
