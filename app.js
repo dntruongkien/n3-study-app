@@ -1281,10 +1281,18 @@ function getRawExercisesForCurrentBook() {
   return getBunpouData().exercises || [];
 }
 
+// 実戦問題: the two-page review that closes every week of the kanji book (day 7).
+const WEEK_REVIEW_FILTER = 'week-review';
+function isWeekReviewQuestion(q) {
+  return APP_STATE.book === 'kanji' && q.day === 7;
+}
+
 function buildFilteredQuizList() {
   const raw = getRawExercisesForCurrentBook();
   if (APP_STATE.quizSubFilter === 'all') {
     APP_STATE.quizList = [...raw];
+  } else if (APP_STATE.quizSubFilter === WEEK_REVIEW_FILTER) {
+    APP_STATE.quizList = raw.filter(isWeekReviewQuestion);
   } else {
     APP_STATE.quizList = raw.filter((q) => (q.sectionVi || '') === APP_STATE.quizSubFilter);
   }
@@ -1351,12 +1359,16 @@ function renderQuizView() {
 
   // Render section filter pills
   const sections = Array.from(new Set(raw.map((q) => q.sectionVi).filter(Boolean)));
+  const reviewCount = raw.filter(isWeekReviewQuestion).length;
   const subContainer = document.getElementById('quizSubFilterContainer');
   if (subContainer) {
     subContainer.innerHTML = [
       `<button onclick="selectQuizSubFilter('all')" class="px-3 py-1 rounded-xl text-xs font-bold whitespace-nowrap transition ${
         APP_STATE.quizSubFilter === 'all' ? 'bg-amber-500 text-white' : 'bg-slate-100 text-slate-600'
       }">${tUI(`Tất cả (${raw.length})`, `All (${raw.length})`)}</button>`,
+      ...(reviewCount ? [`<button id="quizWeekReviewBtn" onclick="selectQuizSubFilter(WEEK_REVIEW_FILTER)" class="px-3 py-1 rounded-xl text-xs font-bold whitespace-nowrap transition ${
+        APP_STATE.quizSubFilter === WEEK_REVIEW_FILTER ? 'bg-amber-500 text-white' : 'bg-emerald-100 text-emerald-800'
+      }">${tUI(`Ôn cuối tuần 実戦問題 (${reviewCount})`, `Weekly review 実戦問題 (${reviewCount})`)}</button>`] : []),
       ...sections.map((sec) => {
         const active = APP_STATE.quizSubFilter === sec;
         const sample = raw.find((r) => r.sectionVi === sec);
