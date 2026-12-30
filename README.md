@@ -10,7 +10,7 @@ Giao diện và chức năng kế thừa từ [medect06/n3-study-app](https://gi
 
 Goi U6–U12, Bunpou U6–U10 và Kanji 201–336 nằm trong `data_extra_more.js` (`window.EXTRA_UNITS_MORE`). `extension.js` gộp file này vào `extraUnits` và tạo bài luyện tự soạn cho từng unit.
 
-Bộ bài tập giữ 700 câu của repo gốc và thêm 274 câu tự soạn cho các mục bổ sung. Nhãn “Bài luyện tự soạn” nằm trong bộ lọc bài tập. Chọn VI, EN hoặc Song ngữ ở đầu trang. Nút loa dùng giọng đọc của thiết bị.
+Bộ bài tập giữ 700 câu của repo gốc và thêm 274 câu tự soạn cho các mục bổ sung. Nhãn “Bài luyện tự soạn” nằm trong bộ lọc bài tập. Nút “Ôn cuối tuần 実戦問題” mở 20 câu ôn ngày 7 của từng tuần trong sách Kanji (đủ 6 tuần, 120 câu). Chọn VI, EN hoặc Song ngữ ở đầu trang. Nút loa dùng giọng đọc của thiết bị.
 
 ## Chạy trên máy
 

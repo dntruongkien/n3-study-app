@@ -7923,3 +7923,6 @@ for (const [book, units] of Object.entries(extraUnits)) {
     unit.pdfPages ??= [...new Set(items.map(item => item.page))];
   }
 }
+for (const [unit, questions] of Object.entries(window.KANJI_WEEK_REVIEW || {})) {
+  extraUnits.kanji[unit].exercises.push(...questions);
+}
