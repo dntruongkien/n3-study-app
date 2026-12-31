@@ -1351,29 +1351,45 @@ function handleQuizOptionSelect(qId, optIdx) {
   renderQuizView();
 }
 
-// Every kanji word met in the question, then real words among the wrong options.
-function quizWordList(q) {
-  const entry = window.QUIZ_WORDS?.[q.id];
-  if (!entry) return '';
-  const rows = (words) => words.map((key) => {
+// Every word met in the question and its answer, then the words behind the wrong options.
+function quizWordEntries(q) {
+  const fromGlossary = (key) => {
     const [reading, hanviet, meaning] = window.QUIZ_GLOSSARY[key];
-    const word = key.split('#')[0];
-    return `<li class="flex items-start gap-2 py-1.5">
+    return {word: key.split('#')[0], reading, hanviet, meaning};
+  };
+  if (q.wordItems) {
+    const fromItem = (item) => ({
+      word: item.kanji, reading: item.kana, hanviet: window.GOI_HANVIET?.[item.kanji],
+      meaning: tUI(item.meaningVi, item.meaningEn)
+    });
+    const [asked, ...others] = q.wordItems.map(fromItem);
+    return [[asked, fromGlossary('意味')], others];
+  }
+  return window.QUIZ_WORDS?.[q.id]?.map((keys) => keys.map(fromGlossary));
+}
+
+function quizWordList(q) {
+  const entry = quizWordEntries(q);
+  if (!entry) return '';
+  const rows = (words) => words.map(({word, reading, hanviet, meaning}) => `<li class="flex items-start gap-2 py-1.5">
       <button onclick="speakText(${speechArgument(word)})" aria-label="${tUI('Nghe', 'Play')} ${word}" class="w-7 h-7 rounded-full bg-white border border-slate-200 text-emerald-600 shrink-0 flex items-center justify-center"><i class="fa-solid fa-volume-low text-xs"></i></button>
       <div class="min-w-0">
         <b class="font-jp text-base sm:text-lg text-slate-900">${word}</b>
-        <span class="font-jp text-emerald-700 font-semibold">（${reading}）</span>
+        ${reading === word ? '' : `<span class="font-jp text-emerald-700 font-semibold">（${reading}）</span>`}
         ${hanviet ? `<span class="text-[11px] font-extrabold text-indigo-700">${hanviet}</span>` : ''}
         <div class="text-slate-700">${meaning}</div>
       </div>
-    </li>`;
-  }).join('');
-  const block = (title, words) => words.length ? `
+    </li>`).join('');
+  const block = (title, words) => words?.length ? `
     <div class="text-[11px] font-extrabold uppercase text-slate-500">${title}</div>
     <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-4">${rows(words)}</ul>` : '';
+  const mainTitle = APP_STATE.book === 'goi'
+    ? tUI('Từ trong câu và đáp án', 'Words in this question and answer')
+    : tUI('Từ kanji trong câu', 'Kanji words in this question');
   return `<div class="quiz-words bg-white/80 rounded-xl p-2.5 border border-emerald-100 space-y-1">
-    ${block(tUI('Từ kanji trong câu', 'Kanji words in this question'), entry[0])}
+    ${block(mainTitle, entry[0])}
     ${block(tUI('Từ ở các lựa chọn khác', 'Words in the other options'), entry[1])}
+    ${block(tUI('Từ khác trong lời giải', 'Other words in the explanation'), entry[2])}
   </div>`;
 }
 

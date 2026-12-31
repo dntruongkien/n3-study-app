@@ -7995,7 +7995,7 @@ function makePractice(book, items) {
       const compound = item.compounds[0];
       return {jp: compound.word + ' の読み方は？', answer: compound.reading, en: compound.reading};
     }
-    return {jp: (item.pattern || item.kanji) + ' の意味は？', answer: item.meaningVi, en: item.meaningEn};
+    return {item, jp: (item.pattern || item.kanji) + ' の意味は？', answer: item.meaningVi, en: item.meaningEn};
   });
   return items.map((item, i) => {
     const prompt = prompts[i];
@@ -8011,7 +8011,8 @@ function makePractice(book, items) {
       sectionVi: 'Bài luyện tự soạn', sectionEn: 'Original practice',
       page: item.page, qJp: prompt.jp, correct,
       options: choices.map(c => c.answer), optionsEn: choices.map(c => c.en),
-      expVi: item.meaningVi, expEn: item.meaningEn
+      expVi: item.meaningVi, expEn: item.meaningEn,
+      ...(book === 'goi' ? {wordItems: [item, ...choices.filter(c => c !== prompt).map(c => c.item)]} : {})
     };
   });
 }
