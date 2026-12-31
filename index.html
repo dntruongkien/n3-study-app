@@ -54,6 +54,10 @@
     #unitTabsContainer::-webkit-scrollbar {height:8px}
     #unitTabsContainer::-webkit-scrollbar-thumb {background:#74968a;border-radius:8px}
     .unit-scroll {flex:none;width:32px;height:32px;border:1px solid #cbd5e1;border-radius:8px}
+    .scroll-strip {overflow-x:auto; scrollbar-width:auto; scrollbar-color:#74968a #e2e8f0; padding-bottom:6px}
+    .scroll-strip button {flex:none}
+    .scroll-strip::-webkit-scrollbar {height:8px}
+    .scroll-strip::-webkit-scrollbar-thumb {background:#74968a;border-radius:8px}
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 
@@ -189,7 +193,7 @@
         </button>
       </div>
       <!-- Row 2: Sub-scope / Step / Day / Range Pills -->
-      <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5" id="scopePillsContainer">
+      <div class="flex items-center gap-1.5 scroll-strip pt-0.5" id="scopePillsContainer">
         <!-- Populated dynamically by app.js -->
       </div>
     </section>
@@ -401,7 +405,7 @@
           <input id="quizSingleToggle" type="checkbox" checked onchange="setSingleQuestionMode(this.checked)" class="accent-emerald-600">
           <span id="quizSingleLabel">Luyện từng câu</span>
         </label>
-        <div id="quizSubFilterContainer" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pt-1">
+        <div id="quizSubFilterContainer" class="flex items-center gap-1.5 scroll-strip pt-1">
           <!-- Populated dynamically -->
         </div>
       </div>
